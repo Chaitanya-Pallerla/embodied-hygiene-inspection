@@ -1,0 +1,25 @@
+{
+ "pixel": [
+  200.0,
+  125.0
+ ],
+ "depth": 0.301,
+ "corrected_target_bl": [
+  0.5029236874448921,
+  -0.5902538022628936,
+  1.107615552994776
+ ],
+ "planned_target_bl": [
+  0.628,
+  -0.57,
+  1.0379999999999998
+ ],
+ "correction_m": [
+  -0.12507631255510787,
+  -0.02025380226289364,
+  0.06961555299477618
+ ],
+ "correction_norm_mm": 144.6,
+ "reason": "VLA (Claude), wrist camera at pre-touch (0.30 m from the cone): the planned point (from the 0.75 m look-right view) lands on the background cart (live depth 1.78 m vs 0.41 m expected). The deboning cone body is across the top of the image; corrected to the middle of the cone body, solid stainless surface at 0.30 m, about 1.24 m above the floor - 12-17 cm closer to the robot than the far-view estimate.",
+ "model": "claude-opus-5-5 (Claude Code session) as VLA"
+}

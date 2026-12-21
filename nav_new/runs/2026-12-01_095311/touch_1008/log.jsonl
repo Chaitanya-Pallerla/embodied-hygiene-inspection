@@ -1,0 +1,26 @@
+{"n": 28490, "event": "live_obstacles", "t": 1796145111.5003781, "ros_t": 1796145111.5003798}
+{"target": "planned", "target_bl": [1.227, 0.406, 0.492], "q_pre_deg": [53.8, -44.0, 97.3, -233.4, -72.3, -184.4], "max_joint_change_deg": 111.7, "approach_steps": 29, "event": "plan", "t": 1796145113.078641, "ros_t": 1796145113.0786421}
+{"label": "travel->pre", "n": 1, "duration": 7.796189474940006, "event": "move_start", "t": 1796145222.801805, "ros_t": 1796145222.8018072}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796145238.4036906, "ros_t": 1796145238.403692}
+{"tag": "pre_touch", "event": "shot", "t": 1796145255.0309532, "ros_t": 1796145255.0309548}
+{"planned_pixel": [325.9, 259.8], "expected_depth": 0.414, "live_depth": 0.425, "event": "look_wrist", "t": 1796145271.7488172, "ros_t": 1796145271.748822}
+{"pixel": [300.0, 222.0], "corrected_target_bl": [1.233, 0.431, 0.516], "correction_mm": [5.6, 24.1, 24.0], "reason": "VLA (fresh Claude subagent), wrist view at pre-touch: planned point on steel but ~35 px from a finger mount; moved to the centre of the four-mount pocket (60-85 px from each)", "event": "vla_correct", "t": 1796145312.8683257, "ros_t": 1796145312.8683298}
+{"n": 4585, "event": "live_obstacles", "t": 1796145329.4966154, "ros_t": 1796145329.4966178}
+{"target": "corrected", "target_bl": [1.233, 0.431, 0.516], "q_pre_deg": [56.2, -45.3, 94.6, -229.4, -74.7, -184.3], "max_joint_change_deg": 4.0, "approach_steps": 29, "event": "plan", "t": 1796145330.991337, "ros_t": 1796145330.9913404}
+{"label": "travel->pre", "n": 1, "duration": 3.0, "event": "move_start", "t": 1796145357.7909691, "ros_t": 1796145357.7909706}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796145363.8423023, "ros_t": 1796145363.842304}
+{"tag": "pre_touch2", "event": "shot", "t": 1796145380.4590254, "ros_t": 1796145380.4590273}
+{"event": "ft_zeroed", "t": 1796145396.894483, "ros_t": 1796145396.8944852}
+{"label": "approach to 2 cm", "n": 16, "duration": 3.0, "event": "move_start", "t": 1796145397.6539752, "ros_t": 1796145397.6539779}
+{"label": "approach to 2 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796145403.7060375, "ros_t": 1796145403.7060409}
+{"label": "creep d=1.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796145403.7076256, "ros_t": 1796145403.7076268}
+{"label": "creep d=1.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796145404.9589174, "ros_t": 1796145404.9589188}
+{"label": "creep d=1.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796145405.122513, "ros_t": 1796145405.1225145}
+{"label": "creep d=1.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796145406.3740244, "ros_t": 1796145406.3740258}
+{"contact": {"d": 0.01, "force": [-1.0687458856826222, -1.448207783385233, -4.807696346677789], "fn": -1.6028944126407627}, "stopped_at_d": 0.01, "event": "touch_result", "t": 1796145406.537417, "ros_t": 1796145406.5374196}
+{"tag": "contact", "event": "shot", "t": 1796145423.1559966, "ros_t": 1796145423.155999}
+{"verdict": "contact_off_target", "reason": "VLM (fresh Claude subagent), confirmed by the main session from contact.jpg: the foam's upper-left corner presses on a tan rubber-finger mount (~1 cm proud of the wall), only partly on bare steel; the 5.1 N stop 1 cm early fits the mount rim", "event": "vlm_verify", "t": 1796145468.8840346, "ros_t": 1796145468.8840365}
+{"label": "retract to pre", "n": 19, "duration": 10.5, "event": "move_start", "t": 1796145485.7704196, "ros_t": 1796145485.770421}
+{"label": "retract to pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796145506.7724392, "ros_t": 1796145506.77244}
+{"label": "pre->travel", "n": 1, "duration": 3.0, "event": "move_start", "t": 1796145506.7860525, "ros_t": 1796145506.7860537}
+{"label": "pre->travel", "state": 3, "error_code": 0, "event": "move_end", "t": 1796145512.8374188, "ros_t": 1796145512.8374202}

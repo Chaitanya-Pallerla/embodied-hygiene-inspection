@@ -1,0 +1,22 @@
+<launch>
+  <!-- RealSense D435 with the exact settings used for rtabmap -->
+  <include file="$(find realsense2_camera)/launch/rs_camera.launch">
+    <arg name="enable_color"  value="true"/>
+    <arg name="enable_depth"  value="true"/>
+    <arg name="align_depth"   value="true"/>
+    <arg name="color_width"   value="640"/>
+    <arg name="color_height"  value="480"/>
+    <arg name="color_fps"     value="15"/>
+    <arg name="depth_width"   value="640"/>
+    <arg name="depth_height"  value="480"/>
+    <arg name="depth_fps"     value="15"/>
+    <!-- pointcloud filter ENABLED: publishes /camera/depth/color/points,
+         the RGB-registered cloud that plane_segmenter.py subscribes to.
+         (rtabmap still builds its own /rtabmap/cloud_obstacles separately;
+         this filter is specifically for the plane segmenter.) -->
+    <arg name="filters"       value="pointcloud"/>
+    <!-- Hardware-reset the camera on launch. Clears the wedged state left by
+         the ASIC errors / dropouts so it enumerates clean each run. -->
+    <arg name="initial_reset" value="false"/>  <!-- COPY (2026-12-01): no reset at start; the reset raced the udev permissions after the battery swap -->
+  </include>
+</launch>

@@ -1,0 +1,25 @@
+{
+ "pixel": [
+  320.0,
+  135.0
+ ],
+ "depth": 0.386,
+ "corrected_target_bl": [
+  1.0163069691817936,
+  -0.19380979443105456,
+  -0.058322757196681674
+ ],
+ "planned_target_bl": [
+  0.9424650908526023,
+  -0.16190848811662367,
+  -0.07800000000000001
+ ],
+ "correction_m": [
+  0.07384187832919131,
+  -0.03190130631443089,
+  0.01967724280331834
+ ],
+ "correction_norm_mm": 82.8,
+ "reason": "VLA (Claude), wrist camera looking down from 0.39 m: the map target lands on bare red floor ~3 cm short of the trench grate frame and ~8 cm from the grate bars (map offset). Corrected onto solid grate metal at the lower bars (live depth 0.386 m = grate surface; openings read 0.41-0.42 m), same line as the planned approach.",
+ "model": "claude-opus-5-5 (Claude Code session) as VLA"
+}

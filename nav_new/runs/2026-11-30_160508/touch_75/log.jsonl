@@ -1,0 +1,30 @@
+{"planned_target_bl": [0.942, -0.162, -0.078], "planned_pixel": [587.4, 931.3], "base_pose": [-0.308, 0.358, -1.365], "event": "look", "t": 1796079227.464988, "ros_t": 1796079227.4649928}
+{"target": "planned", "target_bl": [0.942, -0.162, -0.078], "q_pre_deg": [18.1, -40.9, 100.5, -149.6, -90.0, -260.6], "max_joint_change_deg": 114.8, "approach_steps": 29, "event": "plan", "t": 1796079248.950236, "ros_t": 1796079248.9502385}
+{"label": "travel->pre", "n": 1, "duration": 8.017698503221826, "event": "move_start", "t": 1796079309.0785613, "ros_t": 1796079309.0785646}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796079335.8401058, "ros_t": 1796079335.8401096}
+{"planned_pixel": [325.3, 257.4], "expected_depth": 0.413, "live_depth": 0.391, "event": "look_wrist", "t": 1796079355.9032266, "ros_t": 1796079355.903232}
+{"pixel": [320.0, 135.0], "corrected_target_bl": [1.016, -0.194, -0.058], "correction_mm": [73.8, -31.9, 19.7], "reason": "VLA (Claude), wrist camera looking down from 0.39 m: the map target lands on bare red floor ~3 cm short of the trench grate frame and ~8 cm from the grate bars (map offset). Corrected onto solid grate metal at the lower bars (live depth 0.386 m = grate surface; openings read 0.41-0.42 m), same line as the planned approach.", "event": "vla_correct", "t": 1796079402.5191097, "ros_t": 1796079402.5191138}
+{"target": "corrected", "target_bl": [1.016, -0.194, -0.058], "q_pre_deg": [18.5, -36.5, 84.9, -138.4, -90.0, -260.2], "max_joint_change_deg": 15.6, "approach_steps": 29, "event": "plan", "t": 1796079431.562091, "ros_t": 1796079431.5620956}
+{"label": "travel->pre", "n": 1, "duration": 3.0, "event": "move_start", "t": 1796079470.73455, "ros_t": 1796079470.7345524}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796079480.7862914, "ros_t": 1796079480.7862928}
+{"event": "ft_zeroed", "t": 1796079500.9059286, "ros_t": 1796079500.9059513}
+{"label": "approach to 2 cm", "n": 16, "duration": 3.0, "event": "move_start", "t": 1796079501.6689658, "ros_t": 1796079501.6689677}
+{"label": "approach to 2 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796079511.7210658, "ros_t": 1796079511.7210681}
+{"label": "creep d=1.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796079511.7329347, "ros_t": 1796079511.7329383}
+{"label": "creep d=1.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796079513.7846267, "ros_t": 1796079513.7846284}
+{"label": "creep d=1.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796079513.9513795, "ros_t": 1796079513.9513829}
+{"label": "creep d=1.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796079516.0027459, "ros_t": 1796079516.0027483}
+{"label": "creep d=0.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796079516.1672392, "ros_t": 1796079516.1672425}
+{"label": "creep d=0.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796079518.2186728, "ros_t": 1796079518.218674}
+{"label": "creep d=-0.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796079518.3846958, "ros_t": 1796079518.3846974}
+{"label": "creep d=-0.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796079520.436294, "ros_t": 1796079520.436297}
+{"label": "creep d=-0.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796079520.6226888, "ros_t": 1796079520.622691}
+{"label": "creep d=-0.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796079522.6740792, "ros_t": 1796079522.6740808}
+{"contact": {"d": -0.005, "force": [-3.1205810707063684, -0.11247069862025956, -16.808558045338334], "fn": 16.808558045338334}, "stopped_at_d": -0.005, "event": "touch_result", "t": 1796079522.8373396, "ros_t": 1796079522.8373456}
+{"tag": "contact", "event": "shot", "t": 1796079543.2152414, "ros_t": 1796079543.2152448}
+{"verdict": "on_target_drain_frame", "reason": "VLM (Claude), wrist-camera image at contact: the swab head is pressed on the steel frame of the trench drain, the light strip where the grate meets the floor, directly at the grate edge - part of the drain assembly (grate/frame junction, a harbourage site). It is 1-3 cm short of the grid bars the VLA aimed for. Force contact 5 mm past the expected surface (|F| ~17 N). Map target had landed on bare floor ~8 cm away; VLA correction +74/-32/+20 mm.", "event": "vlm_verify", "t": 1796079587.020872, "ros_t": 1796079587.0208747}
+{"label": "retract to pre", "n": 22, "duration": 12.0, "event": "move_start", "t": 1796079606.7404368, "ros_t": 1796079606.740441}
+{"label": "retract to pre", "state": 1, "error_code": null, "event": "move_end", "t": 1796079638.7507427, "ros_t": 1796079638.750745}
+{"label": "pre->travel", "n": 1, "duration": 3.0, "event": "move_start", "t": 1796079638.7655494, "ros_t": 1796079638.7655506}
+{"label": "pre->travel", "state": 3, "error_code": 0, "event": "move_end", "t": 1796079648.8172805, "ros_t": 1796079648.8172815}
+{"event": "return_to_travel", "state": 3, "t": 1796079677.1541393}

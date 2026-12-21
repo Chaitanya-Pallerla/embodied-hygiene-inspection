@@ -1,0 +1,144 @@
+{
+ "created": "2026-11-30 15:29:26",
+ "map": "manual_mapping/runs/2026-11-30_144328/new_map.db",
+ "swab_tip_from_tool0_m": 0.23,
+ "selection": "risk ranking (s6) + photo review of the top 4 per zone (VLA-style step by Claude)",
+ "rejected": {
+  "2": "target lies on plain floor ~1.5 m right of the trench grate (segment merged floor + grate); not a drain swab",
+  "654": "red waste barrel merged with trough end; normal points downward; movable object"
+ },
+ "spots": [
+  {
+   "order": 1,
+   "cid": 75,
+   "label": "trench drain grate in front of hand-wash sink / apron rack",
+   "zone": 3,
+   "point": [
+    -0.274399995803833,
+    -0.5978000164031982,
+    0.18549999594688416
+   ],
+   "normal": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "height_above_floor": 0.054,
+   "base": [
+    -0.649,
+    0.052,
+    -1.5708,
+    0.224
+   ],
+   "q": [
+    1.3745,
+    1.3067,
+    -2.1368,
+    -0.7407,
+    -1.5708,
+    2.9283
+   ],
+   "reach_score": 0.263,
+   "why": "Zone 3 indicator site: trench drain grate in front of the hand-wash sink; photo shows the target on the grate; closest to the start (0.6 m)"
+  },
+  {
+   "order": 2,
+   "cid": 251,
+   "label": "stainless table top by red doors",
+   "zone": 1,
+   "point": [
+    -0.16429999470710754,
+    3.150399923324585,
+    0.9682000279426575
+   ],
+   "normal": [
+    0.04800000041723251,
+    -0.027000000700354576,
+    0.9990000128746033
+   ],
+   "height_above_floor": 0.967,
+   "base": [
+    0.355,
+    2.85,
+    2.618,
+    0.17
+   ],
+   "q": [
+    0.2291,
+    -1.8841,
+    0.993,
+    -0.7263,
+    -1.5414,
+    -1.3456
+   ],
+   "reach_score": 0.706,
+   "why": "Zone 1 food-contact: stainless table top edge by the red doors; clear 1.9 m view; flat, up-facing, 0.97 m"
+  },
+  {
+   "order": 3,
+   "cid": 391,
+   "label": "stainless work table leg",
+   "zone": 2,
+   "point": [
+    8.843400001525879,
+    7.08650016784668,
+    0.5600000023841858
+   ],
+   "normal": [
+    -0.05700000002980232,
+    -0.9490000009536743,
+    0.3100000023841858
+   ],
+   "height_above_floor": 0.516,
+   "base": [
+    8.324,
+    6.787,
+    1.5708,
+    0.209
+   ],
+   "q": [
+    -1.6059,
+    -1.0038,
+    1.6205,
+    -1.0579,
+    -0.8106,
+    -1.5808
+   ],
+   "reach_score": 0.543,
+   "why": "Zone 2: leg of the stainless work table in the carousel room, next to the round floor drain; clear view"
+  },
+  {
+   "order": 4,
+   "cid": 191,
+   "label": "stainless work table top (right of aisle)",
+   "zone": 1,
+   "point": [
+    9.074000358581543,
+    7.102200031280518,
+    1.016800045967102
+   ],
+   "normal": [
+    -0.09000000357627869,
+    -0.15800000727176666,
+    0.9829999804496765
+   ],
+   "height_above_floor": 0.973,
+   "base": [
+    8.958,
+    6.668,
+    0.7854,
+    0.21
+   ],
+   "q": [
+    1.6431,
+    -1.9895,
+    1.06,
+    -0.7943,
+    -1.672,
+    0.8062
+   ],
+   "reach_score": 0.711,
+   "why": "Zone 1 food-contact: top edge of the stainless work table in the carousel room; clear view"
+  }
+ ]
+}

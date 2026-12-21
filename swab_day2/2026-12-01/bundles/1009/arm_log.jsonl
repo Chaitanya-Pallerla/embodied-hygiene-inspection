@@ -1,0 +1,32 @@
+{"n": 28622, "event": "live_obstacles", "t": 1796145802.2687962, "ros_t": 1796145802.2687979}
+{"target": "planned", "target_bl": [1.235, 0.474, 0.57], "q_pre_deg": [72.2, -44.7, 82.7, -217.9, -107.0, -87.8], "max_joint_change_deg": 110.9, "approach_steps": 29, "event": "plan", "t": 1796145804.3682761, "ros_t": 1796145804.3682778}
+{"label": "travel->pre", "n": 1, "duration": 7.7428810087843996, "event": "move_start", "t": 1796145897.323219, "ros_t": 1796145897.32322}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796145912.824386, "ros_t": 1796145912.8243868}
+{"tag": "pre_touch", "event": "shot", "t": 1796145929.6586437, "ros_t": 1796145929.6586459}
+{"planned_pixel": [324.9, 260.3], "expected_depth": 0.414, "live_depth": 0.399, "event": "look_wrist", "t": 1796145946.5513399, "ros_t": 1796145946.5513422}
+{"pixel": [319.0, 282.0], "corrected_target_bl": [1.218, 0.484, 0.575], "correction_mm": [-16.8, 9.5, 5.1], "reason": "VLA (fresh Claude subagent), wrist view at pre-touch: planned point 56 px from a mount; moved to the centre of the four-mount gap (63 px min clearance, checked by the main session)", "event": "vla_correct", "t": 1796146007.4851568, "ros_t": 1796146007.4851587}
+{"n": 7032, "event": "live_obstacles", "t": 1796146024.3322105, "ros_t": 1796146024.3322144}
+{"target": "corrected", "target_bl": [1.218, 0.484, 0.575], "q_pre_deg": [73.7, -45.8, 83.7, -218.0, -108.5, -87.8], "max_joint_change_deg": 1.5, "approach_steps": 29, "event": "plan", "t": 1796146026.7571635, "ros_t": 1796146026.7571652}
+{"label": "travel->pre", "n": 1, "duration": 3.0, "event": "move_start", "t": 1796146043.5196216, "ros_t": 1796146043.5196228}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796146049.5809717, "ros_t": 1796146049.580973}
+{"tag": "pre_touch2", "event": "shot", "t": 1796146066.0288095, "ros_t": 1796146066.0288112}
+{"event": "ft_zeroed", "t": 1796146082.6276326, "ros_t": 1796146082.627635}
+{"label": "approach to 2 cm", "n": 16, "duration": 3.0, "event": "move_start", "t": 1796146083.3853934, "ros_t": 1796146083.3853955}
+{"label": "approach to 2 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796146089.4372733, "ros_t": 1796146089.4372745}
+{"label": "creep d=1.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796146089.4385016, "ros_t": 1796146089.4385023}
+{"label": "creep d=1.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796146090.6899114, "ros_t": 1796146090.689913}
+{"label": "creep d=1.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796146090.8640683, "ros_t": 1796146090.8640695}
+{"label": "creep d=1.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796146092.11577, "ros_t": 1796146092.1157713}
+{"label": "creep d=0.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796146092.2796752, "ros_t": 1796146092.2796762}
+{"label": "creep d=0.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796146093.5309765, "ros_t": 1796146093.5309775}
+{"label": "creep d=-0.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796146093.6963868, "ros_t": 1796146093.696389}
+{"label": "creep d=-0.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796146094.947839, "ros_t": 1796146094.9478402}
+{"label": "creep d=-0.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796146095.11265, "ros_t": 1796146095.1126513}
+{"label": "creep d=-0.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796146096.3140562, "ros_t": 1796146096.3140583}
+{"contact": {"d": -0.005, "force": [-3.0415500304087963, -4.969439657612939, -19.175101857883348], "fn": -3.8708897409847136}, "stopped_at_d": -0.005, "event": "touch_result", "t": 1796146096.4869287, "ros_t": 1796146096.4869325}
+{"tag": "contact", "event": "shot", "t": 1796146113.655148, "ros_t": 1796146113.6551502}
+{"verdict": "contact_on_target", "reason": "VLM (fresh Claude subagent): foam head flat on the bare stainless wall in the gap between mounts; left edge lightly overlaps a mount rim; 20 N stop 0.5 cm past the expected surface", "event": "vlm_verify", "t": 1796146152.0914924, "ros_t": 1796146152.091499}
+{"label": "retract to pre", "n": 22, "duration": 12.0, "event": "move_start", "t": 1796146168.907913, "ros_t": 1796146168.9079165}
+{"label": "retract to pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796146192.9101791, "ros_t": 1796146192.91018}
+{"label": "pre->travel", "n": 1, "duration": 3.0, "event": "move_start", "t": 1796146192.9242465, "ros_t": 1796146192.9242475}
+{"label": "pre->travel", "state": 3, "error_code": 0, "event": "move_end", "t": 1796146198.9757428, "ros_t": 1796146198.9757445}

@@ -1,0 +1,27 @@
+{
+ "live": true,
+ "base_pose": [
+  1.898731682523902,
+  2.7084691514254025,
+  0.10338470640714655
+ ],
+ "planned_target_bl": [
+  0.7743,
+  0.1454,
+  0.4699
+ ],
+ "normal_bl": [
+  0.253,
+  -0.197,
+  0.947
+ ],
+ "tilt_deg": null,
+ "source": "swab_day2 spot 1015",
+ "label": "carousel BASIN floor, residue (look-down view)",
+ "surface_target_bl": [
+  0.7743,
+  0.1454,
+  0.4699
+ ],
+ "note": "basin floor (sloped ~18 deg); SAFETY STAND-OFF: pre-touch 20 cm from the surface along the local normal; camera = wrist_2 model | stand-off check passed (live depth within 2.4 cm): planned target = real surface point"
+}

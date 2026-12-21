@@ -1,0 +1,7 @@
+{"n": 12824, "event": "live_obstacles", "t": 1796148916.718491, "ros_t": 1796148916.7184944}
+{"target": "planned", "target_bl": [1.183, 0.204, 0.685], "q_pre_deg": [61.0, -69.9, 57.8, -122.7, -113.7, -323.6], "max_joint_change_deg": 70.4, "approach_steps": 29, "event": "plan", "t": 1796148918.7178411, "ros_t": 1796148918.7178433}
+{"label": "travel->pre", "n": 1, "duration": 4.915680204655022, "event": "move_start", "t": 1796149006.0701704, "ros_t": 1796149006.0701723}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796149011.0217547, "ros_t": 1796149011.021756}
+{"tag": "pre_touch", "event": "shot", "t": 1796149028.180846, "ros_t": 1796149028.18085}
+{"planned_pixel": [325.3, 259.5], "expected_depth": 0.413, "live_depth": 0.317, "event": "look_wrist", "t": 1796149045.013786, "ros_t": 1796149045.0137887}
+{"event": "touch_aborted", "t": 1796149062.7608473, "reason": "pre-touch check: planned contact pixel lies on the drum RIM; live depth 0.317 m vs expected 0.413 m (9.6 cm short) -> look-in camera-pose height error; backing out the way it came"}

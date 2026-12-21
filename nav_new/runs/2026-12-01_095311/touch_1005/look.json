@@ -1,0 +1,22 @@
+{
+ "live": true,
+ "base_pose": [
+  11.873108681013592,
+  0.24250368174379178,
+  -1.65673721892347
+ ],
+ "planned_target_bl": [
+  1.235,
+  0.134,
+  0.535
+ ],
+ "normal_bl": [
+  -0.2573088681323088,
+  -0.02791853306050962,
+  0.9659258262890683
+ ],
+ "tilt_deg": 15.0,
+ "source": "swab_day2 spot 1005",
+ "label": "stainless trough interior (basin)",
+ "note": "PLANNING TEST: rail top (pixel ~320,326 in f078, top edge z 0.528 bl), swab from above tilted 30 deg toward the robot; trough face below the rail failed the path check (5.1 cm from the rail)"
+}

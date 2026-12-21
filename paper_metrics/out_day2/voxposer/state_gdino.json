@@ -1,0 +1,201 @@
+{
+ "d2_table_leg": {
+  "scene": "d2_table_leg",
+  "code": "affordance_map = get_empty_affordance_map()\nleg = parse_query_obj('stainless steel table leg')\n(min_x, min_y, min_z), (max_x, max_y, max_z) = leg.aabb\ncenter_x, center_y, center_z = leg.position\n# touch the leg's front face (the side facing the robot), at mid height\nx = min_x\ny = center_y\nz = (min_z + max_z) // 2\naffordance_map = set_voxel_by_radius(affordance_map, np.array([x, y, z]), radius_cm=1, value=1)\nret_val = affordance_map\n",
+  "error": "too few 3D points for 'stainless steel table leg'",
+  "perception": [
+   {
+    "query": "stainless steel table leg",
+    "box": [
+     0.6437301635742188,
+     205.96514892578125,
+     72.14384460449219,
+     475.5016174316406
+    ],
+    "score": 0.4079385995864868,
+    "mask_px": 5220,
+    "points": 0
+   }
+  ]
+ },
+ "d2_trough_panel": {
+  "scene": "d2_trough_panel",
+  "code": "affordance_map = get_empty_affordance_map()\npanel = parse_query_obj('stainless steel front panel of the evisceration trough')\n(min_x, min_y, min_z), (max_x, max_y, max_z) = panel.aabb\ncenter_x, center_y, center_z = panel.position\nx = min_x\ny = center_y\nz = center_z\naffordance_map = set_voxel_by_radius(affordance_map, np.array([x, y, z]), radius_cm=1, value=1)\nret_val = affordance_map\n",
+  "goal_voxel": [
+   33,
+   64,
+   40
+  ],
+  "goal_bl": [
+   0.652,
+   0.082,
+   0.488
+  ],
+  "dist_to_nearest_surface_mm": 49.4,
+  "n_affordance_voxels": 1,
+  "perception": [
+   {
+    "query": "stainless steel front panel of the evisceration trough",
+    "box": [
+     1.6339492797851562,
+     56.136619567871094,
+     638.0656127929688,
+     400.94622802734375
+    ],
+    "score": 0.4095102548599243,
+    "mask_px": 131021,
+    "points": 129808
+   }
+  ]
+ },
+ "d2_shackle": {
+  "scene": "d2_shackle",
+  "code": "affordance_map = get_empty_affordance_map()\nshackle = parse_query_obj('hanging overhead shackle')\n(min_x, min_y, min_z), (max_x, max_y, max_z) = shackle.aabb\ncenter_x, center_y, center_z = shackle.position\nx = center_x\ny = center_y\nz = min_z\naffordance_map = set_voxel_by_radius(affordance_map, np.array([x, y, z]), radius_cm=1, value=1)\nret_val = affordance_map\n",
+  "goal_voxel": [
+   61,
+   67,
+   55
+  ],
+  "goal_bl": [
+   1.072,
+   0.13,
+   0.744
+  ],
+  "dist_to_nearest_surface_mm": 345.2,
+  "n_affordance_voxels": 1,
+  "perception": [
+   {
+    "query": "hanging overhead shackle",
+    "box": [
+     1.3504409790039062,
+     1.3037681579589844,
+     638.1216430664062,
+     478.0181579589844
+    ],
+    "score": 0.5865678787231445,
+    "mask_px": 161285,
+    "points": 22183
+   }
+  ]
+ },
+ "d2_drum_outside": {
+  "scene": "d2_drum_outside",
+  "code": "affordance_map = get_empty_affordance_map()\ndrum = parse_query_obj('defeathering drum')\n(min_x, min_y, min_z), (max_x, max_y, max_z) = drum.aabb\ncenter_x, center_y, center_z = drum.position\n# outside wall facing the robot: the near side of the drum (smallest x), at mid height\nx = int(min_x)\ny = int(center_y)\nz = int((min_z + max_z) // 2)\naffordance_map = set_voxel_by_radius(affordance_map, np.array([x, y, z]), radius_cm=1, value=1)\nret_val = affordance_map\n",
+  "goal_voxel": [
+   42,
+   85,
+   39
+  ],
+  "goal_bl": [
+   0.788,
+   0.418,
+   0.472
+  ],
+  "dist_to_nearest_surface_mm": 115.6,
+  "n_affordance_voxels": 1,
+  "perception": [
+   {
+    "query": "defeathering drum",
+    "box": [
+     0.8819103240966797,
+     238.27088928222656,
+     245.62644958496094,
+     478.72332763671875
+    ],
+    "score": 0.6813673377037048,
+    "mask_px": 47209,
+    "points": 46778
+   }
+  ]
+ },
+ "d2_drum_inside": {
+  "scene": "d2_drum_inside",
+  "code": "affordance_map = get_empty_affordance_map()\nfinger = parse_query_obj('rubber picker finger inside the defeathering drum')\n(min_x, min_y, min_z), (max_x, max_y, max_z) = finger.aabb\ncenter_x, center_y, center_z = finger.position\nx = center_x\ny = center_y\nz = center_z\naffordance_map = set_voxel_by_radius(affordance_map, np.array([x, y, z]), radius_cm=1, value=1)\nret_val = affordance_map\n",
+  "goal_voxel": [
+   56,
+   70,
+   55
+  ],
+  "goal_bl": [
+   0.997,
+   0.178,
+   0.744
+  ],
+  "dist_to_nearest_surface_mm": 72.0,
+  "n_affordance_voxels": 1,
+  "perception": [
+   {
+    "query": "rubber picker finger inside the defeathering drum",
+    "box": [
+     1.9916915893554688,
+     1.8803787231445312,
+     606.3094482421875,
+     478.37408447265625
+    ],
+    "score": 0.624610424041748,
+    "mask_px": 69273,
+    "points": 69253
+   }
+  ]
+ },
+ "d2_table_top": {
+  "scene": "d2_table_top",
+  "code": "affordance_map = get_empty_affordance_map()\ntable = parse_query_obj('stainless steel table')\n(min_x, min_y, min_z), (max_x, max_y, max_z) = table.aabb\ncenter_x, center_y, center_z = table.position\nx = center_x\ny = center_y\nz = max_z\naffordance_map = set_voxel_by_radius(affordance_map, np.array([x, y, z]), radius_cm=1, value=1)\nret_val = affordance_map\n",
+  "goal_voxel": [
+   67,
+   83,
+   62
+  ],
+  "goal_bl": [
+   1.162,
+   0.386,
+   0.862
+  ],
+  "dist_to_nearest_surface_mm": 91.0,
+  "n_affordance_voxels": 1,
+  "perception": [
+   {
+    "query": "stainless steel table",
+    "box": [
+     0.6664657592773438,
+     0.34708499908447266,
+     522.8846435546875,
+     453.9022521972656
+    ],
+    "score": 0.5750688910484314,
+    "mask_px": 138042,
+    "points": 102157
+   }
+  ]
+ },
+ "d2_basin": {
+  "scene": "d2_basin",
+  "code": "affordance_map = get_empty_affordance_map()\nbasin = parse_query_obj('stainless steel carousel basin')\n(min_x, min_y, min_z), (max_x, max_y, max_z) = basin.aabb\ncenter_x, center_y, center_z = basin.position\nx = int(center_x)\ny = int(center_y)\n# find the lowest occupied voxel of the basin at its centre column (the floor surface)\ncolumn = np.where(basin.occupancy_map[x, y, :])[0]\nif len(column) > 0:\n    z = int(column.max()) if column.max() < max_z else int(column.min())\nelse:\n    z = int(min_z)\naffordance_map[x, y, z] = 1\nret_val = affordance_map\n",
+  "goal_voxel": [
+   56,
+   63,
+   35
+  ],
+  "goal_bl": [
+   0.997,
+   0.066,
+   0.404
+  ],
+  "dist_to_nearest_surface_mm": 10.9,
+  "n_affordance_voxels": 1,
+  "perception": [
+   {
+    "query": "stainless steel carousel basin",
+    "box": [
+     0.6589698791503906,
+     0.6424856185913086,
+     638.4791259765625,
+     478.90704345703125
+    ],
+    "score": 0.8964883089065552,
+    "mask_px": 240232,
+    "points": 240047
+   }
+  ]
+ }
+}

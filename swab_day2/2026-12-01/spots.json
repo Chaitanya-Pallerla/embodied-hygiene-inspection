@@ -1,0 +1,589 @@
+{
+ "1001": {
+  "id": 1001,
+  "label": "black utility cart deck",
+  "frame": 3,
+  "pixel": [
+   235,
+   345
+  ],
+  "depth_m": 2.87,
+  "surface": "top",
+  "point_bl_at_frame": [
+   3.1665,
+   0.5106,
+   -0.0028
+  ],
+  "height_above_floor": 0.129,
+  "normal_bl_at_frame": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "point_map_xy": [
+   3.368,
+   1.239
+  ],
+  "normal_map": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "base_pose_at_frame": [
+   0.4452201598032446,
+   -0.0814711672292973,
+   0.26458611987561476
+  ],
+  "plane_points": 25,
+  "picked_t": 1796140598.6362977,
+  "status": "skipped",
+  "skip_reason": "operator: skip the cart deck, pick a table leg instead",
+  "skip_t": 1796140898.0781667
+ },
+ "1002": {
+  "id": 1002,
+  "label": "stainless table leg, right-side row",
+  "frame": 21,
+  "pixel": [
+   622,
+   280
+  ],
+  "depth_m": 4.171,
+  "surface": "side",
+  "point_bl_at_frame": [
+   4.4847,
+   -1.9761,
+   0.143
+  ],
+  "height_above_floor": 0.275,
+  "normal_bl_at_frame": [
+   -0.89,
+   0.456,
+   0.0
+  ],
+  "point_map_xy": [
+   7.175,
+   -0.529
+  ],
+  "normal_map": [
+   -0.971,
+   0.24,
+   0.0
+  ],
+  "base_pose_at_frame": [
+   2.3567654419731947,
+   0.365470351312837,
+   0.23158985487007308
+  ],
+  "plane_points": 17,
+  "picked_t": 1796140915.9122932,
+  "normal_note": "thin leg: normal = horizontal direction toward the camera"
+ },
+ "1003": {
+  "id": 1003,
+  "label": "overhead shackle, right line",
+  "frame": 57,
+  "pixel": [
+   533,
+   42
+  ],
+  "depth_m": 1.763,
+  "surface": "side",
+  "point_bl_at_frame": [
+   2.1596,
+   -0.4855,
+   1.1617
+  ],
+  "height_above_floor": 1.294,
+  "normal_bl_at_frame": [
+   -0.26,
+   0.966,
+   0.0
+  ],
+  "point_map_xy": [
+   8.099,
+   -0.793
+  ],
+  "normal_map": [
+   -0.14,
+   0.99,
+   0.0
+  ],
+  "base_pose_at_frame": [
+   6.0145671102074285,
+   -0.04888241231511811,
+   -0.12173388776980473
+  ],
+  "plane_points": 342,
+  "picked_t": 1796141613.9673438,
+  "status": "skipped",
+  "skip_reason": "not reachable: hangs against the wall above the trough row; depth at the pick is the wall; operator chose the left line instead",
+  "skip_t": 1796141706.4346828
+ },
+ "1004": {
+  "id": 1004,
+  "label": "overhead shackle, left line",
+  "frame": 64,
+  "pixel": [
+   58,
+   178
+  ],
+  "depth_m": 8.343,
+  "surface": "side",
+  "point_bl_at_frame": [
+   8.7426,
+   3.6644,
+   0.8737
+  ],
+  "height_above_floor": 1.006,
+  "normal_bl_at_frame": [
+   -0.922,
+   -0.387,
+   0.0
+  ],
+  "point_map_xy": [
+   15.116,
+   2.451
+  ],
+  "normal_map": [
+   -0.965,
+   -0.262,
+   0.0
+  ],
+  "base_pose_at_frame": [
+   5.9685782074929135,
+   -0.034965804727134814,
+   -0.13151459907654903
+  ],
+  "plane_points": 2,
+  "picked_t": 1796141746.2061152
+ },
+ "1005": {
+  "id": 1005,
+  "label": "stainless trough interior (basin)",
+  "frame": 78,
+  "pixel": [
+   160,
+   430
+  ],
+  "depth_m": 0.841,
+  "surface": "side",
+  "point_bl_at_frame": [
+   1.1647,
+   0.3547,
+   0.3906
+  ],
+  "height_above_floor": 0.523,
+  "normal_bl_at_frame": [
+   -0.408,
+   0.913,
+   0.0
+  ],
+  "point_map_xy": [
+   12.126,
+   -0.948
+  ],
+  "normal_map": [
+   0.945,
+   0.328,
+   0.0
+  ],
+  "base_pose_at_frame": [
+   11.87310868101364,
+   0.24250368174379577,
+   -1.65673721892347
+  ],
+  "plane_points": 975,
+  "picked_t": 1796142150.7076545
+ },
+ "1006": {
+  "id": 1006,
+  "label": "stainless trough front panel between the rails (evisceration line)",
+  "frame": 110,
+  "pixel": [
+   300,
+   195
+  ],
+  "depth_m": 0.432,
+  "surface": "side",
+  "point_bl_at_frame": [
+   0.8052,
+   0.1563,
+   0.5562
+  ],
+  "height_above_floor": 0.688,
+  "normal_bl_at_frame": [
+   -0.938,
+   -0.347,
+   0.0
+  ],
+  "point_map_xy": [
+   12.008,
+   -0.358
+  ],
+  "normal_map": [
+   -0.307,
+   0.952,
+   0.0
+  ],
+  "base_pose_at_frame": [
+   11.886065572783535,
+   0.45349381465664307,
+   -1.612778998558734
+  ],
+  "plane_points": 7684,
+  "camera_pose_source": "FK (arm not in travel pose)",
+  "picked_t": 1796142686.5455387
+ },
+ "1007": {
+  "id": 1007,
+  "label": "overhead shackle prong, left (operator-directed target, current position)",
+  "frame": 165,
+  "pixel": [
+   180,
+   420
+  ],
+  "depth_m": 0.928,
+  "surface": "side",
+  "point_bl_at_frame": [
+   1.1238,
+   0.3434,
+   1.0851
+  ],
+  "height_above_floor": 1.217,
+  "normal_bl_at_frame": [
+   -0.957,
+   -0.291,
+   0.0
+  ],
+  "point_map_xy": [
+   12.181,
+   -0.684
+  ],
+  "normal_map": [
+   -0.251,
+   0.968,
+   0.0
+  ],
+  "base_pose_at_frame": [
+   11.886054748448693,
+   0.4532370244261924,
+   -1.6132521569010863
+  ],
+  "plane_points": 1286,
+  "camera_pose_source": "FK (camera rides on the wrist)",
+  "picked_t": 1796143732.4150867
+ },
+ "1008": {
+  "id": 1008,
+  "label": "defeathering drum (Yardbird), outside wall between finger mounts",
+  "frame": 238,
+  "pixel": [
+   137,
+   346
+  ],
+  "depth_m": 0.896,
+  "surface": "side",
+  "point_bl_at_frame": [
+   1.2291,
+   0.4037,
+   0.4919
+  ],
+  "height_above_floor": 0.624,
+  "normal_bl_at_frame": [
+   -0.895,
+   -0.447,
+   0.0
+  ],
+  "point_map_xy": [
+   20.129,
+   1.862
+  ],
+  "normal_map": [
+   -0.949,
+   -0.316,
+   0.0
+  ],
+  "base_pose_at_frame": [
+   18.854980778592612,
+   1.6366372655058417,
+   -0.14236474019575143
+  ],
+  "plane_points": 2207,
+  "camera_pose_source": "travel-pose calibration",
+  "picked_t": 1796145093.6194875
+ },
+ "1009": {
+  "id": 1009,
+  "label": "defeathering drum, outside, plain band below the label (retry)",
+  "frame": 238,
+  "pixel": [
+   92,
+   293
+  ],
+  "depth_m": 0.891,
+  "surface": "side",
+  "point_bl_at_frame": [
+   1.2312,
+   0.4691,
+   0.5699
+  ],
+  "height_above_floor": 0.702,
+  "normal_bl_at_frame": [
+   -0.984,
+   -0.176,
+   0.0
+  ],
+  "point_map_xy": [
+   20.14,
+   1.926
+  ],
+  "normal_map": [
+   -0.999,
+   -0.035,
+   0.0
+  ],
+  "base_pose_at_frame": [
+   18.854980778592612,
+   1.6366372655058417,
+   -0.14236474019575143
+  ],
+  "plane_points": 2357,
+  "camera_pose_source": "travel-pose calibration",
+  "picked_t": 1796145783.4418373
+ },
+ "1010": {
+  "id": 1010,
+  "label": "defeathering drum INSIDE: tip of an upright rubber picker finger (bottom plate)",
+  "frame": 334,
+  "pixel": [
+   390,
+   178
+  ],
+  "depth_m": 0.727,
+  "surface": "top",
+  "point_bl_at_frame": [
+   1.0393,
+   0.1879,
+   0.4945
+  ],
+  "height_above_floor": 0.627,
+  "normal_bl_at_frame": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "point_map_xy": [
+   20.419,
+   1.963
+  ],
+  "normal_map": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "base_pose_at_frame": [
+   19.40375318286747,
+   1.6708184819921859,
+   0.10094599744222067
+  ],
+  "plane_points": 52,
+  "camera_pose_source": "FK",
+  "picked_t": 1796146966.9684584
+ },
+ "1011": {
+  "id": 1011,
+  "label": "defeathering drum INSIDE: picker finger tip, right inner wall near the rim",
+  "frame": 404,
+  "pixel": [
+   510,
+   330
+  ],
+  "depth_m": 0.616,
+  "surface": "side",
+  "point_bl_at_frame": [
+   1.1783,
+   0.1961,
+   0.6849
+  ],
+  "height_above_floor": 0.817,
+  "normal_bl_at_frame": [
+   -0.348,
+   0.937,
+   0.0
+  ],
+  "point_map_xy": [
+   20.493,
+   2.015
+  ],
+  "normal_map": [
+   -0.469,
+   0.883,
+   0.0
+  ],
+  "base_pose_at_frame": [
+   19.35091107109164,
+   1.665545490759196,
+   0.13230111959299112
+  ],
+  "plane_points": 1283,
+  "camera_pose_source": "FK (look-in, raised 6 cm; height error up to ~10-15 cm in these poses)",
+  "picked_t": 1796148884.441889
+ },
+ "1012": {
+  "id": 1012,
+  "label": "defeathering drum INSIDE: picker finger tip (from the pre-touch close-up)",
+  "frame": 421,
+  "pixel": [
+   437,
+   352
+  ],
+  "depth_m": 0.451,
+  "surface": "side",
+  "point_bl_at_frame": [
+   1.2804,
+   0.2392,
+   0.7353
+  ],
+  "height_above_floor": 0.867,
+  "normal_bl_at_frame": [
+   -0.955,
+   0.297,
+   0.0
+  ],
+  "point_map_xy": [
+   20.589,
+   2.072
+  ],
+  "normal_map": [
+   -0.986,
+   0.169,
+   0.0
+  ],
+  "base_pose_at_frame": [
+   19.35091107109164,
+   1.665545490759196,
+   0.13230111959299112
+  ],
+  "plane_points": 1151,
+  "camera_pose_source": "FK at the 1011 pre-touch pose",
+  "picked_t": 1796149136.2958593
+ },
+ "1013": {
+  "id": 1013,
+  "label": "defeathering drum INSIDE: bottom-plate picker finger tip (closest with depth)",
+  "frame": 425,
+  "pixel": [
+   142,
+   339
+  ],
+  "depth_m": 0.679,
+  "surface": "top",
+  "point_bl_at_frame": [
+   0.9194,
+   -0.085,
+   0.5795
+  ],
+  "height_above_floor": 0.711,
+  "normal_bl_at_frame": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "point_map_xy": [
+   20.369,
+   1.626
+  ],
+  "normal_map": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "base_pose_at_frame": [
+   19.445948094004176,
+   1.6544778536069247,
+   0.06137657097377598
+  ],
+  "plane_points": 2493,
+  "camera_pose_source": "FK (current look-in pose)",
+  "picked_t": 1796149370.5350654
+ },
+ "1014": {
+  "id": 1014,
+  "label": "stainless TABLE TOP, wet panel (look-down view)",
+  "frame": 484,
+  "pixel": [
+   360,
+   175
+  ],
+  "depth_m": 0.685,
+  "surface": "top",
+  "point_bl_at_frame": [
+   1.0342,
+   0.3104,
+   0.7663
+  ],
+  "height_above_floor": 0.898,
+  "normal_bl_at_frame": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "point_map_xy": [
+   17.813,
+   -0.738
+  ],
+  "normal_map": [
+   0.0,
+   -0.0,
+   1.0
+  ],
+  "base_pose_at_frame": [
+   18.57702759675893,
+   0.025130322070960665,
+   -2.64820049629377
+  ],
+  "plane_points": 2735,
+  "camera_pose_source": "wrist_2-mounted camera model (frame 5) + table-plane fit (-3.1/-11.1 deg, -1.6 cm, IQR 4.3 mm; accepted by the main session above the 10 deg default: well-conditioned plane). FK-wrist_3 pose kept in f484_fk6.json",
+  "picked_t": 1796150477.9124095
+ },
+ "1015": {
+  "id": 1015,
+  "label": "carousel BASIN floor, residue (look-down view)",
+  "frame": 545,
+  "pixel": [
+   210,
+   330
+  ],
+  "depth_m": 0.464,
+  "surface": "top",
+  "point_bl_at_frame": [
+   0.7743,
+   0.1454,
+   0.4699
+  ],
+  "height_above_floor": 0.602,
+  "normal_bl_at_frame": [
+   0.253,
+   -0.197,
+   0.947
+  ],
+  "point_map_xy": [
+   2.654,
+   2.933
+  ],
+  "normal_map": [
+   0.272,
+   -0.17,
+   0.947
+  ],
+  "base_pose_at_frame": [
+   1.8984175928510538,
+   2.709342142178616,
+   0.10289005852728289
+  ],
+  "plane_points": 1549,
+  "camera_pose_source": "wrist_2 camera model (frame 5), no table correction (it does not transfer: basin floor tilt 50 deg with it, 17.6 deg without)",
+  "picked_t": 1796151533.7182996
+ }
+}

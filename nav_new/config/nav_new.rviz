@@ -1,0 +1,129 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+  - Class: rviz/Tool Properties
+    Name: Tool Properties
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Background Color: 30; 30; 34
+    Fixed Frame: map
+    Frame Rate: 20
+  Displays:
+    - Class: rviz/PointCloud2
+      Name: New map 3D (2026-11-30)
+      Topic: /rtabmap/cloud_map
+      Style: Points
+      Size (Pixels): 2
+      Color Transformer: RGB8
+      Decay Time: 0
+      Queue Size: 2
+      Enabled: true
+    - Class: rviz/PointCloud2
+      Name: Camera obstacles (live)
+      Topic: /nav_new/camera_obstacles
+      Style: Points
+      Size (Pixels): 2
+      Color Transformer: FlatColor
+      Color: 255; 0; 255
+      Decay Time: 0
+      Queue Size: 2
+      Enabled: true
+    - Class: rviz/Map
+      Name: New map (localization)
+      Topic: /map
+      Color Scheme: map
+      Alpha: 0.35
+      Enabled: true
+    - Class: rviz/Map
+      Name: Global costmap
+      Topic: /move_base/global_costmap/costmap
+      Color Scheme: costmap
+      Alpha: 0.35
+      Enabled: false
+    - Class: rviz/Map
+      Name: Local costmap (live obstacles)
+      Topic: /move_base/local_costmap/costmap
+      Color Scheme: costmap
+      Alpha: 0.6
+      Enabled: true
+    - Class: rviz/MarkerArray
+      Name: Loop waypoints
+      Marker Topic: /loop_mission/waypoints
+      Enabled: true
+    - Class: rviz/Path
+      Name: Global plan
+      Topic: /move_base/NavfnROS/plan
+      Color: 0; 255; 0
+      Line Style: Billboards
+      Line Width: 0.05
+      Enabled: true
+    - Class: rviz/Path
+      Name: Local plan
+      Topic: /move_base/DWAPlannerROS/local_plan
+      Color: 255; 255; 0
+      Line Style: Billboards
+      Line Width: 0.05
+      Enabled: true
+    - Class: rviz/Axes
+      Name: Robot position (red = forward)
+      Reference Frame: base_link
+      Length: 1.2
+      Radius: 0.08
+      Enabled: true
+    - Class: rviz/RobotModel
+      Name: Husky + UR5e
+      Robot Description: robot_description
+      Alpha: 1
+      Enabled: true
+    - Class: rviz/LaserScan
+      Name: Front lidar
+      Topic: /front/scan_filtered
+      Size (m): 0.05
+      Color Transformer: FlatColor
+      Color: 255; 60; 60
+      Enabled: true
+    - Class: rviz/PointCloud2
+      Name: Camera obstacles (rtabmap)
+      Topic: /rtabmap/cloud_obstacles
+      Size (m): 0.04
+      Color Transformer: FlatColor
+      Color: 255; 140; 0
+      Enabled: false
+    - Class: rviz/PoseWithCovariance
+      Name: Localization pose
+      Topic: /rtabmap/localization_pose
+      Enabled: true
+    - Class: rviz/Pose
+      Name: Current goal
+      Topic: /move_base/current_goal
+      Color: 255; 0; 255
+      Enabled: true
+    - Class: rviz/Image
+      Name: Camera
+      Image Topic: /camera/color/image_raw
+      Transport Hint: compressed
+      Enabled: true
+  Tools:
+    - Class: rviz/Interact
+      Hide Inactive Objects: true
+    - Class: rviz/MoveCamera
+    - Class: rviz/Select
+    - Class: rviz/SetInitialPose
+      Topic: /initialpose
+    - Class: rviz/Measure
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Name: Current View
+      Distance: 22
+      Focal Point:
+        X: 12
+        Y: 2
+        Z: 0
+      Pitch: 0.75
+      Yaw: 3.6
+      Target Frame: map
+Window Geometry:
+  Width: 1600
+  Height: 1000

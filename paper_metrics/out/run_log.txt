@@ -1,0 +1,218 @@
+{
+ "mapping": {
+  "duration_s": 959.2,
+  "nodes": 921,
+  "global_loop_closures": 130,
+  "local_space_closures": 268,
+  "db_size_MB": 598.7,
+  "path_m": 50.36,
+  "moving_s": 731.9,
+  "mean_speed_moving": 0.068,
+  "max_speed": 0.174,
+  "max_abs_w": 0.131,
+  "in_place_rotation_samples": 51,
+  "in_place_rotation_s": 6.55,
+  "min_turn_radius_m": 0.3,
+  "p5_turn_radius_m": 0.67,
+  "reverse_s": 0.9
+ },
+ "navigation_new_map": {
+  "autonomous_segments": 8,
+  "finished": 2,
+  "safe_stops": 3,
+  "operator_stops": 3,
+  "waypoints_reached": 26,
+  "waypoints_skipped": 11,
+  "waypoint_success_rate": 0.703,
+  "waypoint_success_ci95": [
+   0.542,
+   0.825
+  ],
+  "failed_attempts": 24,
+  "autonomous_path_m": 81.2,
+  "autonomous_time_s": 1278.0,
+  "mean_speed_while_moving": {
+   "n": 8,
+   "mean": 0.0696,
+   "std": 0.0023,
+   "median": 0.0695,
+   "min": 0.067,
+   "max": 0.073
+  },
+  "waypoint_leg_time_s": {
+   "n": 26,
+   "mean": 34.0462,
+   "std": 8.8387,
+   "median": 34.85,
+   "min": 7.7,
+   "max": 46.6
+  },
+  "spot_routes_completed": 2,
+  "operator_maneuvers": 13,
+  "operator_maneuver_m": 7.79,
+  "maneuvers_stopped_by_sensor": 4,
+  "interventions": 19,
+  "mean_distance_between_interventions_m": 4.28,
+  "final_goal_errors": [
+   {
+    "wp": "wp99",
+    "xy_err_m": 0.171,
+    "yaw_err_deg": 6.0,
+    "event_xy_err_m": 0.142
+   },
+   {
+    "wp": "wp98",
+    "xy_err_m": 0.102,
+    "yaw_err_deg": -54.8,
+    "event_xy_err_m": 0.106
+   }
+  ],
+  "localize_after_start_s": {
+   "n": 8,
+   "mean": 2.4,
+   "std": 4.3805,
+   "median": 1.1,
+   "min": 0.1,
+   "max": 13.1
+  }
+ },
+ "safety_new_map": {
+  "measured_in_place_rotation_s": 0.0,
+  "measured_in_place_rotation_samples": 0,
+  "commanded_in_place_rotation_msgs": 0,
+  "max_measured_abs_w": 0.084,
+  "max_commanded_abs_w": 0.08,
+  "max_measured_speed": 0.09,
+  "min_turn_radius_m": 0.48,
+  "p5_turn_radius_m": 0.63,
+  "guard_spin_blocked": 525,
+  "guard_radius_limited": 0,
+  "guard_wmax_limited": 0,
+  "guard_reverse_blocked": 0,
+  "guard_arm_stops": 0,
+  "arm_in_travel_pose_frac": 1.0,
+  "min_front_lidar_m": 0.4,
+  "p1_front_lidar_m": 0.4,
+  "p5_front_lidar_m": {
+   "n": 8,
+   "mean": 0.663,
+   "std": 0.3834,
+   "median": 0.542,
+   "min": 0.4,
+   "max": 1.534
+  },
+  "cmd_min_turn_radius_m": 0.75,
+  "cmd_min_turn_radius_autonomous_m": 0.75,
+  "collisions_reported": 0
+ },
+ "localization_new_map": {
+  "accepted_per_min": {
+   "n": 8,
+   "mean": 75.0113,
+   "std": 13.7624,
+   "median": 82.82,
+   "min": 49.13,
+   "max": 85.43
+  },
+  "max_gap_s": 25.3,
+  "jump_median_m": {
+   "n": 8,
+   "mean": 0.0063,
+   "std": 0.0027,
+   "median": 0.005,
+   "min": 0.004,
+   "max": 0.011
+  },
+  "jump_p95_m": {
+   "n": 8,
+   "mean": 0.0253,
+   "std": 0.0079,
+   "median": 0.023,
+   "min": 0.016,
+   "max": 0.041
+  }
+ },
+ "touch_summary": {
+  "attempts": 4,
+  "force_confirmed_contacts": 2,
+  "contacts_on_intended_object": 3,
+  "contact_rate": 0.75,
+  "contact_ci95": [
+   0.301,
+   0.954
+  ],
+  "map_error_mm": {
+   "n": 4,
+   "mean": 125.275,
+   "std": 43.3495,
+   "median": 120.75,
+   "min": 82.8,
+   "max": 176.8
+  },
+  "vla_correction_mm": {
+   "n": 4,
+   "mean": 89.6,
+   "std": 45.4781,
+   "median": 89.85,
+   "min": 34.1,
+   "max": 144.6
+  },
+  "planned_pixel_off_surface": 2,
+  "contact_offset_cm": {
+   "n": 2,
+   "mean": 0.75,
+   "std": 0.3536,
+   "median": 0.75,
+   "min": 0.5,
+   "max": 1.0
+  },
+  "peak_force_N": {
+   "n": 2,
+   "mean": 18.65,
+   "std": 2.192,
+   "median": 18.65,
+   "min": 17.1,
+   "max": 20.2
+  },
+  "arm_cycle_s": {
+   "n": 4,
+   "mean": 829.35,
+   "std": 530.721,
+   "median": 626.4,
+   "min": 449.7,
+   "max": 1614.9
+  },
+  "arm_motion_s": {
+   "n": 4,
+   "mean": 108.225,
+   "std": 17.5118,
+   "median": 107.35,
+   "min": 89.3,
+   "max": 128.9
+  },
+  "arm_moves": 50,
+  "arm_moves_timed_out": 4,
+  "self_collisions": 0,
+  "claude_calls": {
+   "vla_corrections": 4,
+   "vlm_verifications": 3,
+   "vlm_segment_labels": 242,
+   "photo_review_rejections": 4
+  }
+ }
+}
+segments:
+{'run': 'old_map_loop', 'map': 'July map (old)', 'route': 'waypoints_loop', 'goals_planned': 17, 'passed': 3, 'reached': 0, 'skipped': 1, 'failed_attempts': 2, 'end': 'timeout (battery out)', 'duration_s': 104.9, 'path_m': 7.33, 'mean_speed_moving': 0.075, 'max_abs_w': 0.082, 'in_place_rotation_s': 0.0, 'min_turn_radius_m': 0.7, 'cmd_in_place_rotation_msgs': 0, 'guard_spin_blocked': 3, 'guard_radius_limited': 0, 'min_front_lidar_m': 0.4, 'arm_in_travel_pose_frac': 0.9467, 'loc_accepted_per_min': None, 'loc_max_gap_s': None, 'localize_s': 5.1}
+{'run': '2026-11-30_155145', 'map': 'new map', 'route': 'route_to_spot3', 'goals_planned': 14, 'passed': 3, 'reached': 0, 'skipped': 2, 'failed_attempts': 4, 'end': 'safe_stop', 'duration_s': 157.0, 'path_m': 8.85, 'mean_speed_moving': 0.067, 'max_abs_w': 0.08, 'in_place_rotation_s': 0.0, 'min_turn_radius_m': 0.76, 'cmd_in_place_rotation_msgs': 0, 'guard_spin_blocked': 120, 'guard_radius_limited': 0, 'min_front_lidar_m': 0.4, 'arm_in_travel_pose_frac': 1.0, 'loc_accepted_per_min': 85.2, 'loc_max_gap_s': 1.4, 'localize_s': 0.2}
+{'run': '2026-11-30_160508', 'map': 'new map', 'route': 'route_to_spot3', 'goals_planned': 11, 'passed': 0, 'reached': 0, 'skipped': 2, 'failed_attempts': 4, 'end': 'safe_stop', 'duration_s': 39.5, 'path_m': 1.89, 'mean_speed_moving': 0.071, 'max_abs_w': 0.066, 'in_place_rotation_s': 0.0, 'min_turn_radius_m': 0.95, 'cmd_in_place_rotation_msgs': 0, 'guard_spin_blocked': 6, 'guard_radius_limited': 0, 'min_front_lidar_m': 0.492, 'arm_in_travel_pose_frac': 1.0, 'loc_accepted_per_min': 85.16, 'loc_max_gap_s': 0.8, 'localize_s': 0.1}
+{'run': '2026-11-30_160508', 'map': 'new map', 'route': 'route_to_spot3', 'goals_planned': 10, 'passed': 7, 'reached': 1, 'skipped': 2, 'failed_attempts': 4, 'end': 'finished', 'duration_s': 344.8, 'path_m': 22.9, 'mean_speed_moving': 0.07, 'max_abs_w': 0.084, 'in_place_rotation_s': 0.0, 'min_turn_radius_m': 0.48, 'cmd_in_place_rotation_msgs': 0, 'guard_spin_blocked': 139, 'guard_radius_limited': 0, 'min_front_lidar_m': 0.4, 'arm_in_travel_pose_frac': 1.0, 'loc_accepted_per_min': 85.43, 'loc_max_gap_s': 0.8, 'localize_s': 1.2}
+{'run': '2026-11-30_160508', 'map': 'new map', 'route': 'route_to_spot1', 'goals_planned': 6, 'passed': 3, 'reached': 1, 'skipped': 2, 'failed_attempts': 5, 'end': 'finished', 'duration_s': 211.6, 'path_m': 13.92, 'mean_speed_moving': 0.073, 'max_abs_w': 0.082, 'in_place_rotation_s': 0.0, 'min_turn_radius_m': 0.71, 'cmd_in_place_rotation_msgs': 0, 'guard_spin_blocked': 60, 'guard_radius_limited': 0, 'min_front_lidar_m': 0.4, 'arm_in_travel_pose_frac': 1.0, 'loc_accepted_per_min': 84.78, 'loc_max_gap_s': 2.1, 'localize_s': 1.1}
+{'run': '2026-11-30_171528', 'map': 'new map', 'route': 'route_to_spot4', 'goals_planned': 14, 'passed': 1, 'reached': 0, 'skipped': 0, 'failed_attempts': 0, 'end': 'operator_stop', 'duration_s': 23.0, 'path_m': 1.59, 'mean_speed_moving': 0.072, 'max_abs_w': 0.081, 'in_place_rotation_s': 0.0, 'min_turn_radius_m': 0.77, 'cmd_in_place_rotation_msgs': 0, 'guard_spin_blocked': 12, 'guard_radius_limited': 0, 'min_front_lidar_m': 1.523, 'arm_in_travel_pose_frac': 1.0, 'loc_accepted_per_min': 80.86, 'loc_max_gap_s': 1.5, 'localize_s': 13.1}
+{'run': '2026-11-30_171528', 'map': 'new map', 'route': 'route_to_spot2', 'goals_planned': 17, 'passed': 2, 'reached': 0, 'skipped': 0, 'failed_attempts': 0, 'end': 'operator_stop', 'duration_s': 116.4, 'path_m': 7.6, 'mean_speed_moving': 0.067, 'max_abs_w': 0.083, 'in_place_rotation_s': 0.0, 'min_turn_radius_m': 0.52, 'cmd_in_place_rotation_msgs': 0, 'guard_spin_blocked': 48, 'guard_radius_limited': 0, 'min_front_lidar_m': 0.4, 'arm_in_travel_pose_frac': 1.0, 'loc_accepted_per_min': 65.48, 'loc_max_gap_s': 14.5, 'localize_s': 0.2}
+{'run': '2026-11-30_171528', 'map': 'new map', 'route': 'route_to_spot2', 'goals_planned': 15, 'passed': 5, 'reached': 0, 'skipped': 3, 'failed_attempts': 6, 'end': 'safe_stop', 'duration_s': 250.1, 'path_m': 15.9, 'mean_speed_moving': 0.069, 'max_abs_w': 0.084, 'in_place_rotation_s': 0.0, 'min_turn_radius_m': 0.59, 'cmd_in_place_rotation_msgs': 0, 'guard_spin_blocked': 74, 'guard_radius_limited': 0, 'min_front_lidar_m': 0.4, 'arm_in_travel_pose_frac': 1.0, 'loc_accepted_per_min': 64.05, 'loc_max_gap_s': 25.3, 'localize_s': 1.1}
+{'run': '2026-11-30_171528', 'map': 'new map', 'route': 'route_to_spot2', 'goals_planned': 8, 'passed': 3, 'reached': 0, 'skipped': 0, 'failed_attempts': 1, 'end': 'operator_stop', 'duration_s': 135.6, 'path_m': 8.58, 'mean_speed_moving': 0.068, 'max_abs_w': 0.084, 'in_place_rotation_s': 0.0, 'min_turn_radius_m': 0.69, 'cmd_in_place_rotation_msgs': 0, 'guard_spin_blocked': 66, 'guard_radius_limited': 0, 'min_front_lidar_m': 0.4, 'arm_in_travel_pose_frac': 1.0, 'loc_accepted_per_min': 49.13, 'loc_max_gap_s': 15.6, 'localize_s': 2.2}
+touches:
+{'target': 'Spot 3 table leg', 'zone': 'Z2', 'map_error_mm': 176.8, 'vla_correction_mm': 34.1, 'vla_correction_xyz_mm': [-32.1, 10.7, 4.3], 'vla_camera': 'travel-pose camera + lidar', 'planned_surface_depth_m': 0.703, 'live_depth_at_planned_px_m': 0.671, 'contact_force_confirmed': True, 'contact_offset_cm': 1.0, 'stopped_at_cm': 1.0, 'peak_force_N': 20.2, 'creep_steps': 2, 'vlm_verdict': 'correct_target', 'on_intended_object': 1, 'arm_moves': 6, 'arm_moves_timed_out': 0, 'max_joint_change_deg': 64.5, 'live_obstacle_checks': 4, 't_perception_to_vla_s': 828.3, 't_approach_contact_s': 27.5, 't_arm_cycle_s': 1614.9, 't_arm_motion_s': 89.3}
+{'target': 'Spot 1 trench drain', 'zone': 'Z3', 'map_error_mm': 82.8, 'vla_correction_mm': 82.8, 'vla_correction_xyz_mm': [73.8, -31.9, 19.7], 'vla_camera': 'wrist close-up', 'planned_surface_depth_m': 0.413, 'live_depth_at_planned_px_m': 0.391, 'contact_force_confirmed': True, 'contact_offset_cm': -0.5, 'stopped_at_cm': -0.5, 'peak_force_N': 17.1, 'creep_steps': 5, 'vlm_verdict': 'on_target_drain_frame', 'on_intended_object': 1, 'arm_moves': 10, 'arm_moves_timed_out': 1, 'max_joint_change_deg': 114.8, 'live_obstacle_checks': 0, 't_perception_to_vla_s': 175.1, 't_approach_contact_s': 20.3, 't_arm_cycle_s': 449.7, 't_arm_motion_s': 99.2}
+{'target': 'Table top', 'zone': 'Z1', 'map_error_mm': 96.9, 'vla_correction_mm': 96.9, 'vla_correction_xyz_mm': [-59.3, -71.7, 27.4], 'vla_camera': 'wrist close-up', 'planned_surface_depth_m': 0.412, 'live_depth_at_planned_px_m': 1.596, 'contact_force_confirmed': False, 'contact_offset_cm': None, 'stopped_at_cm': -4.0, 'peak_force_N': 2.2, 'creep_steps': 12, 'vlm_verdict': 'not run (no contact)', 'on_intended_object': 0, 'arm_moves': 17, 'arm_moves_timed_out': 1, 'max_joint_change_deg': 108.3, 'live_obstacle_checks': 3, 't_perception_to_vla_s': 284.8, 't_approach_contact_s': 34.7, 't_arm_cycle_s': 652.8, 't_arm_motion_s': 115.5}
+{'target': 'Deboning cone', 'zone': 'Z1', 'map_error_mm': 144.6, 'vla_correction_mm': 144.6, 'vla_correction_xyz_mm': [-125.1, -20.3, 69.6], 'vla_camera': 'wrist close-up', 'planned_surface_depth_m': 0.411, 'live_depth_at_planned_px_m': 1.7830000000000001, 'contact_force_confirmed': False, 'contact_offset_cm': None, 'stopped_at_cm': -4.0, 'peak_force_N': 2.7, 'creep_steps': 12, 'vlm_verdict': 'light_contact_on_target', 'on_intended_object': 1, 'arm_moves': 17, 'arm_moves_timed_out': 2, 'max_joint_change_deg': 146.4, 'live_obstacle_checks': 3, 't_perception_to_vla_s': 195.5, 't_approach_contact_s': 34.7, 't_arm_cycle_s': 600.0, 't_arm_motion_s': 128.9}

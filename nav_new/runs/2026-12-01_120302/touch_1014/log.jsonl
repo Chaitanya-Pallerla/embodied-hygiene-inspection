@@ -1,0 +1,26 @@
+{"n": 22306, "event": "live_obstacles", "t": 1796150516.2144196, "ros_t": 1796150516.2144215}
+{"n": 22144, "event": "live_obstacles", "t": 1796150542.231974, "ros_t": 1796150542.231977}
+{"n": 22104, "event": "live_obstacles", "t": 1796150559.7248938, "ros_t": 1796150559.7248957}
+{"target": "planned", "target_bl": [1.023, 0.263, 0.843], "q_pre_deg": [52.9, -76.4, 30.5, -83.9, -85.8, -71.2], "max_joint_change_deg": 22.6, "approach_steps": 29, "event": "plan", "t": 1796150562.0932536, "ros_t": 1796150562.0932555}
+{"n": 22286, "event": "live_obstacles", "t": 1796150580.1270063, "ros_t": 1796150580.1270084}
+{"n": 22069, "event": "live_obstacles", "t": 1796150597.6793487, "ros_t": 1796150597.6793509}
+{"label": "travel->pre", "n": 1, "duration": 3.0, "event": "move_start", "t": 1796150653.0955696, "ros_t": 1796150653.0955732}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796150656.1476357, "ros_t": 1796150656.1476393}
+{"tag": "pre_touch", "event": "shot", "t": 1796150673.1109734, "ros_t": 1796150673.1109765}
+{"n": 4341, "event": "live_obstacles", "t": 1796150833.5676463, "ros_t": 1796150833.5676477}
+{"target": "planned", "target_bl": [0.974, 0.295, 0.777], "q_pre_deg": [56.7, -89.2, 57.8, -98.5, -86.7, -68.7], "max_joint_change_deg": 27.2, "approach_steps": 29, "event": "plan", "t": 1796150836.3930016, "ros_t": 1796150836.3930035}
+{"label": "travel->pre", "n": 1, "duration": 3.0, "event": "move_start", "t": 1796150873.10191, "ros_t": 1796150873.101912}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796150876.1534781, "ros_t": 1796150876.1534796}
+{"tag": "pre_touch2", "event": "shot", "t": 1796150893.397068, "ros_t": 1796150893.3970706}
+{"event": "ft_zeroed", "t": 1796150909.8370059, "ros_t": 1796150909.8370087}
+{"label": "approach to 2 cm", "n": 16, "duration": 3.0, "event": "move_start", "t": 1796150910.5565631, "ros_t": 1796150910.5565736}
+{"label": "approach to 2 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796150913.6091495, "ros_t": 1796150913.609151}
+{"label": "creep d=1.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796150913.610586, "ros_t": 1796150913.610587}
+{"label": "creep d=1.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796150914.2619913, "ros_t": 1796150914.2619932}
+{"contact": {"d": 0.015, "force": [4.183169334493057, -5.753260652029214, -9.530030179288863], "fn": 8.801293055716426}, "stopped_at_d": 0.015, "event": "touch_result", "t": 1796150914.4248304, "ros_t": 1796150914.4248323}
+{"tag": "contact", "event": "shot", "t": 1796150931.7583764, "ros_t": 1796150931.758381}
+{"verdict": "contact_on_target", "reason": "VLM (fresh Claude subagent): foam head on the flat wet table-top panel right of the weld bead, strip of flat panel between foam and bead, no hole or edge underneath; 11.9 N stop (8.8 N normal) 1.5 cm early", "event": "vlm_verify", "t": 1796150970.1780896, "ros_t": 1796150970.1780922}
+{"label": "retract to pre", "n": 18, "duration": 10.0, "event": "move_start", "t": 1796150987.2654827, "ros_t": 1796150987.2654846}
+{"label": "retract to pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796150997.3175128, "ros_t": 1796150997.3175142}
+{"label": "pre->travel", "n": 1, "duration": 3.0, "event": "move_start", "t": 1796150997.331844, "ros_t": 1796150997.3318455}
+{"label": "pre->travel", "state": 3, "error_code": 0, "event": "move_end", "t": 1796151000.3833306, "ros_t": 1796151000.3833315}

@@ -1,0 +1,114 @@
+{
+ "1002": {
+  "target": "stainless table leg (trough row)",
+  "contact_tip_map": [
+   7.221,
+   -0.529,
+   0.334
+  ],
+  "map_target": [
+   7.258,
+   -0.467,
+   0.306
+  ],
+  "map_segment": 172,
+  "map_label": "trough support leg",
+  "best_case_miss_mm": 77
+ },
+ "1006": {
+  "target": "evisceration trough front panel",
+  "contact_tip_map": [
+   12.013,
+   -0.364,
+   0.57
+  ],
+  "map_target": [
+   9.761,
+   -1.532,
+   1.047
+  ],
+  "map_segment": 272,
+  "map_label": "trough faucet riser",
+  "best_case_miss_mm": 2581
+ },
+ "1007": {
+  "target": "overhead shackle",
+  "contact_tip_map": [
+   12.194,
+   -0.628,
+   1.074
+  ],
+  "map_target": [
+   12.112,
+   -0.686,
+   1.269
+  ],
+  "map_segment": 256,
+  "map_label": "shackle tips (low, ~1.1-1.5 m)",
+  "best_case_miss_mm": 219
+ },
+ "1009": {
+  "target": "defeathering drum, outside",
+  "contact_tip_map": [
+   20.086,
+   1.928,
+   0.575
+  ],
+  "map_target": [
+   20.597,
+   3.443,
+   0.347
+  ],
+  "map_segment": 203,
+  "map_label": "drum machine pedestal base",
+  "best_case_miss_mm": 1615
+ },
+ "1013": {
+  "target": "defeathering drum, inside finger",
+  "contact_tip_map": [
+   20.35,
+   1.756,
+   0.671
+  ],
+  "map_target": [
+   20.597,
+   3.443,
+   0.347
+  ],
+  "map_segment": 203,
+  "map_label": "drum machine pedestal base",
+  "best_case_miss_mm": 1736
+ },
+ "1014": {
+  "target": "stainless table top",
+  "contact_tip_map": [
+   17.757,
+   -0.681,
+   0.788
+  ],
+  "map_target": [
+   17.732,
+   -0.619,
+   0.768
+  ],
+  "map_segment": 234,
+  "map_label": "stainless table / stand near curtain door",
+  "best_case_miss_mm": 69
+ },
+ "1015": {
+  "target": "carousel basin floor",
+  "contact_tip_map": [
+   2.66,
+   2.931,
+   0.48
+  ],
+  "map_target": [
+   2.801,
+   3.586,
+   0.169
+  ],
+  "map_segment": 306,
+  "map_label": "floor under shackle carousel edge",
+  "best_case_miss_mm": 739
+ }
+}

@@ -1,0 +1,362 @@
+[
+ {
+  "scene": "Spot 3 table leg (cand 391)",
+  "methods": {
+   "map_only": {
+    "pixel": [
+     355.1,
+     439.6
+    ],
+    "dist_to_contact_mm": 324.5,
+    "xy_dist_to_contact_mm": 220.3
+   },
+   "uncorrected_input": {
+    "pixel": [
+     514.0,
+     283.6
+    ],
+    "dist_to_contact_mm": 44.0,
+    "xy_dist_to_contact_mm": 43.8
+   },
+   "ours_claude": {
+    "pixel": [
+     514.0,
+     284.0
+    ],
+    "dist_to_contact_mm": 10.2,
+    "xy_dist_to_contact_mm": 10.2
+   },
+   "pivot": {
+    "pixel": [
+     504.3,
+     203.6
+    ],
+    "depth_m": 0.668,
+    "target_bl": [
+     1.02,
+     -0.064,
+     0.711
+    ],
+    "dist_to_contact_mm": 90.6,
+    "xy_dist_to_contact_mm": 18.7,
+    "dist_to_ours_mm": 89.7
+   },
+   "moka": {
+    "pixel": [
+     520.0,
+     295.0
+    ],
+    "depth_m": 0.672,
+    "target_bl": [
+     1.015,
+     -0.084,
+     0.61
+    ],
+    "dist_to_contact_mm": 17.3,
+    "xy_dist_to_contact_mm": 12.5,
+    "dist_to_ours_mm": 13.8
+   },
+   "voxposer_owlvit": {
+    "pixel": null,
+    "note": "no detection for 'stainless steel table leg'"
+   },
+   "voxposer_gdino": {
+    "target_bl": [
+     0.982,
+     -0.078,
+     0.659
+    ],
+    "pixel": [
+     526.7,
+     254.0
+    ],
+    "dist_to_nearest_surface_mm": 29.4,
+    "on_a_surface": true,
+    "dist_to_contact_mm": 43.6,
+    "xy_dist_to_contact_mm": 23.1,
+    "dist_to_ours_mm": 49.6
+   },
+   "rekep": {
+    "target_bl": [
+     0.995,
+     -0.073,
+     0.589
+    ],
+    "pixel": [
+     515.0,
+     317.3
+    ],
+    "dist_to_nearest_surface_mm": 19.1,
+    "on_a_surface": true,
+    "dist_to_contact_mm": 34.6,
+    "xy_dist_to_contact_mm": 10.4,
+    "dist_to_ours_mm": 38.8
+   }
+  }
+ },
+ {
+  "scene": "Spot 1 trench drain (cand 75)",
+  "methods": {
+   "map_only": {
+    "pixel": [
+     325.3,
+     257.4
+    ],
+    "dist_to_contact_mm": 81.8,
+    "xy_dist_to_contact_mm": 80.4
+   },
+   "uncorrected_input": {
+    "pixel": [
+     325.3,
+     257.4
+    ],
+    "dist_to_contact_mm": 81.8,
+    "xy_dist_to_contact_mm": 80.4
+   },
+   "ours_claude": {
+    "pixel": [
+     320.0,
+     135.0
+    ],
+    "dist_to_contact_mm": 4.9,
+    "xy_dist_to_contact_mm": 0.1
+   },
+   "pivot": {
+    "pixel": [
+     379.0,
+     41.4
+    ],
+    "depth_m": 0.416,
+    "target_bl": [
+     1.058,
+     -0.26,
+     -0.094
+    ],
+    "dist_to_contact_mm": 84.2,
+    "xy_dist_to_contact_mm": 78.2,
+    "dist_to_ours_mm": 86.2
+   },
+   "moka": {
+    "pixel": [
+     222.0,
+     63.8
+    ],
+    "depth_m": 0.379,
+    "target_bl": [
+     1.082,
+     -0.158,
+     -0.056
+    ],
+    "dist_to_contact_mm": 75.9,
+    "xy_dist_to_contact_mm": 75.5,
+    "dist_to_ours_mm": 75.6
+   },
+   "voxposer_owlvit": {
+    "pixel": null,
+    "note": "no detection for 'trench drain grate'"
+   },
+   "voxposer_gdino": {
+    "target_bl": [
+     1.057,
+     -0.19,
+     -0.039
+    ],
+    "pixel": [
+     284.8,
+     73.0
+    ],
+    "dist_to_nearest_surface_mm": 21.0,
+    "on_a_surface": true,
+    "dist_to_contact_mm": 47.7,
+    "xy_dist_to_contact_mm": 41.2,
+    "dist_to_ours_mm": 45.4
+   },
+   "rekep": {
+    "target_bl": [
+     1.072,
+     -0.124,
+     -0.077
+    ],
+    "pixel": [
+     187.8,
+     108.4
+    ],
+    "dist_to_nearest_surface_mm": 6.1,
+    "on_a_surface": true,
+    "dist_to_contact_mm": 90.7,
+    "xy_dist_to_contact_mm": 89.6,
+    "dist_to_ours_mm": 91.6
+   }
+  }
+ },
+ {
+  "scene": "Table top (cand 191)",
+  "methods": {
+   "map_only": {
+    "pixel": [
+     348.9,
+     106.2
+    ],
+    "dist_to_contact_mm": null,
+    "xy_dist_to_contact_mm": null
+   },
+   "uncorrected_input": {
+    "pixel": [
+     325.1,
+     258.0
+    ],
+    "dist_to_contact_mm": null,
+    "xy_dist_to_contact_mm": null
+   },
+   "ours_claude": {
+    "pixel": [
+     462.0,
+     258.0
+    ],
+    "dist_to_contact_mm": null,
+    "xy_dist_to_contact_mm": null
+   },
+   "pivot": {
+    "pixel": [
+     533.3,
+     134.0
+    ],
+    "depth_m": 0.366,
+    "target_bl": [
+     1.006,
+     -0.241,
+     0.914
+    ],
+    "dist_to_ours_mm": 87.6
+   },
+   "moka": {
+    "pixel": [
+     474.1,
+     197.8
+    ],
+    "depth_m": null
+   },
+   "voxposer_owlvit": {
+    "target_bl": [
+     1.102,
+     -0.206,
+     0.931
+    ],
+    "pixel": [
+     411.5,
+     50.9
+    ],
+    "dist_to_nearest_surface_mm": 18.0,
+    "on_a_surface": true,
+    "dist_to_ours_mm": 152.2
+   },
+   "voxposer_gdino": {
+    "target_bl": [
+     1.148,
+     -0.222,
+     1.016
+    ],
+    "pixel": [
+     394.2,
+     -111.9
+    ],
+    "dist_to_nearest_surface_mm": 91.9,
+    "on_a_surface": false,
+    "dist_to_ours_mm": 233.7
+   },
+   "rekep": {
+    "target_bl": [
+     1.066,
+     -0.237,
+     0.913
+    ],
+    "pixel": [
+     478.6,
+     84.6
+    ],
+    "dist_to_nearest_surface_mm": 1.3,
+    "on_a_surface": true,
+    "dist_to_ours_mm": 126.6
+   }
+  }
+ },
+ {
+  "scene": "Deboning cone (operator-added)",
+  "methods": {
+   "uncorrected_input": {
+    "pixel": [
+     323.1,
+     260.0
+    ],
+    "dist_to_contact_mm": 130.3,
+    "xy_dist_to_contact_mm": 115.9
+   },
+   "ours_claude": {
+    "pixel": [
+     200.0,
+     125.0
+    ],
+    "dist_to_contact_mm": 38.5,
+    "xy_dist_to_contact_mm": 37.2
+   },
+   "pivot": {
+    "pixel": [
+     358.4,
+     230.2
+    ],
+    "depth_m": null
+   },
+   "moka": {
+    "pixel": [
+     231.3,
+     124.6
+    ],
+    "depth_m": 0.305,
+    "target_bl": [
+     0.505,
+     -0.583,
+     1.094
+    ],
+    "dist_to_contact_mm": 42.5,
+    "xy_dist_to_contact_mm": 42.3,
+    "dist_to_ours_mm": 15.8
+   },
+   "voxposer_owlvit": {
+    "pixel": null,
+    "note": "no detection for 'stainless steel deboning cone'"
+   },
+   "voxposer_gdino": {
+    "target_bl": [
+     0.487,
+     -0.606,
+     0.999
+    ],
+    "pixel": [
+     344.3,
+     24.4
+    ],
+    "dist_to_nearest_surface_mm": 43.6,
+    "on_a_surface": false,
+    "dist_to_contact_mm": 106.7,
+    "xy_dist_to_contact_mm": 39.9,
+    "dist_to_ours_mm": 111.3
+   },
+   "rekep": {
+    "target_bl": [
+     0.513,
+     -0.561,
+     1.076
+    ],
+    "pixel": [
+     286.7,
+     146.6
+    ],
+    "dist_to_nearest_surface_mm": 8.9,
+    "on_a_surface": true,
+    "dist_to_contact_mm": 64.8,
+    "xy_dist_to_contact_mm": 61.0,
+    "dist_to_ours_mm": 44.3
+   }
+  }
+ }
+]

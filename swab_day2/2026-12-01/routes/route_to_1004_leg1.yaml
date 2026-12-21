@@ -1,0 +1,16 @@
+map: 2026-11-30 new map
+purpose: '2026-12-01 leg 1 toward shackle 1004 (map 15.12, 2.45): stop ~3 m short
+  for a close re-pick'
+waypoints:
+- id: 1
+  x: 8.526
+  y: 0.232
+  yaw: 0.1185
+  qz: 0.05921
+  qw: 0.99825
+- id: 2
+  x: 11.273
+  y: 1.402
+  yaw: 0.2685
+  qz: 0.13384
+  qw: 0.991

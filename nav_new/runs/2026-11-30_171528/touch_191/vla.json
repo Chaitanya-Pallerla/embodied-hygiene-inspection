@@ -1,0 +1,25 @@
+{
+ "pixel": [
+  462.0,
+  258.0
+ ],
+ "depth": 0.356,
+ "corrected_target_bl": [
+  0.9607326883913242,
+  -0.17165572616738822,
+  0.8853794844578244
+ ],
+ "planned_target_bl": [
+  1.02,
+  -0.1,
+  0.858
+ ],
+ "correction_m": [
+  -0.05926731160867582,
+  -0.07165572616738822,
+  0.027379484457824455
+ ],
+ "correction_norm_mm": 96.9,
+ "reason": "VLA (Claude), wrist camera at pre-touch: the planned point (from the travel-pose depth) falls ~5 cm outside the table corner, onto the floor (live depth 1.60 m vs 0.41 m expected). The table top is a diagonal corner (edge x 0.85 at y -0.20 to x 1.20 at y -0.05). Corrected to the top surface ~6 cm inside the edge at about (0.99, -0.15), 0.99 m high, confirmed by wrist depth.",
+ "model": "claude-opus-5-5 (Claude Code session) as VLA"
+}

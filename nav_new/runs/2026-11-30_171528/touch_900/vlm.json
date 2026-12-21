@@ -1,0 +1,6 @@
+{
+ "verdict": "light_contact_on_target",
+ "reason": "VLM (Claude), wrist-camera image at the end of the approach: the foam swab head lies against the body of the deboning cone near its wide end (next to the threaded rod) - the operator-identified target. Force stayed below the 5 N stop threshold (soft foam; 1.9 N residual after the approach vs ~0 N in the free-air runs), so this is a light, visually confirmed contact rather than a force-confirmed one. VLA had corrected the target 145 mm (far-view estimate -> 0.30 m close-up).",
+ "model": "claude-opus-5-5 (Claude Code session) as VLM",
+ "image": "contact.jpg"
+}

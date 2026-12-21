@@ -1,0 +1,9 @@
+{
+ "x": 19.266,
+ "y": 1.653,
+ "yaw_deg": 7.7,
+ "qz": 0.06728,
+ "qw": 0.99773,
+ "saved": "2026-12-01 11:48:57",
+ "note": "2026-12-01 backed off ~0.4 m from the Yardbird drum (operator joystick), arm in travel; map = manual_mapping/runs/2026-11-30_144328/new_map.db"
+}

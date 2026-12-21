@@ -1,0 +1,85 @@
+{
+ "calibration": {
+  "ms": 3140.0,
+  "tokens": 31372.0
+ },
+ "stages": {
+  "select": {
+   "n": 16,
+   "ms_mean": 9655.25,
+   "ms_median": 7169.0,
+   "extra_ms_median": 4029.0,
+   "tokens_mean": 32460.75,
+   "extra_tokens_median": 742.5
+  },
+  "correct": {
+   "n": 7,
+   "ms_mean": 10727.714285714286,
+   "ms_median": 9298.0,
+   "extra_ms_median": 6158.0,
+   "tokens_mean": 32685.0,
+   "extra_tokens_median": 991.0
+  },
+  "verify": {
+   "n": 8,
+   "ms_mean": 9420.875,
+   "ms_median": 9001.5,
+   "extra_ms_median": 5861.5,
+   "tokens_mean": 32833.625,
+   "extra_tokens_median": 1457.5
+  }
+ },
+ "steps": {
+  "drive": {
+   "n": 7,
+   "median": 20.54
+  },
+  "plan": {
+   "n": 12,
+   "median": 17.925
+  },
+  "pre": {
+   "n": 10,
+   "median": 26.93
+  },
+  "touch": {
+   "n": 8,
+   "median": 27.384999999999998
+  },
+  "retract": {
+   "n": 8,
+   "median": 45.415
+  },
+  "look": {
+   "n": 6,
+   "median": 33.64
+  },
+  "replan": {
+   "n": 7,
+   "median": 18.13
+  },
+  "pre2": {
+   "n": 7,
+   "median": 22.54
+  },
+  "to": {
+   "n": 9,
+   "median": 14.32
+  },
+  "raise": {
+   "n": 1,
+   "median": 6.27
+  },
+  "back": {
+   "n": 1,
+   "median": 6.27
+  }
+ },
+ "laptop": {
+  "cpu_median": 18.5,
+  "cpu_p95": 50.25,
+  "ram_median_gb": 8.47,
+  "ram_max_gb": 14.19,
+  "samples": 10171
+ }
+}

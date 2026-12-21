@@ -1,0 +1,4 @@
+{"note": "Candidates rejected after photo review (VLA-style check by Claude, 2026-11-30). Read by s6_decision_engine.py.",
+ "excluded": {
+  "2":   "target lies on plain floor ~1.5 m right of the trench grate (segment merged floor + grate); not a drain swab",
+  "654": "red waste barrel merged with trough end; normal points downward; movable object"}}

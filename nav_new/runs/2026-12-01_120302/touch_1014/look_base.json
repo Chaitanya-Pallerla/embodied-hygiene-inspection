@@ -1,0 +1,32 @@
+{
+ "live": true,
+ "base_pose": [
+  18.58538914667801,
+  0.02470692904286098,
+  -2.6454856357733374
+ ],
+ "planned_target_bl": [
+  1.0517356403376215,
+  0.2705334512705559,
+  0.8599692620785908
+ ],
+ "normal_bl": [
+  -0.3312374709436464,
+  -0.08520279504434104,
+  0.9396926207859084
+ ],
+ "tilt_deg": 20,
+ "source": "swab_day2 spot 1014",
+ "label": "stainless TABLE TOP, wet panel (look-down view)",
+ "pick_bl": [
+  1.042324383289619,
+  0.3030952548554584,
+  0.766
+ ],
+ "surface_target_bl": [
+  1.084859387431986,
+  0.27905373077499,
+  0.766
+ ],
+ "note": "table top 0.90 m; target moved inside to 10.5 cm from the front edge (rolled-edge lesson); SAFETY STAND-OFF: planned target = 10 cm above the surface point along the normal -> pre-touch 20 cm away; camera = wrist_2 model + plane fit"
+}

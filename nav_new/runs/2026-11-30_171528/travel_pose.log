@@ -1,0 +1,43 @@
+[INFO] [1796080538.220428]: arm: no data
+[INFO] [1796080538.420793]: arm: in travel pose
+[INFO] [1796082777.620809]: arm: NOT in travel pose
+  ok  shoulder_pan_joint     now     46.13  travel     46.18  diff   -0.04 deg
+  ok  shoulder_lift_joint    now   -155.61  travel   -155.63  diff   +0.03 deg
+  BAD elbow_joint            now    157.16  travel    157.37  diff   -0.20 deg  (moving)
+  ok  wrist_1_joint          now   -181.39  travel   -181.72  diff   +0.33 deg
+  ok  wrist_2_joint          now    -90.48  travel    -90.72  diff   +0.24 deg
+  ok  wrist_3_joint          now   -182.18  travel   -182.06  diff   -0.12 deg
+[INFO] [1796082988.420915]: arm: no data
+[INFO] [1796082994.020811]: arm: NOT in travel pose
+  BAD shoulder_pan_joint     now     -0.01  travel     46.18  diff  -46.19 deg
+  BAD shoulder_lift_joint    now    -91.39  travel   -155.63  diff  +64.24 deg
+  BAD elbow_joint            now     43.82  travel    157.37  diff -113.54 deg
+  BAD wrist_1_joint          now    -80.17  travel   -181.72  diff +101.55 deg
+  BAD wrist_2_joint          now    -63.30  travel    -90.72  diff  +27.42 deg
+  BAD wrist_3_joint          now   -259.15  travel   -182.06  diff  -77.09 deg
+[INFO] [1796082995.020711]: arm: no data
+[INFO] [1796083000.620956]: arm: NOT in travel pose
+  BAD shoulder_pan_joint     now     -0.01  travel     46.18  diff  -46.19 deg
+  BAD shoulder_lift_joint    now    -91.40  travel   -155.63  diff  +64.24 deg
+  BAD elbow_joint            now     43.82  travel    157.37  diff -113.54 deg
+  BAD wrist_1_joint          now    -80.17  travel   -181.72  diff +101.56 deg
+  BAD wrist_2_joint          now    -63.30  travel    -90.72  diff  +27.42 deg
+  BAD wrist_3_joint          now   -259.15  travel   -182.06  diff  -77.09 deg
+[INFO] [1796083242.420714]: arm: in travel pose
+[INFO] [1796083278.020821]: arm: NOT in travel pose
+  ok  shoulder_pan_joint     now     46.19  travel     46.18  diff   +0.02 deg
+  ok  shoulder_lift_joint    now   -155.73  travel   -155.63  diff   -0.09 deg
+  ok  elbow_joint            now    157.36  travel    157.37  diff   -0.00 deg
+  BAD wrist_1_joint          now   -181.87  travel   -181.72  diff   -0.14 deg  (moving)
+  ok  wrist_2_joint          now    -90.51  travel    -90.72  diff   +0.20 deg
+  ok  wrist_3_joint          now   -182.06  travel   -182.06  diff   -0.00 deg
+[INFO] [1796083563.820846]: arm: in travel pose
+[INFO] [1796083630.620762]: arm: NOT in travel pose
+  BAD shoulder_pan_joint     now     46.04  travel     46.18  diff   -0.14 deg  (moving)
+  ok  shoulder_lift_joint    now   -155.64  travel   -155.63  diff   -0.00 deg
+  ok  elbow_joint            now    157.36  travel    157.37  diff   -0.00 deg
+  ok  wrist_1_joint          now   -181.76  travel   -181.72  diff   -0.03 deg
+  ok  wrist_2_joint          now    -90.72  travel    -90.72  diff   -0.00 deg
+  ok  wrist_3_joint          now   -182.06  travel   -182.06  diff   -0.00 deg
+[INFO] [1796084428.220743]: arm: in travel pose
+[INFO] [1796084568.220608]: arm: no data

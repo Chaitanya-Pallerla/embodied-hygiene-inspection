@@ -1,0 +1,21 @@
+{
+ "live": true,
+ "base_pose": [
+  11.886054748448693,
+  0.4532370244261924,
+  -1.6132521569010863
+ ],
+ "planned_target_bl": [
+  1.1236938609443676,
+  0.34294731084285174,
+  1.085
+ ],
+ "normal_bl": [
+  -0.9564625542475621,
+  -0.2918550707495575,
+  0.0
+ ],
+ "tilt_deg": null,
+ "source": "swab_day2 spot 1007",
+ "label": "overhead shackle prong, left (operator-directed target, current position)"
+}

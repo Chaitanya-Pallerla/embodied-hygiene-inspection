@@ -1,0 +1,12 @@
+Here is an image of a robot's workspace with numbered keypoints (0..15). The robot is a UR5e arm on a mobile base holding a swab;
+the swab tip is the end-effector. Coordinates are metres in the robot frame (x forward, y left, z up).
+Task: the robot will press a swab against the stainless steel table leg. This is a single-stage task.
+Write the subgoal constraint function(s) for stage 1, ReKep-style:
+    def stage1_subgoal_constraint1(end_effector, keypoints):
+        """<what it enforces>"""
+        ...
+        return cost
+end_effector is np.array([x, y, z]) (the swab tip), keypoints is an np.array of shape (16, 3) indexed by the labels in the image.
+A constraint is satisfied when cost <= 0. numpy is available as np. Use as few constraints as needed.
+Reply with only the Python code inside one ```python block.
+

@@ -1,0 +1,10 @@
+{
+ "spot": "spot 3 (cand 391 table leg, Zone 2)",
+ "map_error_mm": 176.8,
+ "lidar_camera_agreement_mm": 34.1,
+ "contact_offset_cm": 1.0,
+ "peak_force_N": 20.2,
+ "vlm": "correct_target",
+ "vla_reason": "VLA (Claude): the projected live target lies on the stainless table leg, just below the cross-rail junction, centred on the leg (u 495-535 at this row). Map target for this spot was 177 mm off (table moved/map offset); target re-derived from live lidar + image; camera depth 0.67 m agrees with lidar 0.70 m within 3 cm. Accept, keep pixel.",
+ "vlm_reason": "VLM (Claude): wrist-camera image taken 2 cm after force-detected contact (contact image itself lost to a camera USB dropout). The swab head is aligned on the stainless table leg - the intended target chosen by the VLA - centred on the leg just below the horizontal cross-rail. Force contact at d=+1.0 cm (1 cm before the expected surface), peak |F| about 20 N, relieved to 0.9 N after back-off. Target = live lidar+camera position, 177 mm from the stale map target."
+}

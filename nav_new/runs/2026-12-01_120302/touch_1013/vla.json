@@ -1,0 +1,25 @@
+{
+ "pixel": [
+  282.0,
+  263.0
+ ],
+ "depth": 0.389,
+ "corrected_target_bl": [
+  0.8685162067696998,
+  -0.0020465261241958688,
+  0.6588656241948488
+ ],
+ "planned_target_bl": [
+  0.9017116218926079,
+  -0.016999414186794376,
+  0.6535264117806278
+ ],
+ "correction_m": [
+  -0.033195415122908134,
+  0.014952888062598507,
+  0.005339212414221084
+ ],
+ "correction_norm_mm": 36.8,
+ "reason": "VLA (fresh Claude subagent), close wrist view at the 20 cm stand-off: tip of the finger lying on the swab line (depth 0.38 m)",
+ "model": "claude-opus-5-5 (Claude Code session) as VLA"
+}

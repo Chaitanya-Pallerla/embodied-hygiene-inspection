@@ -1,0 +1,27 @@
+{
+ "live": true,
+ "base_pose": [
+  2.3248603270643113,
+  0.3919691207996988,
+  0.22727395458520772
+ ],
+ "planned_target_bl": [
+  1.1,
+  0.45,
+  0.21799999999999997
+ ],
+ "normal_bl": [
+  0,
+  0,
+  1.0
+ ],
+ "tilt_deg": null,
+ "source": "swab_day2 spot 1001",
+ "label": "black utility cart deck",
+ "map_target_bl": [
+  1.2071696058470933,
+  0.590206091369942,
+  -0.0030000000000000027
+ ],
+ "note": "deck front edge from lidar at x~1.0, y 0.24-0.76; target 10 cm inside the edge; height ASSUMED 0.35 m (above the lidar plane) for a safe first look, real height from the wrist camera next"
+}

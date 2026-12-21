@@ -1,0 +1,5241 @@
+{
+ "model": "claude-opus-5-5 (Claude Code session, Set-of-Marks review of output/som/*.jpg, map 2026-11-30)",
+ "labels": [
+  {
+   "id": 0,
+   "label": "trench drain grate along right wall (main aisle)",
+   "category": "floor_drain",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.88,
+   "risk_factors": [
+    "continuous water flow",
+    "biofilm under grate",
+    "runs under trough, barrels and hose reels"
+   ],
+   "evidence_frames": [
+    1,
+    97,
+    107,
+    116,
+    133,
+    149,
+    160,
+    169,
+    180,
+    193,
+    204,
+    214,
+    224,
+    233,
+    247,
+    392,
+    413
+   ],
+   "note": "Long (~20 m) trench drain at the base of the right wall; one segment for the whole run.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 1,
+   "label": "floor at wall base behind drum machine",
+   "category": "floor_wet_area",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.65,
+   "risk_factors": [
+    "wall-floor junction",
+    "behind equipment"
+   ],
+   "evidence_frames": [
+    214,
+    263
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 2,
+   "label": "wet floor in front of stainless rack (back wall)",
+   "category": "floor_wet_area",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "standing water",
+    "under rack"
+   ],
+   "evidence_frames": [
+    278,
+    290,
+    302
+   ],
+   "note": "Large floor patch; no grate visible.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 3,
+   "label": "floor drain beside drum machine base",
+   "category": "floor_drain",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.8,
+   "risk_factors": [
+    "under equipment",
+    "machine discharge"
+   ],
+   "evidence_frames": [
+    263,
+    278
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 4,
+   "label": "trench drain end (left aisle, toward cooler)",
+   "category": "floor_drain",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.8,
+   "risk_factors": [
+    "standing water at drain end",
+    "organic debris"
+   ],
+   "evidence_frames": [
+    169,
+    180,
+    193,
+    392
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 5,
+   "label": "floor at base of orange barrel stack",
+   "category": "floor_wet_area",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.5,
+   "risk_factors": [
+    "under containers"
+   ],
+   "evidence_frames": [
+    344
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 6,
+   "label": "floor under yellow bulk bins",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [
+    "under containers"
+   ],
+   "evidence_frames": [
+    368
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 7,
+   "label": "trench drain grate, left aisle",
+   "category": "floor_drain",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.85,
+   "risk_factors": [
+    "continuous water flow",
+    "biofilm under grate",
+    "cart traffic"
+   ],
+   "evidence_frames": [
+    97,
+    107,
+    116,
+    133,
+    149,
+    160,
+    169,
+    180,
+    392,
+    413,
+    446,
+    473
+   ],
+   "note": "Second long trench drain parallel to the main aisle.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 8,
+   "label": "floor around stacked stools (storage corner)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.42,
+   "risk_factors": [],
+   "evidence_frames": [
+    473,
+    498
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 9,
+   "label": "grey floor patch (possible grate/shadow)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 10,
+   "label": "floor, ice-machine / carousel room (large patch)",
+   "category": "floor_wet_area",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "ice melt",
+    "pallet-jack traffic"
+   ],
+   "evidence_frames": [
+    446,
+    473,
+    538,
+    558,
+    576,
+    592,
+    617,
+    636,
+    653,
+    667,
+    685,
+    715
+   ],
+   "note": "Very large merged floor segment.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 11,
+   "label": "grey floor patch (possible grate/shadow)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 12,
+   "label": "grey floor patch (possible grate/shadow)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 13,
+   "label": "round floor drain by stainless tables (carousel room)",
+   "category": "floor_drain",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.88,
+   "risk_factors": [
+    "standing water",
+    "drain basket biofilm",
+    "next to product tables"
+   ],
+   "evidence_frames": [
+    538
+   ],
+   "note": "Clearly visible round drain cover in node 538.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 14,
+   "label": "floor under stainless table by carousel",
+   "category": "floor_wet_area",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [
+    "under equipment",
+    "drip"
+   ],
+   "evidence_frames": [
+    538,
+    558
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 15,
+   "label": "left trench drain edge",
+   "category": "floor_drain",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.68,
+   "risk_factors": [
+    "grate/floor junction"
+   ],
+   "evidence_frames": [
+    97
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 16,
+   "label": "left trench drain edge",
+   "category": "floor_drain",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.72,
+   "risk_factors": [
+    "grate/floor junction"
+   ],
+   "evidence_frames": [
+    1,
+    97
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 17,
+   "label": "grey floor patch (possible grate/shadow)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 18,
+   "label": "floor drain / sump under shackle carousel",
+   "category": "floor_drain",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.86,
+   "risk_factors": [
+    "drip from carcasses on carousel",
+    "under equipment",
+    "dark recessed area"
+   ],
+   "evidence_frames": [
+    617,
+    636
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 19,
+   "label": "floor grate beside white combo bin (ice spill)",
+   "category": "floor_drain",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.84,
+   "risk_factors": [
+    "ice melt water",
+    "pallet-jack traffic"
+   ],
+   "evidence_frames": [
+    617
+   ],
+   "note": "Spilled ice on the floor next to this grate in node 617.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 20,
+   "label": "trench drain grate in front of hand-wash sink / apron rack",
+   "category": "floor_drain",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.86,
+   "risk_factors": [
+    "sink run-off",
+    "worker traffic",
+    "apron drip"
+   ],
+   "evidence_frames": [
+    715,
+    744,
+    765
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 21,
+   "label": "trench drain grate by hand-wash sink and table",
+   "category": "floor_drain",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.86,
+   "risk_factors": [
+    "sink run-off",
+    "continuous water flow",
+    "worker traffic at doors"
+   ],
+   "evidence_frames": [
+    685,
+    715,
+    744,
+    765,
+    788
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 22,
+   "label": "grey floor patch (possible grate/shadow)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 23,
+   "label": "grey floor patch (possible grate/shadow)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 24,
+   "label": "grey floor patch (possible grate/shadow)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 25,
+   "label": "grey floor patch (possible grate/shadow)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 26,
+   "label": "grey floor patch (possible grate/shadow)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 27,
+   "label": "floor under yellow bulk bins",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [
+    "under containers"
+   ],
+   "evidence_frames": [
+    368
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 28,
+   "label": "floor",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.4,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 29,
+   "label": "red strip curtain (doorway)",
+   "category": "door",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "carts and people brush through",
+    "wet"
+   ],
+   "evidence_frames": [
+    233,
+    247
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 30,
+   "label": "red strip curtain (doorway)",
+   "category": "door",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "carts and people brush through"
+   ],
+   "evidence_frames": [
+    247
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 31,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 32,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 33,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 34,
+   "label": "stainless stand shelf in doorway",
+   "category": "equipment_frame",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [],
+   "evidence_frames": [
+    214,
+    233,
+    247
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 35,
+   "label": "drum machine top",
+   "category": "equipment_housing",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.66,
+   "risk_factors": [],
+   "evidence_frames": [
+    278
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 36,
+   "label": "blue tub on floor by end wall",
+   "category": "tote",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "container on floor"
+   ],
+   "evidence_frames": [
+    263
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 37,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 38,
+   "label": "overhead structure (unlabelled)",
+   "category": "overhead_structure",
+   "hygiene_zone": 4,
+   "food_contact": false,
+   "risk_prior": 0.3,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 39,
+   "label": "blue tub base / floor",
+   "category": "tote",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.5,
+   "risk_factors": [
+    "floor contact"
+   ],
+   "evidence_frames": [
+    263
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 40,
+   "label": "evaporative cooler base / wheels",
+   "category": "fan_air_mover",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [
+    "wet",
+    "floor contact"
+   ],
+   "evidence_frames": [
+    247
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 41,
+   "label": "red strip curtain (doorway)",
+   "category": "door",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "carts and people brush through"
+   ],
+   "evidence_frames": [
+    233,
+    247
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 42,
+   "label": "evaporative cooler lower side",
+   "category": "fan_air_mover",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [
+    "wet"
+   ],
+   "evidence_frames": [
+    233,
+    247,
+    263
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 43,
+   "label": "stainless rack top (back wall)",
+   "category": "stainless_table",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.65,
+   "risk_factors": [
+    "welds and corners"
+   ],
+   "evidence_frames": [
+    302
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 44,
+   "label": "control panel ledge",
+   "category": "electrical_box",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.3,
+   "risk_factors": [],
+   "evidence_frames": [
+    233
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 45,
+   "label": "orange barrel lid / rim",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [
+    278,
+    290
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 46,
+   "label": "control panel ledge",
+   "category": "electrical_box",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.3,
+   "risk_factors": [],
+   "evidence_frames": [
+    224
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 47,
+   "label": "orange barrel lid / rim",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [
+    278,
+    290
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 48,
+   "label": "control panel switches",
+   "category": "electrical_box",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.3,
+   "risk_factors": [
+    "touched by workers"
+   ],
+   "evidence_frames": [
+    224
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 49,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 50,
+   "label": "stainless table lower cross bar",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [],
+   "evidence_frames": [
+    224
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 51,
+   "label": "stainless table top near curtain door",
+   "category": "stainless_table",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.68,
+   "risk_factors": [
+    "welds and corners"
+   ],
+   "evidence_frames": [
+    214
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 52,
+   "label": "wet floor by wet-floor sign and pallet",
+   "category": "floor_wet_area",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "wet floor sign present",
+    "standing water"
+   ],
+   "evidence_frames": [
+    193,
+    204
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 53,
+   "label": "floor patch in main aisle (wet spot)",
+   "category": "floor_wet_area",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.48,
+   "risk_factors": [
+    "standing water"
+   ],
+   "evidence_frames": [
+    180,
+    193,
+    204
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 54,
+   "label": "floor patch in main aisle",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.42,
+   "risk_factors": [],
+   "evidence_frames": [
+    180,
+    193,
+    204
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 55,
+   "label": "floor patch near left trench",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.42,
+   "risk_factors": [],
+   "evidence_frames": [
+    169,
+    368
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 56,
+   "label": "wet floor around left trench drain end",
+   "category": "floor_wet_area",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "standing water"
+   ],
+   "evidence_frames": [
+    149,
+    160,
+    169,
+    180,
+    193
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 57,
+   "label": "stainless stand (storage corner)",
+   "category": "equipment_frame",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.48,
+   "risk_factors": [],
+   "evidence_frames": [
+    473
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 58,
+   "label": "stainless rack top rail",
+   "category": "cart",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [],
+   "evidence_frames": [
+    446
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 59,
+   "label": "stainless rack top rail",
+   "category": "cart",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [],
+   "evidence_frames": [
+    446
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 60,
+   "label": "stainless rack middle shelf / rail",
+   "category": "cart",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [],
+   "evidence_frames": [
+    392,
+    446
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 61,
+   "label": "floor patch near left trench",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.42,
+   "risk_factors": [],
+   "evidence_frames": [
+    169
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 62,
+   "label": "orange stool stack top",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [
+    473,
+    498
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 63,
+   "label": "orange stool stack top",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [
+    473,
+    498
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 64,
+   "label": "orange stool stack top",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [
+    473,
+    498
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 65,
+   "label": "storage table lower shelf",
+   "category": "cart",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.5,
+   "risk_factors": [],
+   "evidence_frames": [
+    473,
+    498
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 66,
+   "label": "hose coil (middle)",
+   "category": "hose",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "wet"
+   ],
+   "evidence_frames": [
+    498
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 67,
+   "label": "hose end near floor",
+   "category": "hose",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [
+    "wet",
+    "floor contact"
+   ],
+   "evidence_frames": [
+    498
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 68,
+   "label": "storage table top edge",
+   "category": "cart",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.5,
+   "risk_factors": [],
+   "evidence_frames": [
+    498
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 69,
+   "label": "stainless work table top (right of aisle)",
+   "category": "stainless_table",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.78,
+   "risk_factors": [
+    "product contact",
+    "welds and corners"
+   ],
+   "evidence_frames": [
+    538,
+    558
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 70,
+   "label": "stainless table lower shelf by carousel",
+   "category": "stainless_table",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.62,
+   "risk_factors": [
+    "drip zone"
+   ],
+   "evidence_frames": [
+    538,
+    558
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 71,
+   "label": "red barrel rim",
+   "category": "waste_container",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "hand contact"
+   ],
+   "evidence_frames": [
+    133
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 72,
+   "label": "long stainless trough basin (right wall)",
+   "category": "evisceration_trough",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.85,
+   "risk_factors": [
+    "product contact",
+    "water + offal",
+    "weld seams"
+   ],
+   "evidence_frames": [
+    107,
+    116
+   ],
+   "note": "Trough with faucets along right wall above the trench drain.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 73,
+   "label": "stainless trough rim",
+   "category": "evisceration_trough",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.85,
+   "risk_factors": [
+    "product contact",
+    "weld seams"
+   ],
+   "evidence_frames": [
+    116,
+    133
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 74,
+   "label": "red barrel rim",
+   "category": "waste_container",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "hand contact"
+   ],
+   "evidence_frames": [
+    169
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 75,
+   "label": "under-trough area / shelf",
+   "category": "evisceration_trough",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.68,
+   "risk_factors": [
+    "water + offal",
+    "hard to clean under equipment"
+   ],
+   "evidence_frames": [
+    116
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 76,
+   "label": "stainless cart lower shelf",
+   "category": "cart",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [],
+   "evidence_frames": [
+    107
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 77,
+   "label": "cart top shelf (machine)",
+   "category": "cart",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [],
+   "evidence_frames": [
+    592
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 78,
+   "label": "stainless cart top shelf",
+   "category": "cart",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [],
+   "evidence_frames": [
+    97,
+    107
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 79,
+   "label": "cart middle shelf",
+   "category": "cart",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [],
+   "evidence_frames": [
+    592
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 80,
+   "label": "cart bottom shelf",
+   "category": "cart",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "wheels track contamination"
+   ],
+   "evidence_frames": [
+    592
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 81,
+   "label": "floor residue (slope/noise)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 82,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 83,
+   "label": "carousel stand deck / base plate",
+   "category": "stainless_table",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.7,
+   "risk_factors": [
+    "under carcasses: drip zone"
+   ],
+   "evidence_frames": [
+    636
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 84,
+   "label": "floor next to carousel",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.5,
+   "risk_factors": [
+    "drip from carousel"
+   ],
+   "evidence_frames": [
+    576
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 85,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 86,
+   "label": "floor residue (slope/noise)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 87,
+   "label": "ice machine ledge",
+   "category": "ice_machine",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [
+    "condensation"
+   ],
+   "evidence_frames": [
+    653
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 88,
+   "label": "blue cooler lid",
+   "category": "tote",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [
+    "hand contact"
+   ],
+   "evidence_frames": [
+    653,
+    667
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 89,
+   "label": "floor beside blue cooler",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.48,
+   "risk_factors": [],
+   "evidence_frames": [
+    653
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 90,
+   "label": "wall-floor junction behind trench (apron rack)",
+   "category": "wall",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "wall-floor junction harbourage",
+    "apron drip"
+   ],
+   "evidence_frames": [
+    744,
+    765,
+    788
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 91,
+   "label": "floor in front of hand-wash sink",
+   "category": "floor_wet_area",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "sink splash"
+   ],
+   "evidence_frames": [
+    744
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 92,
+   "label": "stainless table top edge",
+   "category": "stainless_table",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.72,
+   "risk_factors": [
+    "product contact"
+   ],
+   "evidence_frames": [
+    685
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 93,
+   "label": "portable air cooler / filter unit on table",
+   "category": "fan_air_mover",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.65,
+   "risk_factors": [
+    "wet media",
+    "aerosol spread"
+   ],
+   "evidence_frames": [
+    653,
+    667,
+    685
+   ],
+   "note": "Box unit with brown filter face on the table by the doors.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 94,
+   "label": "stainless table top by red doors",
+   "category": "stainless_table",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.78,
+   "risk_factors": [
+    "product contact",
+    "welds and corners"
+   ],
+   "evidence_frames": [
+    685,
+    715
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 95,
+   "label": "stainless table top (right end)",
+   "category": "stainless_table",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.75,
+   "risk_factors": [
+    "product contact"
+   ],
+   "evidence_frames": [
+    685
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 96,
+   "label": "floor near sink trench grate",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.48,
+   "risk_factors": [],
+   "evidence_frames": [
+    744
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 97,
+   "label": "hand-wash sink rim",
+   "category": "handwash_sink",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.7,
+   "risk_factors": [
+    "wet",
+    "hand contact",
+    "drain below"
+   ],
+   "evidence_frames": [
+    685,
+    715,
+    744,
+    765,
+    788
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 98,
+   "label": "hand-wash sink basin",
+   "category": "handwash_sink",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.72,
+   "risk_factors": [
+    "wet",
+    "drain biofilm"
+   ],
+   "evidence_frames": [
+    744,
+    765
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 99,
+   "label": "hand-wash sink back / faucet deck",
+   "category": "handwash_sink",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.65,
+   "risk_factors": [
+    "hand contact"
+   ],
+   "evidence_frames": [
+    744,
+    765
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 100,
+   "label": "floor under hand-wash sink",
+   "category": "floor_wet_area",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.65,
+   "risk_factors": [
+    "standing water",
+    "under sink drain",
+    "shadowed = less cleaned"
+   ],
+   "evidence_frames": [
+    715,
+    765
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 101,
+   "label": "under-sink shelf / pipe",
+   "category": "handwash_sink",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [
+    "under sink",
+    "condensation"
+   ],
+   "evidence_frames": [
+    715,
+    744,
+    788
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 102,
+   "label": "grey waste bin lid by sink",
+   "category": "waste_container",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "hand contact",
+    "paper towels"
+   ],
+   "evidence_frames": [
+    685,
+    744
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 103,
+   "label": "sink P-trap",
+   "category": "pipe",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.62,
+   "risk_factors": [
+    "drain line",
+    "condensation"
+   ],
+   "evidence_frames": [
+    765
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 104,
+   "label": "hand-wash sink side / drainboard",
+   "category": "handwash_sink",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.62,
+   "risk_factors": [
+    "wet"
+   ],
+   "evidence_frames": [
+    744,
+    765
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 105,
+   "label": "sink drain pipe",
+   "category": "pipe",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [
+    "drain line"
+   ],
+   "evidence_frames": [
+    788
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 106,
+   "label": "hand-wash sink edge",
+   "category": "handwash_sink",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.62,
+   "risk_factors": [
+    "wet"
+   ],
+   "evidence_frames": [
+    788
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 107,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 108,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 109,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 110,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 111,
+   "label": "yellow bulk bin top edge",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [
+    368
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 112,
+   "label": "stainless frame rail",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [],
+   "evidence_frames": [
+    344
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 113,
+   "label": "yellow bulk bin top edge",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [
+    368
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 114,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 115,
+   "label": "floor beside white combo bin (ice spill)",
+   "category": "floor_wet_area",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [
+    "ice melt",
+    "pallet-jack traffic"
+   ],
+   "evidence_frames": [
+    636,
+    653
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 116,
+   "label": "yellow bulk bin top edge",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [
+    368
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 117,
+   "label": "yellow bulk bin top edge",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [
+    368
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 118,
+   "label": "floor residue (slope/noise)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 119,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 120,
+   "label": "orange barrel lid / rim",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [
+    290
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 121,
+   "label": "stainless table lower shelf by doors",
+   "category": "stainless_table",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [],
+   "evidence_frames": [
+    685,
+    715
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 122,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 123,
+   "label": "sink drain pipe (low)",
+   "category": "pipe",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [
+    "drain line"
+   ],
+   "evidence_frames": [
+    765
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 124,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 125,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 126,
+   "label": "conduit by control panel",
+   "category": "pipe",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.28,
+   "risk_factors": [],
+   "evidence_frames": [
+    233,
+    247
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 127,
+   "label": "red hoses / plumbing above drum machine",
+   "category": "hose",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.52,
+   "risk_factors": [
+    "wet"
+   ],
+   "evidence_frames": [
+    263,
+    278
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 128,
+   "label": "end wall base / coving",
+   "category": "wall",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "wall-floor junction harbourage"
+   ],
+   "evidence_frames": [
+    263
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 129,
+   "label": "stainless drum machine (dimpled drum)",
+   "category": "equipment_housing",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.72,
+   "risk_factors": [
+    "complex housing",
+    "wet",
+    "near product"
+   ],
+   "evidence_frames": [
+    263,
+    278
+   ],
+   "note": "Small drum machine against end wall; possibly a batch picker/tumbler.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 130,
+   "label": "stainless stand leg in doorway",
+   "category": "equipment_frame",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.52,
+   "risk_factors": [
+    "leg/floor junction"
+   ],
+   "evidence_frames": [
+    247
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 131,
+   "label": "shackles left of cooler",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.86,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    224
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 132,
+   "label": "wall pipe",
+   "category": "pipe",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.32,
+   "risk_factors": [
+    "condensation"
+   ],
+   "evidence_frames": [
+    290,
+    302
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 133,
+   "label": "stainless rack upright",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [],
+   "evidence_frames": [
+    290,
+    302
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 134,
+   "label": "drum machine side",
+   "category": "equipment_housing",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.7,
+   "risk_factors": [],
+   "evidence_frames": [
+    278
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 135,
+   "label": "shackles left of cooler",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.86,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    224
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 136,
+   "label": "stainless rack leg / caster",
+   "category": "equipment_frame",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "leg/floor junction harbourage"
+   ],
+   "evidence_frames": [
+    290,
+    302
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 137,
+   "label": "evaporative cooler fan grille",
+   "category": "fan_air_mover",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.7,
+   "risk_factors": [
+    "wet media",
+    "aerosol spread",
+    "rarely cleaned"
+   ],
+   "evidence_frames": [
+    233,
+    247
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 138,
+   "label": "stainless rack lower rail",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [],
+   "evidence_frames": [
+    290,
+    302
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 139,
+   "label": "stainless rack vertical rail",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [],
+   "evidence_frames": [
+    290
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 140,
+   "label": "stainless rack top rail",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.62,
+   "risk_factors": [],
+   "evidence_frames": [
+    290,
+    302
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 141,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 142,
+   "label": "shackles above red strip-curtain door",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.85,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    214,
+    224
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 143,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 144,
+   "label": "stainless table leg / rail",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [],
+   "evidence_frames": [
+    224
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 145,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 146,
+   "label": "stainless table leg",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [
+    "leg/floor junction harbourage"
+   ],
+   "evidence_frames": [
+    214,
+    224
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 147,
+   "label": "shackles near end wall (left)",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.86,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    193
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 148,
+   "label": "hose reel lower part / blue hose",
+   "category": "hose",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [
+    "wet",
+    "dragged on floor"
+   ],
+   "evidence_frames": [
+    180,
+    193
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 149,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 150,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 151,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 152,
+   "label": "shackles, left line",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.86,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    169
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 153,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 154,
+   "label": "shackle tips (low)",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.88,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    392,
+    413
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 155,
+   "label": "stainless rack front lower rail",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [],
+   "evidence_frames": [
+    446
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 156,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 157,
+   "label": "orange stool stack side",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.42,
+   "risk_factors": [],
+   "evidence_frames": [
+    498
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 158,
+   "label": "orange stool stack side",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.42,
+   "risk_factors": [],
+   "evidence_frames": [
+    473,
+    498
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 159,
+   "label": "shackles, left line",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.86,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    160,
+    169
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 160,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 161,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 162,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 163,
+   "label": "hose coil (lower, near floor)",
+   "category": "hose",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [
+    "wet",
+    "dragged on floor"
+   ],
+   "evidence_frames": [
+    498
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 164,
+   "label": "hose coil on wall (storage corner)",
+   "category": "hose",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "wet",
+    "touched by workers"
+   ],
+   "evidence_frames": [
+    498
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 165,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 166,
+   "label": "red barrel behind rack",
+   "category": "waste_container",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "inedible offal"
+   ],
+   "evidence_frames": [
+    446
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 167,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 168,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 169,
+   "label": "shackles, right wall",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.88,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    133
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 170,
+   "label": "stainless work table leg",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [
+    "leg/floor junction harbourage"
+   ],
+   "evidence_frames": [
+    538
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 171,
+   "label": "stainless table leg by carousel",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [
+    "leg/floor junction harbourage"
+   ],
+   "evidence_frames": [
+    558
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 172,
+   "label": "trough support leg",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.62,
+   "risk_factors": [
+    "leg/floor junction harbourage"
+   ],
+   "evidence_frames": [
+    133
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 173,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 174,
+   "label": "stainless work table leg",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [
+    "leg/floor junction harbourage"
+   ],
+   "evidence_frames": [
+    538,
+    558
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 175,
+   "label": "shackles, right wall",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.86,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    107
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 176,
+   "label": "stainless cart upright",
+   "category": "cart",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [],
+   "evidence_frames": [
+    107
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 177,
+   "label": "wall-mounted box (right wall)",
+   "category": "electrical_box",
+   "hygiene_zone": 4,
+   "food_contact": false,
+   "risk_prior": 0.2,
+   "risk_factors": [],
+   "evidence_frames": [
+    1
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 178,
+   "label": "wall pipe by work table",
+   "category": "pipe",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [
+    558,
+    576,
+    592
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 179,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 180,
+   "label": "carousel upper shackle ring",
+   "category": "shackle_carousel",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.88,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    617,
+    636
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 181,
+   "label": "pallet jack under combo bin",
+   "category": "cart",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "wheels track contamination",
+    "moved between areas"
+   ],
+   "evidence_frames": [
+    592,
+    617
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 182,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 183,
+   "label": "blue cooler side + white ice shovel (leaning)",
+   "category": "utensil",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.72,
+   "risk_factors": [
+    "ice/product contact",
+    "stored leaning on floor-level cooler"
+   ],
+   "evidence_frames": [
+    617,
+    636,
+    667
+   ],
+   "note": "Paddle/shovel leaning against blue cooler in node 617; merge uncertain.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 184,
+   "label": "ice machine front panel",
+   "category": "ice_machine",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.62,
+   "risk_factors": [
+    "condensation drip into ice bin"
+   ],
+   "evidence_frames": [
+    636,
+    653
+   ],
+   "note": "Ice contacts product: ice machine is a known Listeria niche.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 185,
+   "label": "ice machine front panel (upper)",
+   "category": "ice_machine",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [
+    "condensation"
+   ],
+   "evidence_frames": [
+    636,
+    653
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 186,
+   "label": "pink hose coil on wall by aprons",
+   "category": "hose",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [
+    "wet",
+    "touched by many workers"
+   ],
+   "evidence_frames": [
+    744,
+    765
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 187,
+   "label": "blue aprons on wall rack",
+   "category": "ppe",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [
+    "worn at the line",
+    "drip onto floor"
+   ],
+   "evidence_frames": [
+    788
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 188,
+   "label": "blue cooler (ice chest)",
+   "category": "tote",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [
+    "ice contacts product"
+   ],
+   "evidence_frames": [
+    636,
+    667
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 189,
+   "label": "blue trays / lugs on rack cart",
+   "category": "container_stack",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [
+    "product trays",
+    "stored near doors"
+   ],
+   "evidence_frames": [
+    636,
+    653,
+    667,
+    685
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 190,
+   "label": "tray rack top shelf",
+   "category": "container_stack",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [],
+   "evidence_frames": [
+    653,
+    667,
+    685
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 191,
+   "label": "stainless table front / legs by doors",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [
+    "leg/floor junction harbourage"
+   ],
+   "evidence_frames": [
+    653,
+    667,
+    685,
+    715
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 192,
+   "label": "tray rack base / wheels",
+   "category": "cart",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.5,
+   "risk_factors": [
+    "wheels track contamination"
+   ],
+   "evidence_frames": [
+    685
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 193,
+   "label": "under stainless table by doors",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [
+    "shadowed = less cleaned"
+   ],
+   "evidence_frames": [
+    667,
+    685
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 194,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 195,
+   "label": "stainless table leg by doors",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [],
+   "evidence_frames": [
+    653
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 196,
+   "label": "hand-wash sink leg",
+   "category": "equipment_frame",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "leg/floor junction harbourage"
+   ],
+   "evidence_frames": [
+    765,
+    788
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 197,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 198,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 199,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 200,
+   "label": "red double door with windows",
+   "category": "door",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [
+    "hand contact",
+    "traffic"
+   ],
+   "evidence_frames": [
+    685,
+    715
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 201,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 202,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 203,
+   "label": "drum machine pedestal base",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.62,
+   "risk_factors": [
+    "leg/floor junction harbourage"
+   ],
+   "evidence_frames": [
+    278
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 204,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 205,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 206,
+   "label": "yellow plastic bulk bin side",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [
+    "stored wet"
+   ],
+   "evidence_frames": [
+    368
+   ],
+   "note": "Large yellow-green plastic containers; identity uncertain.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 207,
+   "label": "stainless frame end (by barrels)",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [],
+   "evidence_frames": [
+    344
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 208,
+   "label": "yellow plastic bulk bin side",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [
+    "stored wet"
+   ],
+   "evidence_frames": [
+    368
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 209,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 210,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 211,
+   "label": "stainless rack post",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [],
+   "evidence_frames": [
+    446
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 212,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 213,
+   "label": "stainless frame top rail",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [],
+   "evidence_frames": [
+    344
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 214,
+   "label": "stainless rack leg",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "leg/floor junction harbourage"
+   ],
+   "evidence_frames": [
+    446
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 215,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 216,
+   "label": "stainless work table frame",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [],
+   "evidence_frames": [
+    538,
+    558
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 217,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 218,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 219,
+   "label": "wall pipe",
+   "category": "pipe",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.3,
+   "risk_factors": [
+    "condensation"
+   ],
+   "evidence_frames": [
+    290
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 220,
+   "label": "overhead structure (unlabelled)",
+   "category": "overhead_structure",
+   "hygiene_zone": 4,
+   "food_contact": false,
+   "risk_prior": 0.3,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 221,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 222,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 223,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 224,
+   "label": "Portacool evaporative cooler + end wall + curtain (merged)",
+   "category": "merged_structure",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "wet media",
+    "aerosol spread"
+   ],
+   "evidence_frames": [
+    204,
+    214,
+    224,
+    233,
+    247,
+    263,
+    278
+   ],
+   "note": "Huge cluster; not a single swab target. Cooler sub-parts labelled separately.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 225,
+   "label": "wall-floor junction below control panel",
+   "category": "wall",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.5,
+   "risk_factors": [
+    "wall-floor junction harbourage"
+   ],
+   "evidence_frames": [
+    233
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 226,
+   "label": "evaporative cooler fan face (upper)",
+   "category": "fan_air_mover",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.68,
+   "risk_factors": [
+    "aerosol spread"
+   ],
+   "evidence_frames": [
+    214
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 227,
+   "label": "wall with electrical control panel (merged)",
+   "category": "electrical_box",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.3,
+   "risk_factors": [
+    "touched by workers"
+   ],
+   "evidence_frames": [
+    180,
+    193,
+    204,
+    214,
+    224,
+    233
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 228,
+   "label": "back wall with window and pipes",
+   "category": "wall",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.3,
+   "risk_factors": [],
+   "evidence_frames": [
+    278,
+    290,
+    302
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 229,
+   "label": "floor beside drum machine",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.5,
+   "risk_factors": [
+    "machine splash"
+   ],
+   "evidence_frames": [
+    263
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 230,
+   "label": "floor in front of stainless rack",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [],
+   "evidence_frames": [
+    278
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 231,
+   "label": "stack of orange ULINE barrels on dollies (merged with yellow bins)",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.5,
+   "risk_factors": [
+    "moved around",
+    "dolly wheels"
+   ],
+   "evidence_frames": [
+    278,
+    290,
+    302,
+    344,
+    368
+   ],
+   "note": "New since July.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 232,
+   "label": "overhead structure (unlabelled)",
+   "category": "overhead_structure",
+   "hygiene_zone": 4,
+   "food_contact": false,
+   "risk_prior": 0.3,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 233,
+   "label": "shackle line along right wall (far end)",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.88,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    169,
+    180,
+    193,
+    204,
+    214,
+    224,
+    392,
+    413
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 234,
+   "label": "stainless table / stand near curtain door",
+   "category": "stainless_table",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.65,
+   "risk_factors": [
+    "welds and corners"
+   ],
+   "evidence_frames": [
+    180,
+    193,
+    204,
+    214,
+    224
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 235,
+   "label": "shackles near end wall",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.85,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    204
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 236,
+   "label": "shackles near end wall",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.85,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    180,
+    193,
+    204
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 237,
+   "label": "low red plastic pallet by wall",
+   "category": "step_platform",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.52,
+   "risk_factors": [
+    "floor contact",
+    "moved between areas"
+   ],
+   "evidence_frames": [
+    180,
+    193,
+    204,
+    214
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 238,
+   "label": "shackle conveyor rail (end wall)",
+   "category": "shackle_line",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.68,
+   "risk_factors": [],
+   "evidence_frames": [
+    193
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 239,
+   "label": "shackle conveyor rail (end wall)",
+   "category": "shackle_line",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.68,
+   "risk_factors": [],
+   "evidence_frames": [
+    193
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 240,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 241,
+   "label": "shackles near end wall (left)",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.88,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    193,
+    204
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 242,
+   "label": "red hose coil on wall reel",
+   "category": "hose",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.62,
+   "risk_factors": [
+    "wet",
+    "touched by many workers",
+    "dragged on floor"
+   ],
+   "evidence_frames": [
+    169,
+    180,
+    193
+   ],
+   "note": "Hose reels on right wall (also visible in 392/413).",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 243,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 244,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 245,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 246,
+   "label": "hose end / floor junction under hose reel",
+   "category": "hose",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [
+    "floor contact",
+    "wet"
+   ],
+   "evidence_frames": [
+    180,
+    193
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 247,
+   "label": "shackles, central line",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.88,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    149,
+    160,
+    169,
+    180,
+    392,
+    413
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 248,
+   "label": "floor beside left trench drain",
+   "category": "floor_wet_area",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.5,
+   "risk_factors": [
+    "standing water"
+   ],
+   "evidence_frames": [
+    160,
+    169,
+    180
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 249,
+   "label": "stacked orange stools (merged with wall)",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.42,
+   "risk_factors": [],
+   "evidence_frames": [
+    473,
+    498
+   ],
+   "note": "New since July.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 250,
+   "label": "floor residue (slope/noise)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 251,
+   "label": "floor beside left trench / under left cart",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.45,
+   "risk_factors": [
+    "under equipment"
+   ],
+   "evidence_frames": [
+    160,
+    169,
+    368
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 252,
+   "label": "shackle conveyor rail",
+   "category": "shackle_line",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.68,
+   "risk_factors": [
+    "drip onto product"
+   ],
+   "evidence_frames": [
+    392
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 253,
+   "label": "hanging hose (vertical) by barrels",
+   "category": "hose",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [
+    "wet",
+    "dragged on floor"
+   ],
+   "evidence_frames": [
+    160,
+    169
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 254,
+   "label": "stainless rack lower shelf + frame (merged)",
+   "category": "cart",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "wheels track contamination"
+   ],
+   "evidence_frames": [
+    133,
+    149,
+    160,
+    392,
+    446
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 255,
+   "label": "stainless rack top shelf (orange crates)",
+   "category": "cart",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.62,
+   "risk_factors": [
+    "product crates stored on top"
+   ],
+   "evidence_frames": [
+    149,
+    160,
+    392,
+    446
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 256,
+   "label": "shackle tips (low, ~1.1-1.5 m)",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.88,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    149,
+    160,
+    392,
+    413
+   ],
+   "note": "Lowest-hanging shackles in the map.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 257,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 258,
+   "label": "shackle conveyor rail (centre)",
+   "category": "shackle_line",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.7,
+   "risk_factors": [
+    "drip onto product"
+   ],
+   "evidence_frames": [
+    149,
+    160,
+    392,
+    413
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 259,
+   "label": "shackles (right/centre line)",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.88,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    133,
+    149,
+    160,
+    392,
+    413
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 260,
+   "label": "red waste barrel",
+   "category": "waste_container",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "inedible offal",
+    "moved around"
+   ],
+   "evidence_frames": [
+    149,
+    160,
+    169,
+    392,
+    413
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 261,
+   "label": "shackle line (right/centre)",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.88,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    116,
+    133,
+    149,
+    413
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 262,
+   "label": "shackle conveyor rail (centre)",
+   "category": "shackle_line",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.7,
+   "risk_factors": [
+    "drip onto product"
+   ],
+   "evidence_frames": [
+    149,
+    392
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 263,
+   "label": "red barrels behind rack (merged)",
+   "category": "waste_container",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "inedible offal"
+   ],
+   "evidence_frames": [
+    446
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 264,
+   "label": "red barrel behind rack",
+   "category": "waste_container",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "inedible offal"
+   ],
+   "evidence_frames": [
+    368,
+    446
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 265,
+   "label": "red barrel, left aisle",
+   "category": "waste_container",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "inedible offal"
+   ],
+   "evidence_frames": [
+    133,
+    149,
+    392,
+    446
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 266,
+   "label": "stainless work table top edge",
+   "category": "stainless_table",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.78,
+   "risk_factors": [
+    "product contact"
+   ],
+   "evidence_frames": [
+    538
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 267,
+   "label": "cart wheel / base, left aisle",
+   "category": "cart",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.52,
+   "risk_factors": [
+    "wheels track contamination"
+   ],
+   "evidence_frames": [
+    133,
+    149
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 268,
+   "label": "orange crate on storage table",
+   "category": "container_stack",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "product crate",
+    "ridges hard to clean"
+   ],
+   "evidence_frames": [
+    473
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 269,
+   "label": "red barrel, left aisle",
+   "category": "waste_container",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "inedible offal"
+   ],
+   "evidence_frames": [
+    116,
+    133,
+    149
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 270,
+   "label": "shackle line, left side",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.88,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    107,
+    133,
+    149,
+    392
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 271,
+   "label": "red waste barrel",
+   "category": "waste_container",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "inedible offal",
+    "moved around"
+   ],
+   "evidence_frames": [
+    107,
+    149,
+    160
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 272,
+   "label": "trough faucet riser",
+   "category": "evisceration_trough",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.65,
+   "risk_factors": [
+    "hand contact",
+    "wet"
+   ],
+   "evidence_frames": [
+    116,
+    133
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 273,
+   "label": "shackles, right wall (low tips ~1.1 m)",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.88,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    97,
+    107,
+    116,
+    133
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 274,
+   "label": "storage table side / frame",
+   "category": "cart",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.48,
+   "risk_factors": [],
+   "evidence_frames": [
+    446,
+    473,
+    498
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 275,
+   "label": "stainless trough side panel",
+   "category": "evisceration_trough",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.72,
+   "risk_factors": [
+    "splash zone"
+   ],
+   "evidence_frames": [
+    116
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 276,
+   "label": "shackles, right line",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.86,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    116,
+    133
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 277,
+   "label": "stainless work table leg",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [
+    "leg/floor junction harbourage"
+   ],
+   "evidence_frames": [
+    538
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 278,
+   "label": "red waste barrel (merged with trough end)",
+   "category": "waste_container",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [
+    "inedible offal",
+    "moved around",
+    "beside trough"
+   ],
+   "evidence_frames": [
+    97,
+    107,
+    116,
+    133,
+    149
+   ],
+   "note": "Merged cluster of a red barrel and the trough end.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 279,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 280,
+   "label": "wall hose loop behind cart",
+   "category": "hose",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.52,
+   "risk_factors": [
+    "wet"
+   ],
+   "evidence_frames": [
+    97,
+    107,
+    116
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 281,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 282,
+   "label": "stainless table frame by carousel",
+   "category": "stainless_table",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.68,
+   "risk_factors": [
+    "near carcasses",
+    "welds and corners"
+   ],
+   "evidence_frames": [
+    538,
+    558
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 283,
+   "label": "shackle conveyor rail (left)",
+   "category": "shackle_line",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.7,
+   "risk_factors": [
+    "drip onto product"
+   ],
+   "evidence_frames": [
+    107,
+    116
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 284,
+   "label": "floor residue (slope/noise)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 285,
+   "label": "shackle conveyor rail",
+   "category": "shackle_line",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.7,
+   "risk_factors": [
+    "drip onto product"
+   ],
+   "evidence_frames": [
+    116
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 286,
+   "label": "shackle line, left side",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.88,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    107,
+    116
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 287,
+   "label": "wall-mounted blue box",
+   "category": "electrical_box",
+   "hygiene_zone": 4,
+   "food_contact": false,
+   "risk_prior": 0.22,
+   "risk_factors": [],
+   "evidence_frames": [
+    107
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 288,
+   "label": "shackle conveyor rail (right)",
+   "category": "shackle_line",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.7,
+   "risk_factors": [
+    "lubricant + debris drip onto product"
+   ],
+   "evidence_frames": [
+    107
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 289,
+   "label": "shackles, right wall",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.88,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    107
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 290,
+   "label": "yellow bin base / floor junction",
+   "category": "waste_container",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.52,
+   "risk_factors": [
+    "floor contact"
+   ],
+   "evidence_frames": [
+    558
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 291,
+   "label": "right wall with louvred vent (merged)",
+   "category": "wall",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [
+    "vent = dust/moisture trap"
+   ],
+   "evidence_frames": [
+    1,
+    97
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 292,
+   "label": "yellow bin under work table",
+   "category": "waste_container",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "under equipment",
+    "moved around"
+   ],
+   "evidence_frames": [
+    538,
+    558,
+    576
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 293,
+   "label": "stainless utility cart against right wall",
+   "category": "cart",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.58,
+   "risk_factors": [
+    "near trough"
+   ],
+   "evidence_frames": [
+    1,
+    97,
+    107
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 294,
+   "label": "overhead shackle line, right wall",
+   "category": "shackle_line",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.88,
+   "risk_factors": [
+    "direct carcass contact"
+   ],
+   "evidence_frames": [
+    1,
+    97
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 295,
+   "label": "stainless cart middle",
+   "category": "cart",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [],
+   "evidence_frames": [
+    97
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 296,
+   "label": "stainless cart with grey machine (purple overlay)",
+   "category": "cart",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [
+    "near product"
+   ],
+   "evidence_frames": [
+    558,
+    576,
+    592
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 297,
+   "label": "overhead structure (unlabelled)",
+   "category": "overhead_structure",
+   "hygiene_zone": 4,
+   "food_contact": false,
+   "risk_prior": 0.3,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 298,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 299,
+   "label": "stainless cart leg, left aisle",
+   "category": "cart",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.5,
+   "risk_factors": [],
+   "evidence_frames": [
+    1,
+    97
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 300,
+   "label": "orange wall pipe / hose by work table",
+   "category": "pipe",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.38,
+   "risk_factors": [
+    "condensation"
+   ],
+   "evidence_frames": [
+    558,
+    576
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 301,
+   "label": "wall pipe (upper)",
+   "category": "pipe",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.3,
+   "risk_factors": [],
+   "evidence_frames": [
+    558,
+    576
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 302,
+   "label": "cart handle",
+   "category": "cart",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [
+    "hand contact"
+   ],
+   "evidence_frames": [
+    592
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 303,
+   "label": "shackle carousel (rehang wheel)",
+   "category": "shackle_carousel",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.9,
+   "risk_factors": [
+    "direct carcass contact",
+    "complex geometry, hard to sanitise"
+   ],
+   "evidence_frames": [
+    558,
+    576,
+    617,
+    636,
+    653
+   ],
+   "note": "Lower ring reaches ~0.4 m.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 304,
+   "label": "white combo bin on pallet jack + ice machine (merged)",
+   "category": "product_bin",
+   "hygiene_zone": 1,
+   "food_contact": true,
+   "risk_prior": 0.8,
+   "risk_factors": [
+    "product/ice contact inside",
+    "ice melt",
+    "pallet-jack traffic"
+   ],
+   "evidence_frames": [
+    576,
+    592,
+    617,
+    636,
+    653,
+    667
+   ],
+   "note": "New position since July; merged with ice machine housing.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 305,
+   "label": "floor residue (slope/noise)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 306,
+   "label": "floor under shackle carousel edge",
+   "category": "floor_wet_area",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.6,
+   "risk_factors": [
+    "drip from carousel",
+    "under equipment"
+   ],
+   "evidence_frames": [
+    576,
+    617,
+    636,
+    653
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 307,
+   "label": "floor in front of stainless table by red doors",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.5,
+   "risk_factors": [
+    "door traffic"
+   ],
+   "evidence_frames": [
+    653,
+    667,
+    685
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 308,
+   "label": "floor under stainless table by red doors",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.48,
+   "risk_factors": [
+    "under equipment"
+   ],
+   "evidence_frames": [
+    653
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 309,
+   "label": "sink wall + apron rack (merged)",
+   "category": "merged_structure",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.5,
+   "risk_factors": [],
+   "evidence_frames": [
+    653,
+    667,
+    685,
+    715,
+    744,
+    765,
+    788
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 310,
+   "label": "trench grate edge by apron rack",
+   "category": "floor_drain",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.74,
+   "risk_factors": [
+    "grate/floor junction"
+   ],
+   "evidence_frames": [
+    744
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 311,
+   "label": "stainless table + red double doors (merged)",
+   "category": "merged_structure",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.5,
+   "risk_factors": [],
+   "evidence_frames": [
+    653,
+    667,
+    685,
+    715
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 312,
+   "label": "blue cooler / rack base at floor",
+   "category": "cart",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.5,
+   "risk_factors": [
+    "floor contact"
+   ],
+   "evidence_frames": [
+    653,
+    667
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 313,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 314,
+   "label": "trench grate edge below sink",
+   "category": "floor_drain",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.76,
+   "risk_factors": [
+    "grate/floor junction",
+    "sink run-off"
+   ],
+   "evidence_frames": [
+    744
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 315,
+   "label": "tray rack frame",
+   "category": "cart",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.48,
+   "risk_factors": [],
+   "evidence_frames": [
+    667
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 316,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 317,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 318,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 319,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 320,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 321,
+   "label": "overhead structure (unlabelled)",
+   "category": "overhead_structure",
+   "hygiene_zone": 4,
+   "food_contact": false,
+   "risk_prior": 0.3,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 322,
+   "label": "stainless rack corner post",
+   "category": "equipment_frame",
+   "hygiene_zone": 2,
+   "food_contact": false,
+   "risk_prior": 0.55,
+   "risk_factors": [],
+   "evidence_frames": [
+    446
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 323,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 324,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 325,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 326,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 327,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 328,
+   "label": "small round floor drain / cleanout (possible)",
+   "category": "floor_drain",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.7,
+   "risk_factors": [
+    "standing water"
+   ],
+   "evidence_frames": [
+    744
+   ],
+   "note": "Dark round spot on floor in node 744; may be a drain cover.",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 329,
+   "label": "floor residue (slope/noise)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 330,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 331,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 332,
+   "label": "floor near trench grate",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.48,
+   "risk_factors": [],
+   "evidence_frames": [
+    667,
+    744
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 333,
+   "label": "floor residue (slope/noise)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 334,
+   "label": "floor near trench grate",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.48,
+   "risk_factors": [],
+   "evidence_frames": [
+    765
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 335,
+   "label": "floor residue (slope/noise)",
+   "category": "floor",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  },
+  {
+   "id": 336,
+   "label": "wall pipe",
+   "category": "pipe",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.3,
+   "risk_factors": [],
+   "evidence_frames": [
+    290
+   ],
+   "note": "",
+   "source": "claude-session-vlm"
+  },
+  {
+   "id": 337,
+   "label": "unlabelled object",
+   "category": "unknown",
+   "hygiene_zone": 3,
+   "food_contact": false,
+   "risk_prior": 0.35,
+   "risk_factors": [],
+   "evidence_frames": [],
+   "note": "not visible enough in keyframes for a confident label",
+   "source": "geometry-default"
+  }
+ ]
+}

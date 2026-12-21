@@ -1,0 +1,46 @@
+281 travel frames, 10 stops
+stop 0 at (0.4,-0.1) 22 frames: inliers 0.01 -> 0.08, offset -0.34 -0.09 m -3.5 deg, aligned=False
+stop 1 at (2.2,0.3) 24 frames: inliers 0.06 -> 0.16, offset -0.19 -0.01 m +3.5 deg, aligned=False
+stop 2 at (5.9,-0.0) 27 frames: inliers 0.41 -> 0.61, offset -0.01 -0.00 m +2.5 deg, aligned=True
+stop 3 at (11.9,0.6) 55 frames: inliers 0.00 -> 0.21, offset -0.98 +0.88 m +12.7 deg, aligned=False
+stop 4 at (13.2,0.2) 13 frames: inliers 0.42 -> 0.45, offset +0.15 +0.48 m -8.5 deg, aligned=True
+stop 5 at (17.4,1.6) 7 frames: inliers 0.32 -> 0.44, offset +0.11 -0.91 m +7.0 deg, aligned=False
+stop 6 at (18.7,1.6) 47 frames: inliers 0.56 -> 0.75, offset -0.12 +0.04 m +4.5 deg, aligned=True
+stop 7 at (19.4,1.7) 35 frames: inliers 0.49 -> 0.65, offset -0.07 +0.22 m +1.2 deg, aligned=True
+stop 8 at (18.9,0.4) 16 frames: inliers 0.26 -> 0.57, offset -0.10 -0.03 m -4.7 deg, aligned=True
+stop 9 at (1.9,2.7) 15 frames: inliers 0.00 -> 0.18, offset -0.14 +1.03 m -9.2 deg, aligned=False
+segments seen: 44 {'moved_or_removed': 22, 'partly_changed': 5, 'unchanged': 5, 'too_few_px': 12}
+  seg  71 moved_or_removed  gone 1.0 (8618/8618) waste_container: red barrel rim
+  seg 271 moved_or_removed  gone 1.0 (29733/29733) waste_container: red waste barrel
+  seg 280 moved_or_removed  gone 1.0 (1069/1069) hose: wall hose loop behind cart
+  seg  53 moved_or_removed  gone 1.0 (3129/3129) floor_wet_area: floor patch in main aisle (wet spot)
+  seg 147 too_few_px        gone 1.0 (69/69) shackle_line: shackles near end wall (left)
+  seg 241 moved_or_removed  gone 1.0 (407/407) shackle_line: shackles near end wall (left)
+  seg  50 too_few_px        gone 1.0 (205/205) equipment_frame: stainless table lower cross bar
+  seg  39 moved_or_removed  gone 1.0 (2051/2051) tote: blue tub base / floor
+  seg  51 moved_or_removed  gone 0.998 (3915/3923) stainless_table: stainless table top near curtain door
+  seg 284 moved_or_removed  gone 0.994 (617/621) floor: floor residue (slope/noise)
+  seg 242 moved_or_removed  gone 0.95 (12241/12887) hose: red hose coil on wall reel
+  seg 146 moved_or_removed  gone 0.946 (8316/8789) equipment_frame: stainless table leg
+  seg 148 moved_or_removed  gone 0.918 (3152/3434) hose: hose reel lower part / blue hose
+  seg  42 moved_or_removed  gone 0.914 (3815/4174) fan_air_mover: evaporative cooler lower side
+  seg  28 moved_or_removed  gone 0.913 (301882/330787) floor: floor
+  seg   0 moved_or_removed  gone 0.901 (97026/107654) floor_drain: trench drain grate along right wall (main aisle)
+  seg 278 moved_or_removed  gone 0.897 (300146/334705) waste_container: red waste barrel (merged with trough end)
+  seg 237 moved_or_removed  gone 0.882 (606/687) step_platform: low red plastic pallet by wall
+  seg  73 moved_or_removed  gone 0.823 (5986/7276) evisceration_trough: stainless trough rim
+  seg 276 too_few_px        gone 0.802 (105/131) shackle_line: shackles, right line
+  seg  49 moved_or_removed  gone 0.776 (1745/2248) unknown: unlabelled object
+  seg 234 moved_or_removed  gone 0.747 (41450/55505) stainless_table: stainless table / stand near curtain door
+  seg 233 moved_or_removed  gone 0.718 (9893/13785) shackle_line: shackle line along right wall (far end)
+  seg 275 too_few_px        gone 0.674 (60/89) evisceration_trough: stainless trough side panel
+  seg 145 moved_or_removed  gone 0.651 (1441/2214) unknown: unlabelled object
+new clusters: 8
+   {'stop': 4, 'n_voxels': 340, 'centroid': [16.28, 1.84, 1.3], 'extent_m': [1.03, 0.46, 0.62], 'height_above_floor_m': [0.98, 1.6]}
+   {'stop': 6, 'n_voxels': 200, 'centroid': [20.03, 2.0, 0.65], 'extent_m': [0.32, 0.42, 0.45], 'height_above_floor_m': [0.32, 0.77]}
+   {'stop': 6, 'n_voxels': 91, 'centroid': [20.85, 2.48, 1.3], 'extent_m': [0.45, 0.25, 0.18], 'height_above_floor_m': [1.18, 1.36]}
+   {'stop': 7, 'n_voxels': 108, 'centroid': [20.1, 2.12, 0.76], 'extent_m': [0.2, 0.48, 0.25], 'height_above_floor_m': [0.57, 0.83]}
+   {'stop': 8, 'n_voxels': 28, 'centroid': [15.44, -1.01, 0.6], 'extent_m': [0.12, 0.07, 0.16], 'height_above_floor_m': [0.48, 0.64]}
+   {'stop': 8, 'n_voxels': 47, 'centroid': [16.42, -1.28, 0.63], 'extent_m': [0.35, 0.24, 0.27], 'height_above_floor_m': [0.47, 0.73]}
+   {'stop': 8, 'n_voxels': 176, 'centroid': [16.99, -0.31, 0.73], 'extent_m': [1.09, 0.17, 0.73], 'height_above_floor_m': [0.17, 0.91]}
+   {'stop': 8, 'n_voxels': 34, 'centroid': [17.57, -0.89, 0.87], 'extent_m': [0.18, 0.28, 0.1], 'height_above_floor_m': [0.78, 0.89]}

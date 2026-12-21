@@ -1,0 +1,22 @@
+{
+ "live": true,
+ "base_pose": [
+  19.345945830795255,
+  1.6612169028127,
+  0.12875994093905554
+ ],
+ "planned_target_bl": [
+  1.182986046492695,
+  0.20356758275571743,
+  0.6849999999999999
+ ],
+ "normal_bl": [
+  -0.7314453982460614,
+  0.20889385415176517,
+  0.6491155421666329
+ ],
+ "tilt_deg": null,
+ "source": "swab_day2 spot 1011",
+ "label": "defeathering drum INSIDE: picker finger tip, right inner wall near the rim",
+ "note": "approach along the camera line of sight from the look-in view f404 (FK camera pose; height error up to ~10-15 cm in look-down poses -> verify live depth at pre-touch)"
+}

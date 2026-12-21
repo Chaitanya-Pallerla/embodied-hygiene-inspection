@@ -1,0 +1,211 @@
+{
+ "day2": {
+  "pivot": {
+   "name": "PIVOT",
+   "on_object": "5/7",
+   "usable_3d_target": "5/7",
+   "dist_to_contact_mm": {
+    "per_scene": {
+     "d2_table_leg": 1987.1,
+     "d2_trough_panel": 58.2,
+     "d2_shackle": null,
+     "d2_drum_outside": 96.8,
+     "d2_drum_inside": 185.3,
+     "d2_table_top": 409.1,
+     "d2_basin": 99.9
+    },
+    "median_all": 142.60000000000002,
+    "median_usable": 99.9
+   },
+   "vlm_calls_per_scene": 3,
+   "vlm_extra_s_per_scene": 12.11,
+   "vlm_wall_s_per_scene": 22.46,
+   "vlm_extra_tokens_per_scene": 1229,
+   "vision_models": [],
+   "vision_cpu_s_per_scene": 0,
+   "note": "shackle: pick in a depth hole"
+  },
+  "moka": {
+   "name": "MOKA",
+   "on_object": "4/7",
+   "usable_3d_target": "4/7",
+   "dist_to_contact_mm": {
+    "per_scene": {
+     "d2_table_leg": 3826.1,
+     "d2_trough_panel": 2753.2,
+     "d2_shackle": 1679.9,
+     "d2_drum_outside": 114.9,
+     "d2_drum_inside": 197.3,
+     "d2_table_top": 255.6,
+     "d2_basin": 116.3
+    },
+    "median_all": 255.6,
+    "median_usable": 156.8
+   },
+   "vlm_calls_per_scene": 1,
+   "vlm_extra_s_per_scene": 2.55,
+   "vlm_wall_s_per_scene": 6.0,
+   "vlm_extra_tokens_per_scene": 315,
+   "vision_models": [
+    "grounding_dino_tiny",
+    "sam_vit_b_box"
+   ],
+   "vision_cpu_s_per_scene": 14.8,
+   "note": "Grounding-DINO box on the wrong object in 3/7"
+  },
+  "voxposer_owlvit": {
+   "name": "VoxPoser (OWL-ViT, as published)",
+   "on_object": "0/7",
+   "usable_3d_target": "0/7",
+   "dist_to_contact_mm": {
+    "per_scene": {
+     "d2_table_leg": null,
+     "d2_trough_panel": null,
+     "d2_shackle": null,
+     "d2_drum_outside": null,
+     "d2_drum_inside": 213.3,
+     "d2_table_top": 192.7,
+     "d2_basin": null
+    },
+    "median_all": 203.0,
+    "median_usable": null
+   },
+   "vlm_calls_per_scene": 1,
+   "vlm_extra_s_per_scene": 1.95,
+   "vlm_wall_s_per_scene": 5.4,
+   "vlm_extra_tokens_per_scene": 582,
+   "vision_models": [
+    "owlvit_b32",
+    "sam_vit_b_box"
+   ],
+   "vision_cpu_s_per_scene": 7.34,
+   "note": "4 no detection, 1 query longer than the OWL-ViT 16-token text limit"
+  },
+  "voxposer_gdino": {
+   "name": "VoxPoser (Grounding-DINO)",
+   "on_object": "1/7",
+   "usable_3d_target": "1/7",
+   "dist_to_contact_mm": {
+    "per_scene": {
+     "d2_table_leg": null,
+     "d2_trough_panel": 195.9,
+     "d2_shackle": 398.9,
+     "d2_drum_outside": 405.5,
+     "d2_drum_inside": 174.8,
+     "d2_table_top": 199.7,
+     "d2_basin": 241.5
+    },
+    "median_all": 220.6,
+    "median_usable": 241.5
+   },
+   "vlm_calls_per_scene": 1,
+   "vlm_extra_s_per_scene": 1.95,
+   "vlm_wall_s_per_scene": 5.4,
+   "vlm_extra_tokens_per_scene": 582,
+   "vision_models": [
+    "grounding_dino_tiny",
+    "sam_vit_b_box"
+   ],
+   "vision_cpu_s_per_scene": 14.8,
+   "note": "1 too few 3D points (leg at 4.2 m)"
+  },
+  "rekep": {
+   "name": "ReKep",
+   "on_object": "3/7",
+   "usable_3d_target": "3/7",
+   "dist_to_contact_mm": {
+    "per_scene": {
+     "d2_table_leg": 640.7,
+     "d2_trough_panel": 66.2,
+     "d2_shackle": 372.1,
+     "d2_drum_outside": 134.5,
+     "d2_drum_inside": 99.3,
+     "d2_table_top": 301.9,
+     "d2_basin": 211.7
+    },
+    "median_all": 211.7,
+    "median_usable": 134.5
+   },
+   "vlm_calls_per_scene": 1,
+   "vlm_extra_s_per_scene": 5.09,
+   "vlm_wall_s_per_scene": 8.54,
+   "vlm_extra_tokens_per_scene": 1027,
+   "vision_models": [
+    "sam_vit_b_automask",
+    "dinov2_small"
+   ],
+   "vision_cpu_s_per_scene": 66.37,
+   "note": "no robot-mask filter: 2/7 goals on its own swab"
+  },
+  "ours_claude": {
+   "name": "Ours (Claude VLA)",
+   "on_object": "7/7",
+   "usable_3d_target": "7/7",
+   "dist_to_contact_mm": {
+    "per_scene": {
+     "d2_table_leg": 196.1,
+     "d2_trough_panel": 15.6,
+     "d2_shackle": 60.8,
+     "d2_drum_outside": 54.2,
+     "d2_drum_inside": 312.9,
+     "d2_table_top": 83.0,
+     "d2_basin": 12.0
+    },
+    "median_all": 60.8,
+    "median_usable": 60.8
+   },
+   "vlm_calls_per_scene": 1,
+   "vlm_extra_s_per_scene": 4.03,
+   "vlm_wall_s_per_scene": 7.17,
+   "vlm_extra_tokens_per_scene": 742,
+   "vision_models": [],
+   "vision_cpu_s_per_scene": 0,
+   "note": ""
+  }
+ },
+ "combined_day1_day2": {
+  "pivot": {
+   "name": "PIVOT",
+   "on_object": "8/11",
+   "usable_3d_target": "8/11"
+  },
+  "moka": {
+   "name": "MOKA",
+   "on_object": "8/11",
+   "usable_3d_target": "7/11"
+  },
+  "voxposer_owlvit": {
+   "name": "VoxPoser (OWL-ViT, as published)",
+   "on_object": "1/11",
+   "usable_3d_target": "1/11"
+  },
+  "voxposer_gdino": {
+   "name": "VoxPoser (Grounding-DINO)",
+   "on_object": "3/11",
+   "usable_3d_target": "3/11"
+  },
+  "rekep": {
+   "name": "ReKep",
+   "on_object": "7/11",
+   "usable_3d_target": "7/11"
+  },
+  "ours_claude": {
+   "name": "Ours (Claude VLA)",
+   "on_object": "11/11",
+   "usable_3d_target": "11/11"
+  }
+ },
+ "calibration": {
+  "ms": 3449.0,
+  "tokens": 31539.0
+ },
+ "notes": [
+  "Scenes: the 7 day-2 selection images (1008 and 1009 share f238; GT = 1009 contact). Camera pose of f110/f165/f425 recomputed with the wrist_2 (frame 5) model; every method uses the same pose and depth.",
+  "on_object: judged visually by Claude (the method under test for ours); needs independent human annotation.",
+  "dist_to_contact: to where OUR swab touched (FK tip, moved into the selection base frame through the map); favours ours; d2_drum_inside contact was chosen later from a stand-off view (a neighbouring finger), so its distance is not meaningful.",
+  "VoxPoser/ReKep workspace widened to x<=5.15 m for d2_table_leg only (target 4.5 m away).",
+  "ReKep day-2 code filter checks code without docstrings (2 programs were refused for the word \"open\" in a docstring).",
+  "VLM cost: fresh Claude subagent per call, calls of one round ran in parallel; extra = minus the calibration call (read the image, reply OK). Ours: median of the 16 logged day-2 select calls (same method).",
+  "Vision CPU s: day-1 per-image timing of the same models on the same laptop CPU (model loading excluded)."
+ ]
+}

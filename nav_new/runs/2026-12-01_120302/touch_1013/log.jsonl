@@ -1,0 +1,25 @@
+{"n": 13758, "event": "live_obstacles", "t": 1796149389.3942332, "ros_t": 1796149389.3942556}
+{"target": "planned", "target_bl": [0.902, -0.017, 0.654], "q_pre_deg": [57.6, -89.6, 73.0, -87.5, -129.8, -254.1], "max_joint_change_deg": 61.5, "approach_steps": 29, "event": "plan", "t": 1796149390.415774, "ros_t": 1796149390.415776}
+{"label": "travel->pre", "n": 1, "duration": 4.2943119914126555, "event": "move_start", "t": 1796149439.5534103, "ros_t": 1796149439.5534122}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796149443.8550172, "ros_t": 1796149443.8550189}
+{"tag": "pre_touch", "event": "shot", "t": 1796149460.833493, "ros_t": 1796149460.8334944}
+{"planned_pixel": [325.4, 259.7], "expected_depth": 0.413, "live_depth": 0.461, "event": "look_wrist", "t": 1796149477.858543, "ros_t": 1796149477.8585453}
+{"planned_pixel": [325.3, 259.6], "expected_depth": 0.413, "live_depth": 0.403, "event": "look_wrist", "t": 1796149582.7961698, "ros_t": 1796149582.796173}
+{"pixel": [282.0, 263.0], "corrected_target_bl": [0.869, -0.002, 0.659], "correction_mm": [-33.2, 15.0, 5.3], "reason": "VLA (fresh Claude subagent), close wrist view at the 20 cm stand-off: tip of the finger lying on the swab line (depth 0.38 m)", "event": "vla_correct", "t": 1796149621.7606454, "ros_t": 1796149621.7606506}
+{"n": 8006, "event": "live_obstacles", "t": 1796149638.7678638, "ros_t": 1796149638.7678661}
+{"target": "corrected", "target_bl": [0.869, -0.002, 0.659], "q_pre_deg": [60.4, -92.3, 74.3, -83.8, -130.4, -250.6], "max_joint_change_deg": 3.7, "approach_steps": 29, "event": "plan", "t": 1796149639.8088772, "ros_t": 1796149639.8088787}
+{"label": "travel->pre", "n": 1, "duration": 3.0, "event": "move_start", "t": 1796149676.6728072, "ros_t": 1796149676.6728086}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796149679.7241776, "ros_t": 1796149679.7241783}
+{"tag": "pre_touch2", "event": "shot", "t": 1796149696.5353239, "ros_t": 1796149696.535326}
+{"event": "ft_zeroed", "t": 1796149713.4585035, "ros_t": 1796149713.4585066}
+{"label": "approach to 2 cm", "n": 16, "duration": 3.0, "event": "move_start", "t": 1796149714.2384148, "ros_t": 1796149714.238417}
+{"label": "approach to 2 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796149717.2900472, "ros_t": 1796149717.290049}
+{"label": "creep d=1.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796149717.2913892, "ros_t": 1796149717.2913914}
+{"label": "creep d=1.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796149717.9431176, "ros_t": 1796149717.9431188}
+{"contact": {"d": 0.015, "force": [-1.9756437974246568, 5.249979688940909, -3.894084460330501], "fn": -0.7987707984025278}, "stopped_at_d": 0.015, "event": "touch_result", "t": 1796149718.1062498, "ros_t": 1796149718.1062512}
+{"tag": "contact", "event": "shot", "t": 1796149742.498731, "ros_t": 1796149742.4987333}
+{"verdict": "contact_off_target", "reason": "VLM (fresh Claude subagent), confirmed by the main session: foam pressed on the rounded tip of the neighbouring picker finger, not the chosen one; 6.8 N stop 1.5 cm early. Still a real contact on a picker finger inside the drum (food-contact surface)", "event": "vlm_verify", "t": 1796149785.5554163, "ros_t": 1796149785.5554187}
+{"label": "retract to pre", "n": 18, "duration": 10.0, "event": "move_start", "t": 1796149802.5583315, "ros_t": 1796149802.5583336}
+{"label": "retract to pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796149812.610368, "ros_t": 1796149812.6103692}
+{"label": "pre->travel", "n": 1, "duration": 3.0, "event": "move_start", "t": 1796149812.623835, "ros_t": 1796149812.6238368}
+{"label": "pre->travel", "state": 3, "error_code": 0, "event": "move_end", "t": 1796149815.6751437, "ros_t": 1796149815.675146}

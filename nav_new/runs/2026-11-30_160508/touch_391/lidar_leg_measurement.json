@@ -1,0 +1,31 @@
+{
+ "method": "front lidar (10 scans), leg = narrow return cluster; centre = near face + 2.5 cm radius",
+ "robot_pose": [
+  9.924176196406142,
+  6.502953160663041,
+  2.891042591817323
+ ],
+ "leg_base_link": [
+  1.09,
+  -0.442
+ ],
+ "leg_map": [
+  8.978,
+  7.202
+ ],
+ "map_target": [
+  8.843400001525879,
+  7.08650016784668
+ ],
+ "map_error_m": [
+  0.134,
+  0.115
+ ],
+ "map_error_mm": 176.8,
+ "n_points": 152,
+ "spread_m": [
+  0.015,
+  0.017
+ ],
+ "time": "2026-11-30 16:21:26"
+}

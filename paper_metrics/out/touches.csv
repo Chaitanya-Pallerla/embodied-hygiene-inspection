@@ -1,0 +1,5 @@
+target,zone,map_error_mm,vla_correction_mm,vla_correction_xyz_mm,vla_camera,planned_surface_depth_m,live_depth_at_planned_px_m,contact_force_confirmed,contact_offset_cm,stopped_at_cm,peak_force_N,creep_steps,vlm_verdict,on_intended_object,arm_moves,arm_moves_timed_out,max_joint_change_deg,live_obstacle_checks,t_perception_to_vla_s,t_approach_contact_s,t_arm_cycle_s,t_arm_motion_s
+Spot 3 table leg,Z2,176.8,34.1,"[-32.1, 10.7, 4.3]",travel-pose camera + lidar,0.703,0.671,True,1.0,1.0,20.2,2,correct_target,1,6,0,64.5,4,828.3,27.5,1614.9,89.3
+Spot 1 trench drain,Z3,82.8,82.8,"[73.8, -31.9, 19.7]",wrist close-up,0.413,0.391,True,-0.5,-0.5,17.1,5,on_target_drain_frame,1,10,1,114.8,0,175.1,20.3,449.7,99.2
+Table top,Z1,96.9,96.9,"[-59.3, -71.7, 27.4]",wrist close-up,0.412,1.596,False,,-4.0,2.2,12,not run (no contact),0,17,1,108.3,3,284.8,34.7,652.8,115.5
+Deboning cone,Z1,144.6,144.6,"[-125.1, -20.3, 69.6]",wrist close-up,0.411,1.7830000000000001,False,,-4.0,2.7,12,light_contact_on_target,1,17,2,146.4,3,195.5,34.7,600.0,128.9

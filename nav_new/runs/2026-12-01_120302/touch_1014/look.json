@@ -1,0 +1,33 @@
+{
+ "live": true,
+ "base_pose": [
+  18.530756849607332,
+  -0.031810845182429937,
+  -2.7272431790690725
+ ],
+ "planned_target_bl": [
+  0.9740678311782415,
+  0.2951678589408757,
+  0.776509383464367
+ ],
+ "normal_bl": [
+  -0.6151641674591992,
+  -0.18641072458623476,
+  0.766044443118978
+ ],
+ "tilt_deg": 40,
+ "source": "swab_day2 spot 1014",
+ "label": "stainless TABLE TOP, wet panel (look-down view)",
+ "pick_bl": [
+  1.042324383289619,
+  0.3030952548554584,
+  0.766
+ ],
+ "surface_target_bl": [
+  0.9740678311782415,
+  0.2951678589408757,
+  0.776509383464367
+ ],
+ "note": "after the operator moved the base: point re-picked in f506 (VLA correction, 85 px from the weld ridge); 3D from f506 depth with the wrist_2 camera model + f484 plane correction; 10 cm pre-touch",
+ "extra_standoff": 0.05
+}

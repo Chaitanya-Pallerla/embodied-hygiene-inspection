@@ -1,0 +1,4 @@
+{
+  "decision": "operator (2026-12-01): agrees with Claude on all points except day-2 1006 trough panel, ReKep -> OFF",
+  "raw_submission_differs": "the page submission itself differed on 11 points and had 9 Unsure; operator chose Claude labels + this fix"
+}

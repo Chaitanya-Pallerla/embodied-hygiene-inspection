@@ -1,0 +1,6 @@
+{
+ "verdict": "on_target_drain_frame",
+ "reason": "VLM (Claude), wrist-camera image at contact: the swab head is pressed on the steel frame of the trench drain, the light strip where the grate meets the floor, directly at the grate edge - part of the drain assembly (grate/frame junction, a harbourage site). It is 1-3 cm short of the grid bars the VLA aimed for. Force contact 5 mm past the expected surface (|F| ~17 N). Map target had landed on bare floor ~8 cm away; VLA correction +74/-32/+20 mm.",
+ "model": "claude-opus-5-5 (Claude Code session) as VLM",
+ "image": "contact.jpg"
+}

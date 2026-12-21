@@ -1,0 +1,637 @@
+[
+ {
+  "scene": "d2_table_leg",
+  "spot": "1002",
+  "obj": "the stainless steel table leg",
+  "methods": {
+   "ours_claude": {
+    "pixel": [
+     622,
+     280
+    ],
+    "target_bl": [
+     4.4847,
+     -1.9761,
+     0.143
+    ],
+    "dist_to_contact_mm": 196.1,
+    "xy_dist_to_contact_mm": 45.7
+   },
+   "pivot": {
+    "pixel": [
+     568.7,
+     245.1
+    ],
+    "depth_m": 6.134,
+    "target_bl": [
+     6.462,
+     -2.432,
+     0.216
+    ],
+    "dist_to_contact_mm": 1987.1,
+    "xy_dist_to_contact_mm": 1983.6,
+    "dist_to_ours_mm": 2030.6
+   },
+   "moka": {
+    "pixel": [
+     38.0,
+     315.0
+    ],
+    "depth_m": 1.719,
+    "target_bl": [
+     2.044,
+     0.922,
+     0.366
+    ],
+    "dist_to_contact_mm": 3826.1,
+    "xy_dist_to_contact_mm": 3825.9,
+    "dist_to_ours_mm": 3795.6
+   },
+   "voxposer_owlvit": {
+    "pixel": null,
+    "note": "no detection for 'stainless steel table leg'"
+   },
+   "voxposer_gdino": {
+    "pixel": null,
+    "note": "too few 3D points for 'stainless steel table leg'"
+   },
+   "rekep": {
+    "target_bl": [
+     5.104,
+     -2.072,
+     0.064
+    ],
+    "pixel": [
+     594.0,
+     278.7
+    ],
+    "dist_to_nearest_surface_mm": 135.4,
+    "on_a_surface": false,
+    "dist_to_contact_mm": 640.7,
+    "xy_dist_to_contact_mm": 581.2,
+    "dist_to_ours_mm": 631.6
+   }
+  },
+  "contact_pixel": [
+   621.9,
+   251.7
+  ]
+ },
+ {
+  "scene": "d2_trough_panel",
+  "spot": "1006",
+  "obj": "the stainless steel front panel of the evisceration trough",
+  "methods": {
+   "ours_claude": {
+    "pixel": [
+     300,
+     195
+    ],
+    "target_bl": [
+     0.8052,
+     0.1563,
+     0.5562
+    ],
+    "dist_to_contact_mm": 15.6,
+    "xy_dist_to_contact_mm": 8.0
+   },
+   "pivot": {
+    "pixel": [
+     363.5,
+     203.1
+    ],
+    "depth_m": 0.452,
+    "target_bl": [
+     0.822,
+     0.109,
+     0.544
+    ],
+    "dist_to_contact_mm": 58.2,
+    "xy_dist_to_contact_mm": 52.5,
+    "dist_to_ours_mm": 51.1
+   },
+   "moka": {
+    "pixel": [
+     360.0,
+     65.0
+    ],
+    "depth_m": 3.037,
+    "target_bl": [
+     3.536,
+     -0.07,
+     0.245
+    ],
+    "dist_to_contact_mm": 2753.2,
+    "xy_dist_to_contact_mm": 2734.0,
+    "dist_to_ours_mm": 2757.7
+   },
+   "voxposer_owlvit": {
+    "pixel": null,
+    "note": "The size of tensor a (17) must match the size of tensor b (16) at non-singleton dimension 1"
+   },
+   "voxposer_gdino": {
+    "target_bl": [
+     0.652,
+     0.082,
+     0.488
+    ],
+    "pixel": [
+     431.1,
+     418.6
+    ],
+    "dist_to_nearest_surface_mm": 49.4,
+    "on_a_surface": false,
+    "dist_to_contact_mm": 195.9,
+    "xy_dist_to_contact_mm": 178.1,
+    "dist_to_ours_mm": 183.4
+   },
+   "rekep": {
+    "target_bl": [
+     0.81,
+     0.117,
+     0.52
+    ],
+    "pixel": [
+     352.6,
+     239.5
+    ],
+    "dist_to_nearest_surface_mm": 9.8,
+    "on_a_surface": true,
+    "dist_to_contact_mm": 66.2,
+    "xy_dist_to_contact_mm": 43.9,
+    "dist_to_ours_mm": 53.6
+   }
+  },
+  "contact_pixel": [
+   293.9,
+   174.0
+  ]
+ },
+ {
+  "scene": "d2_shackle",
+  "spot": "1007",
+  "obj": "a hanging overhead shackle",
+  "methods": {
+   "ours_claude": {
+    "pixel": [
+     180,
+     420
+    ],
+    "target_bl": [
+     1.1257,
+     0.3438,
+     1.0859
+    ],
+    "dist_to_contact_mm": 60.8,
+    "xy_dist_to_contact_mm": 59.7
+   },
+   "pivot": {
+    "pixel": [
+     244.5,
+     339.9
+    ],
+    "depth_m": null,
+    "note": "no depth at the pixel (no 3D target)"
+   },
+   "moka": {
+    "pixel": [
+     390.0,
+     310.0
+    ],
+    "depth_m": 2.473,
+    "target_bl": [
+     2.305,
+     -0.179,
+     2.077
+    ],
+    "dist_to_contact_mm": 1679.9,
+    "xy_dist_to_contact_mm": 1347.7,
+    "dist_to_ours_mm": 1626.8
+   },
+   "voxposer_owlvit": {
+    "pixel": null,
+    "note": "no detection for 'hanging overhead shackle'"
+   },
+   "voxposer_gdino": {
+    "target_bl": [
+     1.072,
+     0.13,
+     0.744
+    ],
+    "pixel": [
+     323.9,
+     692.7
+    ],
+    "dist_to_nearest_surface_mm": 345.2,
+    "on_a_surface": false,
+    "dist_to_contact_mm": 398.9,
+    "xy_dist_to_contact_mm": 223.6,
+    "dist_to_ours_mm": 406.8
+   },
+   "rekep": {
+    "target_bl": [
+     1.182,
+     0.028,
+     1.213
+    ],
+    "pixel": [
+     377.1,
+     363.2
+    ],
+    "dist_to_nearest_surface_mm": 8.7,
+    "on_a_surface": true,
+    "dist_to_contact_mm": 372.1,
+    "xy_dist_to_contact_mm": 345.3,
+    "dist_to_ours_mm": 345.0
+   }
+  },
+  "contact_pixel": [
+   165.3,
+   410.4
+  ]
+ },
+ {
+  "scene": "d2_drum_outside",
+  "spot": "1009",
+  "obj": "the outside wall of the defeathering drum",
+  "methods": {
+   "ours_claude": {
+    "pixel": [
+     92,
+     293
+    ],
+    "target_bl": [
+     1.2312,
+     0.4691,
+     0.5699
+    ],
+    "dist_to_contact_mm": 54.2,
+    "xy_dist_to_contact_mm": 54.0
+   },
+   "pivot": {
+    "pixel": [
+     138.9,
+     317.9
+    ],
+    "depth_m": 0.903,
+    "target_bl": [
+     1.24,
+     0.403,
+     0.532
+    ],
+    "dist_to_contact_mm": 96.8,
+    "xy_dist_to_contact_mm": 86.7,
+    "dist_to_ours_mm": 76.5
+   },
+   "moka": {
+    "pixel": [
+     115.4,
+     360.1
+    ],
+    "depth_m": 0.889,
+    "target_bl": [
+     1.22,
+     0.433,
+     0.473
+    ],
+    "dist_to_contact_mm": 114.9,
+    "xy_dist_to_contact_mm": 52.6,
+    "dist_to_ours_mm": 104.1
+   },
+   "voxposer_owlvit": {
+    "pixel": null,
+    "note": "no detection for 'defeathering drum'"
+   },
+   "voxposer_gdino": {
+    "target_bl": [
+     0.788,
+     0.418,
+     0.472
+    ],
+    "pixel": [
+     -51.2,
+     519.3
+    ],
+    "dist_to_nearest_surface_mm": 115.6,
+    "on_a_surface": false,
+    "dist_to_contact_mm": 405.5,
+    "xy_dist_to_contact_mm": 392.2,
+    "dist_to_ours_mm": 456.8
+   },
+   "rekep": {
+    "target_bl": [
+     1.212,
+     0.387,
+     0.47
+    ],
+    "pixel": [
+     145.3,
+     364.0
+    ],
+    "dist_to_nearest_surface_mm": 18.5,
+    "on_a_surface": true,
+    "dist_to_contact_mm": 134.5,
+    "xy_dist_to_contact_mm": 84.0,
+    "dist_to_ours_mm": 130.7
+   }
+  },
+  "contact_pixel": [
+   81.7,
+   295.8
+  ]
+ },
+ {
+  "scene": "d2_drum_inside",
+  "spot": "1013",
+  "obj": "a rubber picker finger inside the defeathering drum",
+  "methods": {
+   "ours_claude": {
+    "pixel": [
+     142,
+     339
+    ],
+    "target_bl": [
+     0.857,
+     0.2521,
+     0.4418
+    ],
+    "dist_to_contact_mm": 312.9,
+    "xy_dist_to_contact_mm": 212.8
+   },
+   "pivot": {
+    "pixel": [
+     436.8,
+     203.3
+    ],
+    "depth_m": 0.682,
+    "target_bl": [
+     1.08,
+     0.018,
+     0.606
+    ],
+    "dist_to_contact_mm": 185.3,
+    "xy_dist_to_contact_mm": 173.5,
+    "dist_to_ours_mm": 362.8
+   },
+   "moka": {
+    "pixel": [
+     345.0,
+     161.0
+    ],
+    "depth_m": 0.63,
+    "target_bl": [
+     1.072,
+     0.142,
+     0.617
+    ],
+    "dist_to_contact_mm": 197.3,
+    "xy_dist_to_contact_mm": 189.6,
+    "dist_to_ours_mm": 298.4
+   },
+   "voxposer_owlvit": {
+    "target_bl": [
+     0.952,
+     0.146,
+     0.488
+    ],
+    "pixel": [
+     265.8,
+     286.2
+    ],
+    "dist_to_nearest_surface_mm": 26.7,
+    "on_a_surface": true,
+    "dist_to_contact_mm": 213.3,
+    "xy_dist_to_contact_mm": 109.2,
+    "dist_to_ours_mm": 149.7
+   },
+   "voxposer_gdino": {
+    "target_bl": [
+     0.997,
+     0.178,
+     0.744
+    ],
+    "pixel": [
+     357.5,
+     170.2
+    ],
+    "dist_to_nearest_surface_mm": 72.0,
+    "on_a_surface": false,
+    "dist_to_contact_mm": 174.8,
+    "xy_dist_to_contact_mm": 158.9,
+    "dist_to_ours_mm": 341.2
+   },
+   "rekep": {
+    "target_bl": [
+     0.976,
+     0.029,
+     0.6
+    ],
+    "pixel": [
+     406.8,
+     287.1
+    ],
+    "dist_to_nearest_surface_mm": 3.6,
+    "on_a_surface": true,
+    "dist_to_contact_mm": 99.3,
+    "xy_dist_to_contact_mm": 69.1,
+    "dist_to_ours_mm": 298.3
+   }
+  },
+  "contact_pixel": [
+   419.7,
+   337.0
+  ]
+ },
+ {
+  "scene": "d2_table_top",
+  "spot": "1014",
+  "obj": "the top surface of the stainless steel table",
+  "methods": {
+   "ours_claude": {
+    "pixel": [
+     360,
+     175
+    ],
+    "target_bl": [
+     1.0342,
+     0.3104,
+     0.7663
+    ],
+    "dist_to_contact_mm": 83.0,
+    "xy_dist_to_contact_mm": 80.0
+   },
+   "pivot": {
+    "pixel": [
+     109.8,
+     192.2
+    ],
+    "depth_m": 0.784,
+    "target_bl": [
+     1.022,
+     0.641,
+     0.774
+    ],
+    "dist_to_contact_mm": 409.1,
+    "xy_dist_to_contact_mm": 408.8,
+    "dist_to_ours_mm": 330.8
+   },
+   "moka": {
+    "pixel": [
+     242.6,
+     134.3
+    ],
+    "depth_m": 0.789,
+    "target_bl": [
+     1.118,
+     0.481,
+     0.767
+    ],
+    "dist_to_contact_mm": 255.6,
+    "xy_dist_to_contact_mm": 254.7,
+    "dist_to_ours_mm": 189.7
+   },
+   "voxposer_owlvit": {
+    "target_bl": [
+     1.148,
+     0.386,
+     0.862
+    ],
+    "pixel": [
+     292.7,
+     49.4
+    ],
+    "dist_to_nearest_surface_mm": 91.6,
+    "on_a_surface": false,
+    "dist_to_contact_mm": 192.7,
+    "xy_dist_to_contact_mm": 177.9,
+    "dist_to_ours_mm": 166.8
+   },
+   "voxposer_gdino": {
+    "target_bl": [
+     1.162,
+     0.386,
+     0.862
+    ],
+    "pixel": [
+     295.2,
+     41.9
+    ],
+    "dist_to_nearest_surface_mm": 91.0,
+    "on_a_surface": false,
+    "dist_to_contact_mm": 199.7,
+    "xy_dist_to_contact_mm": 185.5,
+    "dist_to_ours_mm": 176.7
+   },
+   "rekep": {
+    "target_bl": [
+     1.162,
+     0.516,
+     0.776
+    ],
+    "pixel": [
+     224.8,
+     108.4
+    ],
+    "dist_to_nearest_surface_mm": 6.5,
+    "on_a_surface": true,
+    "dist_to_contact_mm": 301.9,
+    "xy_dist_to_contact_mm": 301.6,
+    "dist_to_ours_mm": 242.3
+   }
+  },
+  "contact_pixel": [
+   427.5,
+   142.1
+  ]
+ },
+ {
+  "scene": "d2_basin",
+  "spot": "1015",
+  "obj": "the floor of the stainless steel carousel basin",
+  "methods": {
+   "ours_claude": {
+    "pixel": [
+     210,
+     330
+    ],
+    "target_bl": [
+     0.7743,
+     0.1454,
+     0.4699
+    ],
+    "dist_to_contact_mm": 12.0,
+    "xy_dist_to_contact_mm": 7.1
+   },
+   "pivot": {
+    "pixel": [
+     334.9,
+     298.7
+    ],
+    "depth_m": 0.448,
+    "target_bl": [
+     0.741,
+     0.052,
+     0.461
+    ],
+    "dist_to_contact_mm": 99.9,
+    "xy_dist_to_contact_mm": 98.1,
+    "dist_to_ours_mm": 99.4
+   },
+   "moka": {
+    "pixel": [
+     292.9,
+     219.2
+    ],
+    "depth_m": 0.517,
+    "target_bl": [
+     0.836,
+     0.049,
+     0.436
+    ],
+    "dist_to_contact_mm": 116.3,
+    "xy_dist_to_contact_mm": 107.9,
+    "dist_to_ours_mm": 119.1
+   },
+   "voxposer_owlvit": {
+    "pixel": null,
+    "note": "no detection for 'stainless steel carousel basin'"
+   },
+   "voxposer_gdino": {
+    "target_bl": [
+     0.997,
+     0.066,
+     0.404
+    ],
+    "pixel": [
+     222.3,
+     131.5
+    ],
+    "dist_to_nearest_surface_mm": 10.9,
+    "on_a_surface": true,
+    "dist_to_contact_mm": 241.5,
+    "xy_dist_to_contact_mm": 229.4,
+    "dist_to_ours_mm": 245.4
+   },
+   "rekep": {
+    "target_bl": [
+     0.655,
+     0.041,
+     0.617
+    ],
+    "pixel": [
+     337.8,
+     326.3
+    ],
+    "dist_to_nearest_surface_mm": 9.7,
+    "on_a_surface": true,
+    "dist_to_contact_mm": 211.7,
+    "xy_dist_to_contact_mm": 161.0,
+    "dist_to_ours_mm": 216.3
+   }
+  },
+  "contact_pixel": [
+   204.4,
+   317.6
+  ]
+ }
+]

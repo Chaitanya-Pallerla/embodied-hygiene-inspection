@@ -1,0 +1,32 @@
+{
+ "live": true,
+ "base_pose": [
+  10.215833432613884,
+  6.750617181892757,
+  2.9893380593974586
+ ],
+ "planned_target_bl": [
+  1.02,
+  -0.1,
+  0.858
+ ],
+ "normal_bl": [
+  -0.7037328389426241,
+  0.0689934155826102,
+  0.7071067811865476
+ ],
+ "tilt_deg": 45.0,
+ "reason": "live depth: table-top front edge at x 0.97-1.01, y -0.2..0, top 0.99 m (1770 pts); target 5 cm in from the edge; swab tilted 45 deg toward the robot (straight-down and 30 deg are out of reach for the 10 cm pre-touch from this pose)",
+ "planned_pixel": [
+  542.6,
+  67.0
+ ],
+ "q": [
+  0.8061742186546326,
+  -2.7178989849486292,
+  2.7465041319476526,
+  -3.168802400628561,
+  -1.5797374884234827,
+  -3.177621905003683
+ ]
+}

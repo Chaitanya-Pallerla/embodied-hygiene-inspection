@@ -1,0 +1,48 @@
+{"target_bl": [1.02, -0.1, 0.858], "normal_bl": [-0.498, 0.049, 0.866], "tilt": 30.0, "reason": "live depth: table-top front edge at x 0.97-1.01, y -0.2..0, top 0.99 m above floor (1770 pts); target 5 cm in from the edge; map target for cand 191 not used (map offset in this room, see spot 3)", "event": "set_target", "t": 1796082589.9791636, "ros_t": 1796082589.9791675}
+{"n": 6296, "event": "live_obstacles", "t": 1796082610.7017038, "ros_t": 1796082610.70171}
+{"target_bl": [1.02, -0.1, 0.858], "normal_bl": [-0.704, 0.069, 0.707], "tilt": 45.0, "reason": "live depth: table-top front edge at x 0.97-1.01, y -0.2..0, top 0.99 m (1770 pts); target 5 cm in from the edge; swab tilted 45 deg toward the robot (straight-down and 30 deg are out of reach for the 10 cm pre-touch from this pose)", "event": "set_target", "t": 1796082702.9294388, "ros_t": 1796082702.9294417}
+{"n": 6254, "event": "live_obstacles", "t": 1796082723.7146885, "ros_t": 1796082723.7146966}
+{"target": "planned", "target_bl": [1.02, -0.1, 0.858], "q_pre_deg": [15.1, -89.9, 49.1, -91.6, -73.1, -247.0], "max_joint_change_deg": 108.3, "approach_steps": 29, "event": "plan", "t": 1796082724.930655, "ros_t": 1796082724.9306805}
+{"label": "travel->pre", "n": 1, "duration": 7.5577281732877655, "event": "move_start", "t": 1796082776.8662777, "ros_t": 1796082776.8662884}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796082802.0793345, "ros_t": 1796082802.0793357}
+{"planned_pixel": [325.1, 258.0], "expected_depth": 0.412, "live_depth": 1.596, "event": "look_wrist", "t": 1796082822.8761911, "ros_t": 1796082822.876196}
+{"pixel": [462.0, 258.0], "corrected_target_bl": [0.961, -0.172, 0.885], "correction_mm": [-59.3, -71.7, 27.4], "reason": "VLA (Claude), wrist camera at pre-touch: the planned point (from the travel-pose depth) falls ~5 cm outside the table corner, onto the floor (live depth 1.60 m vs 0.41 m expected). The table top is a diagonal corner (edge x 0.85 at y -0.20 to x 1.20 at y -0.05). Corrected to the top surface ~6 cm inside the edge at about (0.99, -0.15), 0.99 m high, confirmed by wrist depth.", "event": "vla_correct", "t": 1796082874.7804308, "ros_t": 1796082874.7804337}
+{"n": 13633, "event": "live_obstacles", "t": 1796082895.11022, "ros_t": 1796082895.1102245}
+{"target": "corrected", "target_bl": [0.961, -0.172, 0.885], "q_pre_deg": [-0.0, -91.4, 43.8, -80.2, -63.3, -259.1], "max_joint_change_deg": 15.1, "approach_steps": 29, "event": "plan", "t": 1796082896.319027, "ros_t": 1796082896.3190296}
+{"label": "travel->pre", "n": 1, "duration": 3.0, "event": "move_start", "t": 1796082959.7866678, "ros_t": 1796082959.786671}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796082969.8382566, "ros_t": 1796082969.8382583}
+{"tag": "contact", "event": "shot", "t": 1796083013.3286994, "ros_t": 1796083013.328703}
+{"event": "ft_zeroed", "t": 1796083055.2299793, "ros_t": 1796083055.2299814}
+{"label": "approach to 2 cm", "n": 16, "duration": 3.0, "event": "move_start", "t": 1796083055.953695, "ros_t": 1796083055.9536972}
+{"label": "approach to 2 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796083066.0060604, "ros_t": 1796083066.0060618}
+{"label": "creep d=1.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796083066.0084264, "ros_t": 1796083066.0084279}
+{"label": "creep d=1.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796083068.0599015, "ros_t": 1796083068.0599039}
+{"label": "creep d=1.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796083068.2252536, "ros_t": 1796083068.2252562}
+{"label": "creep d=1.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796083070.2770023, "ros_t": 1796083070.2770073}
+{"label": "creep d=0.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796083070.4452596, "ros_t": 1796083070.4452639}
+{"label": "creep d=0.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796083072.4969628, "ros_t": 1796083072.4969661}
+{"label": "creep d=-0.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796083072.6716144, "ros_t": 1796083072.6716156}
+{"label": "creep d=-0.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796083074.7235906, "ros_t": 1796083074.7235923}
+{"label": "creep d=-0.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796083074.8909853, "ros_t": 1796083074.8909886}
+{"label": "creep d=-0.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796083076.9435165, "ros_t": 1796083076.9435189}
+{"label": "creep d=-1.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796083077.1125786, "ros_t": 1796083077.1125822}
+{"label": "creep d=-1.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796083079.1642342, "ros_t": 1796083079.1642365}
+{"label": "creep d=-1.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796083079.3292131, "ros_t": 1796083079.3292146}
+{"label": "creep d=-1.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796083081.380521, "ros_t": 1796083081.3805227}
+{"label": "creep d=-2.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796083081.5478761, "ros_t": 1796083081.547879}
+{"label": "creep d=-2.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796083083.599831, "ros_t": 1796083083.5998328}
+{"label": "creep d=-2.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796083083.7744892, "ros_t": 1796083083.7744908}
+{"label": "creep d=-2.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796083085.8261554, "ros_t": 1796083085.8261573}
+{"label": "creep d=-3.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796083085.998602, "ros_t": 1796083085.998605}
+{"label": "creep d=-3.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796083088.0504396, "ros_t": 1796083088.0504425}
+{"label": "creep d=-3.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796083088.2184474, "ros_t": 1796083088.2184489}
+{"label": "creep d=-3.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796083090.2700596, "ros_t": 1796083090.2700608}
+{"label": "creep d=-4.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796083090.4370828, "ros_t": 1796083090.4370868}
+{"label": "creep d=-4.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796083092.4892094, "ros_t": 1796083092.4892106}
+{"contact": null, "stopped_at_d": -0.04, "event": "touch_result", "t": 1796083092.6635776, "ros_t": 1796083092.6636047}
+{"tag": "no_contact_4cm", "event": "shot", "t": 1796083122.3362575, "ros_t": 1796083122.3362594}
+{"label": "retract to pre", "n": 29, "duration": 15.5, "event": "move_start", "t": 1796083160.469515, "ros_t": 1796083160.469517}
+{"label": "retract to pre", "state": 1, "error_code": null, "event": "move_end", "t": 1796083195.9701335, "ros_t": 1796083195.9701347}
+{"label": "pre->travel", "n": 1, "duration": 3.0, "event": "move_start", "t": 1796083195.99854, "ros_t": 1796083195.9985418}
+{"label": "pre->travel", "state": 3, "error_code": 0, "event": "move_end", "t": 1796083206.050781, "ros_t": 1796083206.050784}
+{"event": "return_to_travel", "state": 3, "note": "no contact: swab passed beside the rolled table edge", "t": 1796083242.8003185}

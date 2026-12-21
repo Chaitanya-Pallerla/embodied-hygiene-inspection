@@ -1,0 +1,25 @@
+{
+ "pixel": [
+  388,
+  315
+ ],
+ "depth": 0.432,
+ "corrected_target_bl": [
+  0.9740678311782415,
+  0.2951678589408757,
+  0.776509383464367
+ ],
+ "planned_target_bl": [
+  0.98568333425044,
+  0.33697778557821945,
+  0.766
+ ],
+ "correction_m": [
+  -0.011615503072198496,
+  -0.04180992663734373,
+  0.010509383464367028
+ ],
+ "correction_norm_mm": 44.6,
+ "reason": "VLA (fresh Claude subagent) on f506: moved ~50 px out from the weld ridge onto the wet panel",
+ "model": "claude (fresh subagent) as VLA; geometry: wrist_2 camera model + plane fit"
+}

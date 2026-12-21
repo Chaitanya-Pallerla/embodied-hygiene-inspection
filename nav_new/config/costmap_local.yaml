@@ -1,0 +1,12 @@
+global_frame: odom
+rolling_window: true
+width: 8.0
+height: 8.0
+update_frequency: 5.0
+publish_frequency: 2.0
+plugins:
+  - {name: obstacles, type: "costmap_2d::ObstacleLayer"}
+  - {name: inflation, type: "costmap_2d::InflationLayer"}
+inflation:
+  inflation_radius: 0.45
+  cost_scaling_factor: 5.0

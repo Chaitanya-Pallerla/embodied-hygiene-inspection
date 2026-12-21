@@ -1,0 +1,25 @@
+{
+ "pixel": [
+  320.0,
+  260.0
+ ],
+ "depth": 0.373,
+ "corrected_target_bl": [
+  0.782978883274536,
+  0.15114333186445147,
+  0.5950848147859055
+ ],
+ "planned_target_bl": [
+  0.808,
+  0.156,
+  0.566
+ ],
+ "correction_m": [
+  -0.025021116725464032,
+  -0.004856668135548525,
+  0.02908481478590552
+ ],
+ "correction_norm_mm": 38.7,
+ "reason": "main session (not the timed VLA call): depth-verified point on the panel front strip (x~0.78, h~0.73), next to the original plan; the VLA pixel was on the trough interior (rejected by depth)",
+ "model": "claude-opus-5-5 (Claude Code session) as VLA"
+}

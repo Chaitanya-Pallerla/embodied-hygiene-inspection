@@ -1,0 +1,5 @@
+run,cmd,reverse,arc,travelled_m,stopped_by,in_place_rotation_s,max_abs_w,max_speed
+2026-12-01_095311,"0.2 m at 0.06 m/s, no turning (operator-approved)",False,False,0.21,,0.0,0.001,0.065
+2026-12-01_095311,"2.3 m at 0.3 m/s, no turning (operator-approved)",False,False,2.01,lidar,0.0,0.002,0.324
+2026-12-01_095311,"1.63 m at 0.06 m/s, arc radius -2.0 m (operator-approved)",False,True,0.0,lidar,0.0,0.0,0.0
+2026-12-01_095311,"0.25 m at 0.3 m/s, no turning (operator-approved)",False,False,0.0,camera,0.0,0.0,0.0

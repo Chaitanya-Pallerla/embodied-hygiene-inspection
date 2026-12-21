@@ -1,0 +1,15 @@
+map: 2026-11-30 new map
+purpose: 2026-12-01 one-way approach to swab spot 1002 (table leg at map [7.175, -0.529])
+waypoints:
+- id: 1
+  x: 3.954
+  y: 0.126
+  yaw: -0.3684
+  qz: -0.18317
+  qw: 0.98308
+- id: 2
+  x: 6.079
+  y: -0.041
+  yaw: 0.2316
+  qz: 0.11554
+  qw: 0.9933

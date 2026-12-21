@@ -1,0 +1,24 @@
+{"n": 11801, "event": "live_obstacles", "t": 1796151592.3149707, "ros_t": 1796151592.3149724}
+{"target": "planned", "target_bl": [0.8, 0.126, 0.565], "q_pre_deg": [35.8, -73.5, 46.3, -46.3, -81.1, -277.3], "max_joint_change_deg": 75.2, "approach_steps": 29, "event": "plan", "t": 1796151593.3942897, "ros_t": 1796151593.3942914}
+{"label": "travel->pre", "n": 1, "duration": 5.2477462191978255, "event": "move_start", "t": 1796151647.5803635, "ros_t": 1796151647.580365}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796151652.8817081, "ros_t": 1796151652.8817096}
+{"tag": "pre_touch", "event": "shot", "t": 1796151669.5672123, "ros_t": 1796151669.5672152}
+{"n": 1056, "event": "live_obstacles", "t": 1796151697.126837, "ros_t": 1796151697.1268384}
+{"target": "planned", "target_bl": [0.774, 0.145, 0.47], "q_pre_deg": [37.4, -81.9, 71.2, -63.1, -80.7, -276.4], "max_joint_change_deg": 24.9, "approach_steps": 29, "event": "plan", "t": 1796151698.0899575, "ros_t": 1796151698.0899591}
+{"label": "travel->pre", "n": 1, "duration": 3.0, "event": "move_start", "t": 1796151733.009415, "ros_t": 1796151733.009416}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796151736.060941, "ros_t": 1796151736.0609434}
+{"tag": "pre_touch2", "event": "shot", "t": 1796151752.8206553, "ros_t": 1796151752.820657}
+{"event": "ft_zeroed", "t": 1796151769.4599373, "ros_t": 1796151769.45994}
+{"label": "approach to 2 cm", "n": 16, "duration": 3.0, "event": "move_start", "t": 1796151770.2704473, "ros_t": 1796151770.2704484}
+{"label": "approach to 2 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796151773.322343, "ros_t": 1796151773.3223445}
+{"label": "creep d=1.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796151773.3241267, "ros_t": 1796151773.324128}
+{"label": "creep d=1.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796151773.9755018, "ros_t": 1796151773.9755025}
+{"label": "creep d=1.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796151774.140052, "ros_t": 1796151774.1400535}
+{"label": "creep d=1.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796151774.7917848, "ros_t": 1796151774.7917855}
+{"contact": {"d": 0.01, "force": [-2.670282362684329, 0.6137049153457683, -8.969195275905774], "fn": 9.290309232365018}, "stopped_at_d": 0.01, "event": "touch_result", "t": 1796151774.9552224, "ros_t": 1796151774.9552233}
+{"tag": "contact", "event": "shot", "t": 1796151791.7193592, "ros_t": 1796151791.7193606}
+{"verdict": "contact_on_target", "reason": "VLM (fresh Claude subagent): foam head on the speckled stainless basin floor, clear of the rim line and red cord; 9.4 N stop (9.3 N normal) 1 cm early", "event": "vlm_verify", "t": 1796151833.9270198, "ros_t": 1796151833.9270215}
+{"label": "retract to pre", "n": 19, "duration": 10.5, "event": "move_start", "t": 1796151850.5899181, "ros_t": 1796151850.589921}
+{"label": "retract to pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796151861.14174, "ros_t": 1796151861.1417415}
+{"label": "pre->travel", "n": 1, "duration": 3.0, "event": "move_start", "t": 1796151861.1593983, "ros_t": 1796151861.159401}
+{"label": "pre->travel", "state": 3, "error_code": 0, "event": "move_end", "t": 1796151864.2111213, "ros_t": 1796151864.2111228}

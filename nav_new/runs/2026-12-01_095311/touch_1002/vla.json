@@ -1,0 +1,25 @@
+{
+ "pixel": [
+  620.0,
+  445.0
+ ],
+ "depth": 0.9470000000000001,
+ "corrected_target_bl": [
+  1.2656175522597932,
+  -0.3363233384307124,
+  0.33359478919457464
+ ],
+ "planned_target_bl": [
+  1.230517583180112,
+  -0.33881635267055543,
+  0.14300000000000002
+ ],
+ "correction_m": [
+  0.03509996907968116,
+  0.00249301423984305,
+  0.19059478919457462
+ ],
+ "correction_norm_mm": 193.8,
+ "reason": "VLA (fresh Claude subagent), travel view f035: map target off-image below the bottom-right corner; nearest right-row stainless leg under the pipe tee, vertical face ~0.3-0.5 m high",
+ "model": "claude-opus-5-5 (Claude Code session) as VLA"
+}

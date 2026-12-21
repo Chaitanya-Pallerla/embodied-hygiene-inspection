@@ -1,0 +1,27 @@
+{
+ "live": true,
+ "base_pose": [
+  19.432306662184896,
+  1.6501655122845698,
+  0.05471346279633748
+ ],
+ "planned_target_bl": [
+  0.9017116218926079,
+  -0.016999414186794376,
+  0.6535264117806278
+ ],
+ "normal_bl": [
+  -0.3225852109228663,
+  0.5835410665962426,
+  0.7452641178062777
+ ],
+ "tilt_deg": null,
+ "source": "swab_day2 spot 1013",
+ "label": "defeathering drum INSIDE: bottom-plate picker finger tip (closest with depth)",
+ "finger_tip_bl": [
+  0.9339701429848946,
+  -0.07535352084641864,
+  0.579
+ ],
+ "note": "SAFETY STAND-OFF: planned target = virtual point 10 cm in front of the computed finger tip along the camera line of sight -> pre-touch 20 cm from the computed tip (look-down camera-pose error ~10-15 cm). Do NOT run touch from this plan."
+}

@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<!-- Manual (joystick) mapping of today's scene into a NEW database. Nothing here commands the robot.
+     Same mapping settings as husky_navigation/rtabmap_mapping.launch (how the 2026-07-23 map was made),
+     except: database = run_dir/new_map.db, Grid/RangeMin 0.45 (ignore the swab/tool 0.24-0.31 m from the camera). -->
+<launch>
+  <arg name="run_dir"/>
+  <include file="$(find husky_navigation)/launch/realsense_husky.launch"/>
+  <node pkg="tf2_ros" type="static_transform_publisher" name="base_to_camera" args="0.35 0.13 0.89 0 0 0 base_link camera_link"/>
+  <node pkg="tf2_ros" type="static_transform_publisher" name="camera_to_optical" args="0 0 0 -1.570796 0 -1.570796 camera_link camera_color_optical_frame"/>
+  <node pkg="laser_filters" type="scan_to_scan_filter_chain" name="laser_filter">
+    <rosparam command="load" file="$(find husky_navigation)/config/laser_filter.yaml"/>
+    <remap from="scan" to="/front/scan"/>
+    <remap from="scan_filtered" to="/front/scan_filtered"/>
+  </node>
+  <include file="$(find rtabmap_ros)/launch/rtabmap.launch">
+    <arg name="database_path" value="$(arg run_dir)/new_map.db"/>
+    <arg name="rtabmap_viz" value="true"/>
+    <arg name="rgb_topic" value="/camera/color/image_raw"/>
+    <arg name="depth_topic" value="/camera/aligned_depth_to_color/image_raw"/>
+    <arg name="camera_info_topic" value="/camera/color/camera_info"/>
+    <arg name="odom_topic" value="/odometry/filtered"/>
+    <arg name="frame_id" value="base_link"/>
+    <arg name="odom_frame_id" value="odom"/>
+    <arg name="approx_sync" value="true"/>
+    <arg name="approx_sync_max_interval" value="0.15"/>
+    <arg name="visual_odometry" value="false"/>
+    <arg name="subscribe_scan" value="true"/>
+    <arg name="scan_topic" value="/front/scan_filtered"/>
+    <arg name="queue_size" value="10"/>
+    <arg name="args" value="--delete_db_on_start --Grid/Sensor 2 --Grid/3D true --Grid/FromDepth true --Grid/CellSize 0.05
+      --Grid/RangeMin 0.45 --Grid/RangeMax 15.0 --Grid/RayTracing true --Grid/MaxGroundHeight 0.10 --Grid/MinGroundHeight -0.30
+      --Grid/MaxObstacleHeight 1.5 --Mem/IncrementalMemory true --Reg/Strategy 2 --Reg/Force3DoF true --Icp/Force3DoF true
+      --RGBD/LinearUpdate 0.1 --RGBD/AngularUpdate 0.1 --Rtabmap/DetectionRate 1.0"/>
+  </include>
+  <!-- small evaluation data: no full-rate /tf (that made the last bag 300 MB); 1 Hz RGB-D, 10 Hz scan -->
+  <node pkg="topic_tools" type="throttle" name="thr_rgb"   args="messages /camera/color/image_raw/compressed 1.0 /mapping/rgb_1hz/compressed"/>
+  <node pkg="topic_tools" type="throttle" name="thr_depth" args="messages /camera/aligned_depth_to_color/image_raw/compressedDepth 1.0 /mapping/depth_1hz/compressedDepth"/>
+  <node pkg="topic_tools" type="throttle" name="thr_info"  args="messages /camera/color/camera_info 1.0 /mapping/camera_info_1hz"/>
+  <node pkg="topic_tools" type="throttle" name="thr_scan"  args="messages /front/scan_filtered 10.0 /mapping/scan_10hz"/>
+  <node pkg="topic_tools" type="throttle" name="thr_odom"  args="messages /odometry/filtered 10.0 /mapping/odom_10hz"/>
+  <node pkg="rosbag" type="record" name="eval_bag" args="--lz4 -O $(arg run_dir)/eval.bag /tf_static /mapping/odom_10hz /imu/data
+    /mapping/scan_10hz /mapping/rgb_1hz/compressed /mapping/depth_1hz/compressedDepth /mapping/camera_info_1hz /joy_teleop/cmd_vel /cmd_vel"/>
+</launch>

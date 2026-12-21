@@ -1,0 +1,21 @@
+{
+ "live": true,
+ "base_pose": [
+  18.849980797685166,
+  1.6319231392316615,
+  -0.14240509994307804
+ ],
+ "planned_target_bl": [
+  1.235224359541337,
+  0.47418511572597444,
+  0.57
+ ],
+ "normal_bl": [
+  -0.984301288562444,
+  -0.17649638334626694,
+  0.0
+ ],
+ "tilt_deg": null,
+ "source": "swab_day2 spot 1009",
+ "label": "defeathering drum, outside, plain band below the label (retry)"
+}

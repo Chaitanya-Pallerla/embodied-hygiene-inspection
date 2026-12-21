@@ -1,0 +1,25 @@
+{"pixel": [620.0, 445.0], "corrected_target_bl": [1.266, -0.336, 0.334], "correction_mm": [35.1, 2.5, 190.6], "reason": "VLA (fresh Claude subagent), travel view f035: map target off-image below the bottom-right corner; nearest right-row stainless leg under the pipe tee, vertical face ~0.3-0.5 m high", "event": "vla_correct", "t": 1796141231.794447, "ros_t": 1796141231.7944539}
+{"n": 6135, "event": "live_obstacles", "t": 1796141253.8854988, "ros_t": 1796141253.8855014}
+{"target": "corrected", "target_bl": [1.266, -0.336, 0.334], "q_pre_deg": [2.7, -23.6, 86.3, -242.7, -54.5, -259.3], "max_joint_change_deg": 132.1, "approach_steps": 29, "event": "plan", "t": 1796141255.2897804, "ros_t": 1796141255.2897835}
+{"label": "travel->pre", "n": 1, "duration": 9.223522022930775, "event": "move_start", "t": 1796141307.5956585, "ros_t": 1796141307.5956604}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796141326.048248, "ros_t": 1796141326.048252}
+{"tag": "pre_touch", "event": "shot", "t": 1796141342.60211, "ros_t": 1796141342.602112}
+{"planned_pixel": [325.3, 259.8], "expected_depth": 0.413, "live_depth": 0.41100000000000003, "event": "look_wrist", "t": 1796141380.8526905, "ros_t": 1796141380.852694}
+{"event": "ft_zeroed", "t": 1796141405.5240383, "ros_t": 1796141405.52404}
+{"label": "approach to 2 cm", "n": 16, "duration": 3.0, "event": "move_start", "t": 1796141406.3328185, "ros_t": 1796141406.3328197}
+{"label": "approach to 2 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796141412.3846729, "ros_t": 1796141412.384674}
+{"label": "creep d=1.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796141412.3859167, "ros_t": 1796141412.3859174}
+{"label": "creep d=1.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796141413.6375728, "ros_t": 1796141413.6375754}
+{"label": "creep d=1.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796141413.8028314, "ros_t": 1796141413.8028333}
+{"label": "creep d=1.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796141415.0543227, "ros_t": 1796141415.0543425}
+{"label": "creep d=0.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796141415.2183075, "ros_t": 1796141415.2183087}
+{"label": "creep d=0.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796141416.469339, "ros_t": 1796141416.4693398}
+{"label": "creep d=-0.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796141416.6331518, "ros_t": 1796141416.633153}
+{"label": "creep d=-0.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796141417.884471, "ros_t": 1796141417.8844721}
+{"contact": {"d": -0.0, "force": [2.0930090812281215, -2.8072124350494208, -11.154662248959893], "fn": 2.412948444570428}, "stopped_at_d": -0.0, "event": "touch_result", "t": 1796141418.0471346, "ros_t": 1796141418.047137}
+{"tag": "contact", "event": "shot", "t": 1796141434.7393668, "ros_t": 1796141434.7393696}
+{"verdict": "contact_on_target", "reason": "VLM (fresh Claude subagent): foam head overlaps the leg's right edge, leg closer/wider in contact frame, 11.7 N stop at expected depth; glancing contact on the right flank, not the centreline", "event": "vlm_verify", "t": 1796141472.31088, "ros_t": 1796141472.3108814}
+{"label": "retract to pre", "n": 21, "duration": 11.5, "event": "move_start", "t": 1796141489.3508236, "ros_t": 1796141489.3508265}
+{"label": "retract to pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796141512.403295, "ros_t": 1796141512.4032972}
+{"label": "pre->travel", "n": 1, "duration": 9.2235095659681, "event": "move_start", "t": 1796141512.416556, "ros_t": 1796141512.4165573}
+{"label": "pre->travel", "state": 3, "error_code": 0, "event": "move_end", "t": 1796141530.8683083, "ros_t": 1796141530.868309}

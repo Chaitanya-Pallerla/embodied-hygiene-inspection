@@ -1,0 +1,4 @@
+# Perception models used by the VoxPoser, MOKA and ReKep baseline re-implementations
+# (Grounding DINO tiny, OWL-ViT B/32, SAM ViT-B, DINOv2 small are downloaded from Hugging Face on first use)
+torch>=2.0
+transformers>=4.40

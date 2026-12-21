@@ -1,0 +1,67 @@
+[INFO] [1796144900.626180]: [mission] old-map match accepted (loop 0, proximity 241) - total 1
+[INFO] [1796144900.687789]: [mission] started  1 waypoints from swab_day2/2026-12-01/routes/route_to_drum_final.yaml, loops=1
+[INFO] [1796144900.770091]: [mission] localized  1 accepted old-map matches
+[INFO] [1796144900.771244]: [mission] waiting  GO command (./go.sh)
+[INFO] [1796144901.371885]: [mission] old-map match accepted (loop 0, proximity 241) - total 2
+[INFO] [1796144902.108965]: [mission] old-map match accepted (loop 0, proximity 241) - total 3
+[INFO] [1796144902.755018]: [mission] old-map match accepted (loop 0, proximity 241) - total 4
+[INFO] [1796144903.493083]: [mission] old-map match accepted (loop 0, proximity 241) - total 5
+[INFO] [1796144904.177236]: [mission] old-map match accepted (loop 0, proximity 241) - total 6
+[INFO] [1796144904.900429]: [mission] old-map match accepted (loop 0, proximity 241) - total 7
+[INFO] [1796144905.569855]: [mission] old-map match accepted (loop 0, proximity 241) - total 8
+[INFO] [1796144910.486405]: [mission] old-map match accepted (loop 0, proximity 241) - total 9
+[INFO] [1796144911.894824]: [mission] old-map match accepted (loop 0, proximity 241) - total 10
+[INFO] [1796144912.648873]: [mission] old-map match accepted (loop 0, proximity 241) - total 11
+[INFO] [1796144913.284282]: [mission] old-map match accepted (loop 0, proximity 241) - total 12
+[INFO] [1796144914.711416]: [mission] old-map match accepted (loop 0, proximity 241) - total 13
+[INFO] [1796144915.430078]: [mission] old-map match accepted (loop 0, proximity 241) - total 14
+[INFO] [1796144915.786333]: [mission] waiting  GO command (./go.sh)
+[INFO] [1796144916.086193]: [mission] old-map match accepted (loop 0, proximity 241) - total 15
+[INFO] [1796144916.835227]: [mission] old-map match accepted (loop 0, proximity 241) - total 16
+[INFO] [1796144917.503154]: [mission] old-map match accepted (loop 0, proximity 241) - total 17
+[INFO] [1796144918.249009]: [mission] old-map match accepted (loop 0, proximity 241) - total 18
+[INFO] [1796144918.893266]: [mission] old-map match accepted (loop 0, proximity 241) - total 19
+[INFO] [1796144919.625789]: [mission] old-map match accepted (loop 0, proximity 241) - total 20
+[INFO] [1796144920.297984]: [mission] old-map match accepted (loop 263, proximity 0) - total 21
+[INFO] [1796144921.032119]: [mission] old-map match accepted (loop 0, proximity 241) - total 22
+[INFO] [1796144921.782409]: [mission] old-map match accepted (loop 0, proximity 241) - total 23
+[INFO] [1796144922.434920]: [mission] old-map match accepted (loop 0, proximity 241) - total 24
+[INFO] [1796144923.168841]: [mission] old-map match accepted (loop 0, proximity 241) - total 25
+[INFO] [1796144924.543720]: [mission] old-map match accepted (loop 0, proximity 241) - total 26
+[INFO] [1796144925.244018]: [mission] old-map match accepted (loop 0, proximity 241) - total 27
+[INFO] [1796144925.797836]: [mission] plan  direction forward, start wp1, 1 goals
+[INFO] [1796144925.799826]: [mission] armed  
+[INFO] [1796144925.820245]: [mission] final_tolerance wp1 xy 0.12 m
+[INFO] [1796144925.821456]: [mission] goal_sent wp1 attempt 1
+[INFO] [1796144925.904237]: [mission] old-map match accepted (loop 0, proximity 241) - total 28
+[INFO] [1796144926.648176]: [mission] old-map match accepted (loop 0, proximity 241) - total 29
+[INFO] [1796144927.387046]: [mission] old-map match accepted (loop 0, proximity 241) - total 30
+[INFO] [1796144928.038478]: [mission] old-map match accepted (loop 0, proximity 241) - total 31
+[INFO] [1796144928.749526]: [mission] old-map match accepted (loop 0, proximity 252) - total 32
+[INFO] [1796144929.408215]: [mission] old-map match accepted (loop 0, proximity 255) - total 33
+[INFO] [1796144930.127754]: [mission] old-map match accepted (loop 0, proximity 257) - total 34
+[INFO] [1796144930.795112]: [mission] old-map match accepted (loop 0, proximity 257) - total 35
+[INFO] [1796144931.507622]: [mission] old-map match accepted (loop 0, proximity 259) - total 36
+[INFO] [1796144932.176230]: [mission] old-map match accepted (loop 0, proximity 264) - total 37
+[INFO] [1796144932.852793]: [mission] old-map match accepted (loop 0, proximity 268) - total 38
+[INFO] [1796144933.514439]: [mission] old-map match accepted (loop 0, proximity 268) - total 39
+[INFO] [1796144934.254293]: [mission] old-map match accepted (loop 0, proximity 270) - total 40
+[INFO] [1796144934.920429]: [mission] old-map match accepted (loop 0, proximity 270) - total 41
+[INFO] [1796144935.681721]: [mission] old-map match accepted (loop 0, proximity 271) - total 42
+[INFO] [1796144936.305609]: [mission] old-map match accepted (loop 0, proximity 271) - total 43
+[INFO] [1796144937.027231]: [mission] old-map match accepted (loop 0, proximity 272) - total 44
+[INFO] [1796144937.764983]: [mission] old-map match accepted (loop 0, proximity 271) - total 45
+[INFO] [1796144938.427794]: [mission] old-map match accepted (loop 0, proximity 272) - total 46
+[INFO] [1796144939.152782]: [mission] old-map match accepted (loop 0, proximity 272) - total 47
+[INFO] [1796144939.820791]: [mission] old-map match accepted (loop 0, proximity 272) - total 48
+[INFO] [1796144940.552628]: [mission] old-map match accepted (loop 0, proximity 272) - total 49
+[INFO] [1796144941.286477]: [mission] old-map match accepted (loop 0, proximity 272) - total 50
+[INFO] [1796144941.960345]: [mission] old-map match accepted (loop 0, proximity 273) - total 51
+[INFO] [1796144942.687420]: [mission] old-map match accepted (loop 0, proximity 273) - total 52
+[INFO] [1796144943.355214]: [mission] old-map match accepted (loop 0, proximity 273) - total 53
+[INFO] [1796144944.085705]: [mission] old-map match accepted (loop 0, proximity 273) - total 54
+[INFO] [1796144944.823998]: [mission] old-map match accepted (loop 0, proximity 273) - total 55
+[INFO] [1796144945.486548]: [mission] old-map match accepted (loop 0, proximity 274) - total 56
+[INFO] [1796144946.070018]: [mission] reached wp1 20.2s
+[INFO] [1796144946.071250]: [mission] finished  1/1 goals
+[INFO] [1796144946.072813]: [mission] disarmed_on_exit  

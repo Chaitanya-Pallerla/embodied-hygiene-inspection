@@ -1,0 +1,25 @@
+{
+ "pixel": [
+  319.0,
+  282.0
+ ],
+ "depth": 0.4,
+ "corrected_target_bl": [
+  1.2183783534142671,
+  0.4837350960021596,
+  0.5750738885031496
+ ],
+ "planned_target_bl": [
+  1.235224359541337,
+  0.47418511572597444,
+  0.57
+ ],
+ "correction_m": [
+  -0.01684600612706988,
+  0.009549980276185144,
+  0.005073888503149604
+ ],
+ "correction_norm_mm": 20.0,
+ "reason": "VLA (fresh Claude subagent), wrist view at pre-touch: planned point 56 px from a mount; moved to the centre of the four-mount gap (63 px min clearance, checked by the main session)",
+ "model": "claude-opus-5-5 (Claude Code session) as VLA"
+}

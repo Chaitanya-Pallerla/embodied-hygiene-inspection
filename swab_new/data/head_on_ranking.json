@@ -1,0 +1,466 @@
+{
+ "robot": [
+  10.21,
+  6.46
+ ],
+ "n_tested": 96,
+ "n_ok": 12,
+ "ranking": [
+  {
+   "cid": 202,
+   "label": "stainless trough rim",
+   "category": "evisceration_trough",
+   "zone": 1,
+   "risk": 0.85,
+   "height": 0.63,
+   "travel_m": 7.34,
+   "utility": 0.1088,
+   "pose": {
+    "base": [
+     6.094,
+     0.381,
+     5.3233
+    ],
+    "pixel": [
+     345,
+     357
+    ],
+    "manip": 0.377,
+    "clear": 0.229,
+    "score": 0.377,
+    "q": [
+     0.8378,
+     -0.7799,
+     0.5324,
+     -1.4448,
+     -1.8042,
+     -0.7282
+    ],
+    "target_bl": [
+     1.146,
+     0.1,
+     0.502
+    ],
+    "dist_target": 1.15
+   }
+  },
+  {
+   "cid": 725,
+   "label": "shackle carousel (rehang wheel)",
+   "category": "shackle_carousel",
+   "zone": 1,
+   "risk": 0.9,
+   "height": 0.63,
+   "travel_m": 9.14,
+   "utility": 0.0995,
+   "pose": {
+    "base": [
+     1.517,
+     3.649,
+     0.2618
+    ],
+    "pixel": [
+     195,
+     380
+    ],
+    "manip": 0.385,
+    "clear": 0.228,
+    "score": 0.385,
+    "q": [
+     1.0944,
+     -0.8817,
+     1.006,
+     -1.7752,
+     -1.8334,
+     -0.5048
+    ],
+    "target_bl": [
+     1.063,
+     0.285,
+     0.383
+    ],
+    "dist_target": 1.1
+   }
+  },
+  {
+   "cid": 478,
+   "label": "stainless work table frame",
+   "category": "equipment_frame",
+   "zone": 2,
+   "risk": 0.58,
+   "height": 0.67,
+   "travel_m": 1.24,
+   "utility": 0.0945,
+   "pose": {
+    "base": [
+     9.079,
+     5.949,
+     1.6581
+    ],
+    "pixel": [
+     505,
+     338
+    ],
+    "manip": 0.328,
+    "clear": 0.165,
+    "score": 0.328,
+    "q": [
+     0.8304,
+     -1.0112,
+     1.6423,
+     3.1216,
+     -2.4958,
+     -0.2654
+    ],
+    "target_bl": [
+     1.096,
+     -0.096,
+     0.508
+    ],
+    "dist_target": 1.1
+   }
+  },
+  {
+   "cid": 479,
+   "label": "stainless work table frame",
+   "category": "equipment_frame",
+   "zone": 2,
+   "risk": 0.58,
+   "height": 0.8,
+   "travel_m": 2.36,
+   "utility": 0.0846,
+   "pose": {
+    "base": [
+     7.846,
+     6.51,
+     0.6109
+    ],
+    "pixel": [
+     500,
+     233
+    ],
+    "manip": 0.338,
+    "clear": 0.194,
+    "score": 0.338,
+    "q": [
+     0.0764,
+     -1.0649,
+     1.2538,
+     -0.4256,
+     0.2202,
+     0.3069
+    ],
+    "target_bl": [
+     1.146,
+     -0.1,
+     0.631
+    ],
+    "dist_target": 1.15
+   }
+  },
+  {
+   "cid": 475,
+   "label": "stainless rack leg",
+   "category": "equipment_frame",
+   "zone": 2,
+   "risk": 0.55,
+   "height": 0.75,
+   "travel_m": 2.99,
+   "utility": 0.0768,
+   "pose": {
+    "base": [
+     13.193,
+     6.295,
+     4.4506
+    ],
+    "pixel": [
+     507,
+     279
+    ],
+    "manip": 0.369,
+    "clear": 0.212,
+    "score": 0.369,
+    "q": [
+     0.9086,
+     -0.7122,
+     1.228,
+     2.8503,
+     -2.9389,
+     2.4654
+    ],
+    "target_bl": [
+     1.096,
+     -0.096,
+     0.579
+    ],
+    "dist_target": 1.1
+   }
+  },
+  {
+   "cid": 754,
+   "label": "stainless rack corner post",
+   "category": "equipment_frame",
+   "zone": 2,
+   "risk": 0.55,
+   "height": 0.93,
+   "travel_m": 2.51,
+   "utility": 0.0707,
+   "pose": {
+    "base": [
+     12.724,
+     6.411,
+     4.6251
+    ],
+    "pixel": [
+     362,
+     126
+    ],
+    "manip": 0.32,
+    "clear": 0.193,
+    "score": 0.32,
+    "q": [
+     1.0883,
+     -1.2226,
+     1.6158,
+     2.7627,
+     -2.4781,
+     -0.6013
+    ],
+    "target_bl": [
+     1.046,
+     0.092,
+     0.76
+    ],
+    "dist_target": 1.05
+   }
+  },
+  {
+   "cid": 391,
+   "label": "stainless work table leg",
+   "category": "equipment_frame",
+   "zone": 2,
+   "risk": 0.58,
+   "height": 0.52,
+   "travel_m": 2.58,
+   "utility": 0.0643,
+   "pose": {
+    "base": [
+     7.662,
+     6.878,
+     -0.0873
+    ],
+    "pixel": [
+     191,
+     436
+    ],
+    "manip": 0.264,
+    "clear": 0.168,
+    "score": 0.264,
+    "q": [
+     0.6223,
+     -0.5178,
+     0.8311,
+     -1.3575,
+     -0.3664,
+     1.4821
+    ],
+    "target_bl": [
+     1.159,
+     0.311,
+     0.349
+    ],
+    "dist_target": 1.2
+   }
+  },
+  {
+   "cid": 477,
+   "label": "stainless rack leg",
+   "category": "equipment_frame",
+   "zone": 2,
+   "risk": 0.55,
+   "height": 0.53,
+   "travel_m": 3.23,
+   "utility": 0.0497,
+   "pose": {
+    "base": [
+     13.439,
+     6.271,
+     3.927
+    ],
+    "pixel": [
+     191,
+     430
+    ],
+    "manip": 0.246,
+    "clear": 0.173,
+    "score": 0.246,
+    "q": [
+     0.761,
+     -0.8627,
+     1.6073,
+     -0.6897,
+     0.9287,
+     -0.2001
+    ],
+    "target_bl": [
+     1.159,
+     0.311,
+     0.355
+    ],
+    "dist_target": 1.2
+   }
+  },
+  {
+   "cid": 358,
+   "label": "stainless table leg",
+   "category": "equipment_frame",
+   "zone": 2,
+   "risk": 0.58,
+   "height": 0.63,
+   "travel_m": 8.54,
+   "utility": 0.0489,
+   "pose": {
+    "base": [
+     15.838,
+     0.04,
+     5.6723
+    ],
+    "pixel": [
+     351,
+     369
+    ],
+    "manip": 0.423,
+    "clear": 0.211,
+    "score": 0.423,
+    "q": [
+     1.1565,
+     -0.4105,
+     0.3808,
+     -0.2741,
+     -2.9399,
+     1.5569
+    ],
+    "target_bl": [
+     1.096,
+     0.096,
+     0.479
+    ],
+    "dist_target": 1.1
+   }
+  },
+  {
+   "cid": 400,
+   "label": "stainless work table leg",
+   "category": "equipment_frame",
+   "zone": 2,
+   "risk": 0.58,
+   "height": 0.53,
+   "travel_m": 4.87,
+   "utility": 0.0412,
+   "pose": {
+    "base": [
+     5.398,
+     7.183,
+     1.309
+    ],
+    "pixel": [
+     188,
+     415
+    ],
+    "manip": 0.225,
+    "clear": 0.23,
+    "score": 0.225,
+    "q": [
+     1.0619,
+     -0.9069,
+     1.4232,
+     -0.6009,
+     1.7604,
+     -1.2871
+    ],
+    "target_bl": [
+     1.207,
+     0.324,
+     0.481
+    ],
+    "dist_target": 1.25
+   }
+  },
+  {
+   "cid": 357,
+   "label": "stainless table leg",
+   "category": "equipment_frame",
+   "zone": 2,
+   "risk": 0.58,
+   "height": 0.75,
+   "travel_m": 9.36,
+   "utility": 0.0179,
+   "pose": {
+    "base": [
+     17.516,
+     0.611,
+     4.4506
+    ],
+    "pixel": [
+     478,
+     257
+    ],
+    "manip": 0.207,
+    "clear": 0.124,
+    "score": 0.171,
+    "q": [
+     0.3691,
+     -0.9451,
+     1.1736,
+     -0.3135,
+     1.0849,
+     0.2163
+    ],
+    "target_bl": [
+     1.295,
+     -0.113,
+     0.593
+    ],
+    "dist_target": 1.3
+   }
+  },
+  {
+   "cid": 505,
+   "label": "stainless table / stand near curtain door",
+   "category": "stainless_table",
+   "zone": 2,
+   "risk": 0.65,
+   "height": 0.74,
+   "travel_m": 10.34,
+   "utility": 0.014,
+   "pose": {
+    "base": [
+     18.568,
+     0.376,
+     4.1015
+    ],
+    "pixel": [
+     478,
+     268
+    ],
+    "manip": 0.204,
+    "clear": 0.089,
+    "score": 0.121,
+    "q": [
+     0.2165,
+     -0.7079,
+     1.0487,
+     -3.0389,
+     -0.4873,
+     2.4129
+    ],
+    "target_bl": [
+     1.295,
+     -0.113,
+     0.581
+    ],
+    "dist_target": 1.3
+   }
+  }
+ ]
+}

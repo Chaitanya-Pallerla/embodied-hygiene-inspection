@@ -1,0 +1,130 @@
+[INFO] [1796082101.418718]: [mission] started  17 waypoints from nav_new/config/route_to_spot2.yaml, loops=1
+[INFO] [1796082101.562635]: [mission] waiting  REAL localization on the old map: set 2D Pose Estimate in RViz where the robot is
+[INFO] [1796082102.865609]: [mission] old-map match accepted (loop 0, proximity 362) - total 1
+[INFO] [1796082103.568047]: [mission] localized  1 accepted old-map matches
+[INFO] [1796082103.569833]: [mission] waiting  GO command (./go.sh)
+[INFO] [1796082106.407442]: [mission] old-map match accepted (loop 0, proximity 362) - total 2
+[INFO] [1796082109.586621]: [mission] plan  direction forward, start wp11, 8 goals
+[INFO] [1796082109.588914]: [mission] armed  
+[INFO] [1796082109.592629]: [mission] goal_sent wp11 attempt 1
+[INFO] [1796082114.128138]: [mission] old-map match accepted (loop 0, proximity 364) - total 3
+[INFO] [1796082114.868364]: [mission] old-map match accepted (loop 0, proximity 373) - total 4
+[INFO] [1796082117.013552]: [mission] old-map match accepted (loop 0, proximity 360) - total 5
+[INFO] [1796082120.565237]: [mission] old-map match accepted (loop 0, proximity 366) - total 6
+[INFO] [1796082121.880614]: [mission] old-map match accepted (loop 0, proximity 364) - total 7
+[INFO] [1796082122.573871]: [mission] old-map match accepted (loop 0, proximity 366) - total 8
+[INFO] [1796082123.387519]: [mission] old-map match accepted (loop 0, proximity 366) - total 9
+[INFO] [1796082124.079500]: [mission] old-map match accepted (loop 0, proximity 368) - total 10
+[INFO] [1796082124.804333]: [mission] old-map match accepted (loop 0, proximity 368) - total 11
+[INFO] [1796082125.451280]: [mission] old-map match accepted (loop 0, proximity 371) - total 12
+[INFO] [1796082126.167037]: [mission] old-map match accepted (loop 0, proximity 371) - total 13
+[INFO] [1796082126.776325]: [mission] old-map match accepted (loop 0, proximity 371) - total 14
+[INFO] [1796082131.058643]: [mission] old-map match accepted (loop 0, proximity 377) - total 15
+[INFO] [1796082131.735997]: [mission] old-map match accepted (loop 0, proximity 377) - total 16
+[INFO] [1796082132.476056]: [mission] old-map match accepted (loop 0, proximity 377) - total 17
+[INFO] [1796082133.105868]: [mission] old-map match accepted (loop 0, proximity 377) - total 18
+[INFO] [1796082133.837283]: [mission] old-map match accepted (loop 0, proximity 379) - total 19
+[INFO] [1796082134.557200]: [mission] old-map match accepted (loop 0, proximity 379) - total 20
+[INFO] [1796082135.260010]: [mission] old-map match accepted (loop 0, proximity 379) - total 21
+[INFO] [1796082135.969944]: [mission] old-map match accepted (loop 0, proximity 381) - total 22
+[INFO] [1796082136.611633]: [mission] old-map match accepted (loop 0, proximity 381) - total 23
+[INFO] [1796082138.854558]: [mission] old-map match accepted (loop 0, proximity 384) - total 24
+[INFO] [1796082139.280093]: [mission] passed wp11 29.7s
+[INFO] [1796082139.281869]: [mission] goal_sent wp12 attempt 1
+[INFO] [1796082154.463389]: [mission] old-map match accepted (loop 0, proximity 401) - total 25
+[INFO] [1796082155.138676]: [mission] old-map match accepted (loop 0, proximity 401) - total 26
+[INFO] [1796082160.036561]: [mission] old-map match accepted (loop 0, proximity 409) - total 27
+[INFO] [1796082161.418610]: [mission] old-map match accepted (loop 0, proximity 416) - total 28
+[INFO] [1796082167.055104]: [mission] old-map match accepted (loop 0, proximity 431) - total 29
+[INFO] [1796082172.704262]: [mission] old-map match accepted (loop 0, proximity 448) - total 30
+[INFO] [1796082174.090884]: [mission] old-map match accepted (loop 0, proximity 457) - total 31
+[INFO] [1796082174.182482]: [mission] passed wp12 34.9s
+[INFO] [1796082174.184508]: [mission] goal_sent wp13 attempt 1
+[INFO] [1796082174.764114]: [mission] old-map match accepted (loop 0, proximity 452) - total 32
+[INFO] [1796082175.492697]: [mission] old-map match accepted (loop 0, proximity 452) - total 33
+[INFO] [1796082176.913797]: [mission] old-map match accepted (loop 0, proximity 457) - total 34
+[INFO] [1796082178.291511]: [mission] old-map match accepted (loop 0, proximity 467) - total 35
+[INFO] [1796082179.016554]: [mission] old-map match accepted (loop 0, proximity 457) - total 36
+[INFO] [1796082179.690831]: [mission] old-map match accepted (loop 0, proximity 461) - total 37
+[INFO] [1796082180.420382]: [mission] old-map match accepted (loop 0, proximity 457) - total 38
+[INFO] [1796082181.820229]: [mission] old-map match accepted (loop 0, proximity 455) - total 39
+[INFO] [1796082182.508241]: [mission] old-map match accepted (loop 0, proximity 455) - total 40
+[INFO] [1796082183.234886]: [mission] old-map match accepted (loop 0, proximity 457) - total 41
+[INFO] [1796082183.989132]: [mission] old-map match accepted (loop 0, proximity 452) - total 42
+[INFO] [1796082184.644996]: [mission] old-map match accepted (loop 0, proximity 450) - total 43
+[INFO] [1796082185.384049]: [mission] old-map match accepted (loop 0, proximity 457) - total 44
+[INFO] [1796082186.029341]: [mission] old-map match accepted (loop 0, proximity 461) - total 45
+[INFO] [1796082186.766176]: [mission] old-map match accepted (loop 0, proximity 467) - total 46
+[INFO] [1796082187.466761]: [mission] old-map match accepted (loop 0, proximity 464) - total 47
+[INFO] [1796082188.156950]: [mission] old-map match accepted (loop 0, proximity 467) - total 48
+[INFO] [1796082188.832356]: [mission] old-map match accepted (loop 0, proximity 470) - total 49
+[INFO] [1796082189.585504]: [mission] old-map match accepted (loop 0, proximity 467) - total 50
+[INFO] [1796082190.269413]: [mission] old-map match accepted (loop 0, proximity 473) - total 51
+[INFO] [1796082190.997726]: [mission] old-map match accepted (loop 0, proximity 473) - total 52
+[INFO] [1796082191.656315]: [mission] old-map match accepted (loop 0, proximity 467) - total 53
+[INFO] [1796082192.361239]: [mission] old-map match accepted (loop 0, proximity 473) - total 54
+[INFO] [1796082193.010816]: [mission] old-map match accepted (loop 0, proximity 477) - total 55
+[INFO] [1796082193.763798]: [mission] old-map match accepted (loop 0, proximity 486) - total 56
+[INFO] [1796082194.471950]: [mission] old-map match accepted (loop 0, proximity 480) - total 57
+[INFO] [1796082195.139895]: [mission] old-map match accepted (loop 0, proximity 488) - total 58
+[INFO] [1796082195.873674]: [mission] old-map match accepted (loop 0, proximity 488) - total 59
+[INFO] [1796082196.547658]: [mission] old-map match accepted (loop 0, proximity 484) - total 60
+[INFO] [1796082197.267547]: [mission] old-map match accepted (loop 0, proximity 480) - total 61
+[INFO] [1796082197.962215]: [mission] old-map match accepted (loop 0, proximity 480) - total 62
+[INFO] [1796082198.663857]: [mission] old-map match accepted (loop 0, proximity 484) - total 63
+[INFO] [1796082199.365311]: [mission] old-map match accepted (loop 0, proximity 488) - total 64
+[INFO] [1796082200.066027]: [mission] old-map match accepted (loop 0, proximity 488) - total 65
+[INFO] [1796082200.802694]: [mission] old-map match accepted (loop 0, proximity 484) - total 66
+[INFO] [1796082201.466139]: [mission] old-map match accepted (loop 0, proximity 486) - total 67
+[INFO] [1796082202.213742]: [mission] old-map match accepted (loop 0, proximity 488) - total 68
+[INFO] [1796082202.856268]: [mission] old-map match accepted (loop 0, proximity 488) - total 69
+[INFO] [1796082203.610207]: [mission] old-map match accepted (loop 0, proximity 490) - total 70
+[INFO] [1796082204.220443]: [mission] old-map match accepted (loop 0, proximity 490) - total 71
+[INFO] [1796082205.024545]: [mission] old-map match accepted (loop 0, proximity 490) - total 72
+[INFO] [1796082205.617924]: [mission] old-map match accepted (loop 0, proximity 490) - total 73
+[INFO] [1796082206.415487]: [mission] old-map match accepted (loop 0, proximity 492) - total 74
+[INFO] [1796082207.073630]: [mission] old-map match accepted (loop 0, proximity 492) - total 75
+[INFO] [1796082207.817250]: [mission] old-map match accepted (loop 0, proximity 495) - total 76
+[INFO] [1796082208.488927]: [mission] old-map match accepted (loop 0, proximity 495) - total 77
+[INFO] [1796082209.222064]: [mission] old-map match accepted (loop 0, proximity 495) - total 78
+[INFO] [1796082209.885902]: [mission] old-map match accepted (loop 0, proximity 495) - total 79
+[INFO] [1796082210.506798]: [mission] passed wp13 36.3s
+[INFO] [1796082210.509070]: [mission] goal_sent wp14 attempt 1
+[INFO] [1796082210.638408]: [mission] old-map match accepted (loop 0, proximity 507) - total 80
+[INFO] [1796082211.271519]: [mission] old-map match accepted (loop 0, proximity 498) - total 81
+[INFO] [1796082211.972620]: [mission] old-map match accepted (loop 0, proximity 503) - total 82
+[INFO] [1796082212.673784]: [mission] old-map match accepted (loop 0, proximity 503) - total 83
+[INFO] [1796082213.409913]: [mission] old-map match accepted (loop 0, proximity 507) - total 84
+[INFO] [1796082214.071452]: [mission] old-map match accepted (loop 0, proximity 507) - total 85
+[INFO] [1796082214.850510]: [mission] old-map match accepted (loop 0, proximity 525) - total 86
+[INFO] [1796082215.572601]: [mission] old-map match accepted (loop 0, proximity 512) - total 87
+[INFO] [1796082216.254500]: [mission] old-map match accepted (loop 0, proximity 525) - total 88
+[INFO] [1796082217.016891]: [mission] old-map match accepted (loop 0, proximity 515) - total 89
+[INFO] [1796082217.648590]: [mission] old-map match accepted (loop 0, proximity 515) - total 90
+[INFO] [1796082226.118790]: [mission] old-map match accepted (loop 0, proximity 530) - total 91
+[INFO] [1796082227.417878]: [mission] old-map match accepted (loop 0, proximity 533) - total 92
+[INFO] [1796082228.149223]: [mission] old-map match accepted (loop 0, proximity 535) - total 93
+[INFO] [1796082228.867429]: [mission] old-map match accepted (loop 0, proximity 530) - total 94
+[INFO] [1796082229.481979]: [mission] old-map match accepted (loop 0, proximity 535) - total 95
+[INFO] [1796082230.221215]: [mission] old-map match accepted (loop 0, proximity 535) - total 96
+[INFO] [1796082230.997627]: [mission] old-map match accepted (loop 0, proximity 538) - total 97
+[INFO] [1796082231.617445]: [mission] old-map match accepted (loop 0, proximity 538) - total 98
+[INFO] [1796082233.068345]: [mission] old-map match accepted (loop 0, proximity 540) - total 99
+[INFO] [1796082233.685183]: [mission] old-map match accepted (loop 0, proximity 540) - total 100
+[INFO] [1796082235.150296]: [mission] old-map match accepted (loop 0, proximity 540) - total 101
+[INFO] [1796082236.534385]: [mission] old-map match accepted (loop 0, proximity 542) - total 102
+[INFO] [1796082237.278525]: [mission] old-map match accepted (loop 0, proximity 542) - total 103
+[INFO] [1796082237.975057]: [mission] old-map match accepted (loop 0, proximity 542) - total 104
+[INFO] [1796082238.629947]: [mission] old-map match accepted (loop 0, proximity 542) - total 105
+[INFO] [1796082239.356593]: [mission] old-map match accepted (loop 0, proximity 542) - total 106
+[INFO] [1796082240.022675]: [mission] old-map match accepted (loop 0, proximity 544) - total 107
+[INFO] [1796082240.756818]: [mission] old-map match accepted (loop 0, proximity 542) - total 108
+[INFO] [1796082241.104437]: [mission] failed wp14 attempt 1
+[INFO] [1796082241.119832]: [mission] goal_sent wp14 attempt 2
+[INFO] [1796082241.466861]: [mission] old-map match accepted (loop 0, proximity 542) - total 109
+[INFO] [1796082242.937005]: [mission] old-map match accepted (loop 0, proximity 542) - total 110
+[INFO] [1796082243.555772]: [mission] old-map match accepted (loop 0, proximity 542) - total 111
+[INFO] [1796082244.286505]: [mission] old-map match accepted (loop 0, proximity 544) - total 112
+[INFO] [1796082245.070347]: [mission] old-map match accepted (loop 0, proximity 544) - total 113
+[INFO] [1796082245.142058]: [mission] stopped  4/8 goals
+[INFO] [1796082245.146055]: [mission] disarmed_on_exit  

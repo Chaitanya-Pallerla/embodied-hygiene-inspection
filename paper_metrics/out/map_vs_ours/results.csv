@@ -1,0 +1,12 @@
+scene,method,in_view,pixel,expected_depth_m,live_depth_m,depth_gap_m,surface_at_target,dist_to_contact_mm,xy_dist_to_contact_mm
+Spot 3 table leg (cand 391),map_only,True,"[355.1, 439.6]",0.832,,,,324.5,220.3
+Spot 3 table leg (cand 391),uncorrected_input,True,"[514.0, 283.6]",0.703,0.671,-0.032,False,44.0,43.8
+Spot 3 table leg (cand 391),ours_claude,True,"[514.0, 284.0]",0.671,0.671,-0.0,True,10.2,10.2
+Spot 1 trench drain (cand 75),map_only,True,"[325.3, 257.4]",0.413,0.391,-0.022,True,81.8,80.4
+Spot 1 trench drain (cand 75),uncorrected_input,True,"[325.3, 257.4]",0.413,0.391,-0.022,True,81.8,80.4
+Spot 1 trench drain (cand 75),ours_claude,True,"[320.0, 135.0]",0.386,0.386,0.0,True,4.9,0.1
+Table top (cand 191),map_only,True,"[348.9, 106.2]",0.532,,,,,
+Table top (cand 191),uncorrected_input,True,"[325.1, 258.0]",0.412,1.596,1.184,False,,
+Table top (cand 191),ours_claude,True,"[462.0, 258.0]",0.356,0.356,0.0,True,,
+Deboning cone (operator-added),uncorrected_input,True,"[323.1, 260.0]",0.411,1.783,1.372,False,130.3,115.9
+Deboning cone (operator-added),ours_claude,True,"[200.0, 125.0]",0.301,0.301,0.0,True,38.5,37.2

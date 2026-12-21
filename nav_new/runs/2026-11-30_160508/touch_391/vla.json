@@ -1,0 +1,25 @@
+{
+ "pixel": [
+  514.0,
+  284.0
+ ],
+ "depth": 0.671,
+ "corrected_target_bl": [
+  1.0147006904454612,
+  -0.07697112957147592,
+  0.6222935232951685
+ ],
+ "planned_target_bl": [
+  1.0468179426690516,
+  -0.0876297228609564,
+  0.618
+ ],
+ "correction_m": [
+  -0.03211725222359041,
+  0.010658593289480475,
+  0.004293523295168522
+ ],
+ "correction_norm_mm": 34.1,
+ "reason": "VLA (Claude): the projected live target lies on the stainless table leg, just below the cross-rail junction, centred on the leg (u 495-535 at this row). Map target for this spot was 177 mm off (table moved/map offset); target re-derived from live lidar + image; camera depth 0.67 m agrees with lidar 0.70 m within 3 cm. Accept, keep pixel.",
+ "model": "claude-opus-5-5 (Claude Code session) as VLA"
+}

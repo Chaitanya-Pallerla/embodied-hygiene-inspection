@@ -1,0 +1,16 @@
+{
+ "target": "deboning cone (operator-added, id 900)",
+ "vla_correction_mm": 144.6,
+ "contact": "light, visually confirmed",
+ "vlm": "light_contact_on_target",
+ "point_of_contact_bl": [
+  0.517,
+  -0.583,
+  1.108
+ ],
+ "tip_end_bl": [
+  0.524,
+  -0.621,
+  1.098
+ ]
+}

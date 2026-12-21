@@ -1,0 +1,41 @@
+name: travel
+description: Arm pose required while the Husky is driving (before going to any swab
+  spot). Saved from the real arm.
+saved: '2026-11-30 11:59:51'
+source_topic: /ur/joint_states
+samples: 256
+joint_names:
+- ur_arm_shoulder_pan_joint
+- ur_arm_shoulder_lift_joint
+- ur_arm_elbow_joint
+- ur_arm_wrist_1_joint
+- ur_arm_wrist_2_joint
+- ur_arm_wrist_3_joint
+positions_rad:
+- 0.805949
+- -2.716343
+- 2.746563
+- -3.171683
+- -1.583299
+- -3.177545
+positions_deg:
+- 46.177
+- -155.635
+- 157.366
+- -181.724
+- -90.716
+- -182.06
+tool0_in_base_link:
+  frame: base_link
+  child: ur_arm_tool0
+  xyz:
+  - 0.43
+  - 0.1342
+  - 0.6754
+  quat_xyzw:
+  - 0.4889
+  - 0.5109
+  - 0.493
+  - 0.5069
+note: joint order = controller order (shoulder_pan first). Tool pose uses the generic
+  UR5e kinematics (calibration not yet extracted).

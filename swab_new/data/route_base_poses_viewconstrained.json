@@ -1,0 +1,33 @@
+{
+ "route_length": 50.35,
+ "spots": [
+  {
+   "order": 1,
+   "cid": 75,
+   "label": "trench drain grate in front of hand-wash sink / apron rack",
+   "n_options": 0,
+   "options": []
+  },
+  {
+   "order": 2,
+   "cid": 251,
+   "label": "stainless table top by red doors",
+   "n_options": 0,
+   "options": []
+  },
+  {
+   "order": 3,
+   "cid": 391,
+   "label": "stainless work table leg",
+   "n_options": 0,
+   "options": []
+  },
+  {
+   "order": 4,
+   "cid": 191,
+   "label": "stainless work table top (right of aisle)",
+   "n_options": 0,
+   "options": []
+  }
+ ]
+}

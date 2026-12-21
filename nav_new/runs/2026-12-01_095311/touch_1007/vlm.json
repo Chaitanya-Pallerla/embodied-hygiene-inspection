@@ -1,0 +1,6 @@
+{
+ "verdict": "contact_on_target",
+ "reason": "VLM (fresh Claude subagent): in the contact frame the inner prong runs straight into the foam and disappears behind it; 3.7 N peak and 4 cm overshoot fit a freely hanging shackle being pushed away",
+ "model": "claude-opus-5-5 (Claude Code session) as VLM",
+ "image": "contact.jpg"
+}

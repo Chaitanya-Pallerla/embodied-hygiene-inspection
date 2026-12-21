@@ -1,0 +1,25 @@
+{
+ "pixel": [
+  279.0,
+  260.0
+ ],
+ "depth": 0.321,
+ "corrected_target_bl": [
+  1.0288326891735309,
+  0.34210663618050613,
+  1.0748555958013495
+ ],
+ "planned_target_bl": [
+  1.1236938609443676,
+  0.34294731084285174,
+  1.085
+ ],
+ "correction_m": [
+  -0.09486117177083675,
+  -0.0008406746623456085,
+  -0.01014440419865048
+ ],
+ "correction_norm_mm": 95.4,
+ "reason": "VLA (fresh Claude subagent), wrist view at pre-touch: planned point in the gap between the prongs (live depth 1.27 m = wall); moved 46 px left onto the middle of the inner prong (depth 0.32 m)",
+ "model": "claude-opus-5-5 (Claude Code session) as VLA"
+}

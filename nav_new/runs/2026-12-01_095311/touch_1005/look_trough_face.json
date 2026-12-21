@@ -1,0 +1,22 @@
+{
+ "live": true,
+ "base_pose": [
+  11.873108681013592,
+  0.24250368174379178,
+  -1.65673721892347
+ ],
+ "planned_target_bl": [
+  1.165,
+  0.355,
+  0.391
+ ],
+ "normal_bl": [
+  -0.957275641117781,
+  -0.289177016587663,
+  0.0
+ ],
+ "tilt_deg": null,
+ "source": "swab_day2 spot 1005",
+ "label": "stainless trough interior (basin)",
+ "note": "pick made at this same base pose (frame f078, no motion since) -> no separate correction step; normal from the rail line (u=80..560: (1.10,0.44)->(1.31,-0.25)); near-vertical trough outer face below the rail (shiny wet steel: local depth fit unreliable)"
+}

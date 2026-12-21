@@ -1,0 +1,33 @@
+t,stage,spot,duration_ms,total_tokens,tool_uses,decision
+1796140573.9,calibration,-,3140,31372,1,"read one frame, reply OK"
+1796140598.3,select,1001,6189,32051,2,f003 235 345 black utility cart deck (top)
+1796140915.6,select,1002,7056,32025,2,"f021 622 280 stainless table leg (right-side table row, nearest leg)"
+1796141215.5,correct,1002,16078,33516,4,f035 620 445 nearest right-row leg under the pipe tee
+1796141456.8,verify,1002,9013,32671,5,"contact_on_target (glancing, right flank of the leg)"
+1796141613.6,select,1003,8911,32275,2,"f057 533 42 shackle, right overhead line"
+1796141745.9,select,1004,27441,35109,6,"f064 58 178 shackle, left line (low confidence)"
+1796142150.4,select,1005,6390,31998,2,f078 160 430 stainless trough interior below the rail
+1796142685.2,select,1006,5514,31946,2,f110 300 195 stainless panel between the two rails (residue)
+1796143219.3,correct,1006,9108,32253,2,"wrist view 275 195: onto the flat panel, off the bend line"
+1796143431.1,verify,1006,10340,32898,5,"unclear: foam across the strip's lower edge, no visible compression; may have slid past"
+1796144071.3,correct,1007,9298,33583,3,wrist 279 260: middle of the inner prong
+1796144274.6,verify,1007,10638,33057,5,contact_on_target: prong runs into the foam; free-hanging shackle pushed (3.7 N)
+1796145093.2,select,1008,5780,32027,2,f238 137 346 near drum outer wall between finger mounts
+1796145297.0,correct,1008,8274,32209,2,wrist 300 222: centre of the mount diamond
+1796145453.1,verify,1008,6394,32612,5,contact_off_target: foam corner on a raised finger mount (agreed by main session)
+1796145783.0,select,1009,10210,32457,2,f238 92 293 plain band below the label
+1796145991.9,correct,1009,12902,32700,2,"wrist 319 282: centre of the mount gap, 63 px clearance"
+1796146136.4,verify,1009,6698,32546,5,"contact_on_target: foam flat on bare steel, left edge lightly on a mount rim"
+1796146966.7,select,1010,7610,32236,2,f334 390 178 tip of an upright picker finger on the bottom plate
+1796148884.0,select,1011,7274,32212,2,"f404 510 330 finger tip, right inner wall near the rim"
+1796149136.0,select,1012,7064,32084,2,"f421 437 352 finger tip inside, right of centre"
+1796149300.3,select,1013,8138,32145,2,f425 292 402 bottom-plate finger tip next to the swab
+1796149370.1,select,1013,25947,34576,6,"f425 142 339 bottom-plate finger tip, closest with depth"
+1796149605.4,correct,1013,8587,32171,2,wrist 282 263: rounded tip of the finger under the swab line
+1796149769.7,verify,1013,14841,33226,5,contact_off_target: foam on the tip of the ADJACENT picker finger (still a picker finger inside the drum)
+1796150477.5,select,1014,10038,32337,2,f484 360 175 wet stainless panel (table top)
+1796150817.2,correct,1014,10847,32363,2,f506 388 315: 85 px from the weld ridge on the wet panel
+1796150954.3,verify,1014,8453,32797,5,contact_on_target: foam on the flat wet panel right of the weld bead
+1796151341.1,select,1015,5230,31963,2,f534 215 365 basin floor residue patch
+1796151530.3,select,1015,5692,31931,2,f545 210 330 basin floor residue (look-down)
+1796151818.1,verify,1015,8990,32862,5,"contact_on_target: foam on the speckled basin floor, clear of the rim and cord"

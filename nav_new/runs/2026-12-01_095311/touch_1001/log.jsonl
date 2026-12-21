@@ -1,0 +1,2 @@
+{"n": 5696, "event": "live_obstacles", "t": 1796140735.0713644, "ros_t": 1796140735.071371}
+{"target": "planned", "target_bl": [1.1, 0.45, 0.218], "q_pre_deg": [66.6, -19.7, 6.2, -76.5, -90.0, -289.0], "max_joint_change_deg": 151.2, "approach_steps": 29, "event": "plan", "t": 1796140736.595333, "ros_t": 1796140736.595337}

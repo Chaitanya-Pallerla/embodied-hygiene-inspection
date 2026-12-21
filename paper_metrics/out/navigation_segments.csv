@@ -1,0 +1,10 @@
+run,map,route,goals_planned,passed,reached,skipped,failed_attempts,end,duration_s,path_m,mean_speed_moving,max_abs_w,in_place_rotation_s,min_turn_radius_m,cmd_in_place_rotation_msgs,guard_spin_blocked,guard_radius_limited,min_front_lidar_m,arm_in_travel_pose_frac,loc_accepted_per_min,loc_max_gap_s,localize_s
+old_map_loop,July map (old),waypoints_loop,17,3,0,1,2,timeout (battery out),104.9,7.33,0.075,0.082,0.0,0.7,0,3,0,0.4,0.9467,,,5.1
+2026-11-30_155145,new map,route_to_spot3,14,3,0,2,4,safe_stop,157.0,8.85,0.067,0.08,0.0,0.76,0,120,0,0.4,1.0,85.2,1.4,0.2
+2026-11-30_160508,new map,route_to_spot3,11,0,0,2,4,safe_stop,39.5,1.89,0.071,0.066,0.0,0.95,0,6,0,0.492,1.0,85.16,0.8,0.1
+2026-11-30_160508,new map,route_to_spot3,10,7,1,2,4,finished,344.8,22.9,0.07,0.084,0.0,0.48,0,139,0,0.4,1.0,85.43,0.8,1.2
+2026-11-30_160508,new map,route_to_spot1,6,3,1,2,5,finished,211.6,13.92,0.073,0.082,0.0,0.71,0,60,0,0.4,1.0,84.78,2.1,1.1
+2026-11-30_171528,new map,route_to_spot4,14,1,0,0,0,operator_stop,23.0,1.59,0.072,0.081,0.0,0.77,0,12,0,1.523,1.0,80.86,1.5,13.1
+2026-11-30_171528,new map,route_to_spot2,17,2,0,0,0,operator_stop,116.4,7.6,0.067,0.083,0.0,0.52,0,48,0,0.4,1.0,65.48,14.5,0.2
+2026-11-30_171528,new map,route_to_spot2,15,5,0,3,6,safe_stop,250.1,15.9,0.069,0.084,0.0,0.59,0,74,0,0.4,1.0,64.05,25.3,1.1
+2026-11-30_171528,new map,route_to_spot2,8,3,0,0,1,operator_stop,135.6,8.58,0.068,0.084,0.0,0.69,0,66,0,0.4,1.0,49.13,15.6,2.2

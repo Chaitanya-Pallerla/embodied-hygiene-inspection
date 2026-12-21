@@ -1,0 +1,242 @@
+[
+ {
+  "scene": "Spot 3 table leg (cand 391)",
+  "image": "vla_input.jpg",
+  "ground_truth": "force contact",
+  "gt_tip_bl": [
+   1.005,
+   -0.076,
+   0.622
+  ],
+  "methods": {
+   "map_only": {
+    "target_bl": [
+     1.155,
+     0.085,
+     0.384
+    ],
+    "pixel": [
+     355.1,
+     439.6
+    ],
+    "in_view": true,
+    "expected_depth_m": 0.832,
+    "live_depth_m": null,
+    "depth_gap_m": null,
+    "surface_at_target": null,
+    "dist_to_contact_mm": 324.5,
+    "xy_dist_to_contact_mm": 220.3
+   },
+   "uncorrected_input": {
+    "target_bl": [
+     1.047,
+     -0.088,
+     0.618
+    ],
+    "pixel": [
+     514.0,
+     283.6
+    ],
+    "in_view": true,
+    "expected_depth_m": 0.703,
+    "live_depth_m": 0.671,
+    "depth_gap_m": -0.032,
+    "surface_at_target": false,
+    "dist_to_contact_mm": 44.0,
+    "xy_dist_to_contact_mm": 43.8
+   },
+   "ours_claude": {
+    "target_bl": [
+     1.015,
+     -0.077,
+     0.622
+    ],
+    "pixel": [
+     514.0,
+     284.0
+    ],
+    "in_view": true,
+    "expected_depth_m": 0.671,
+    "live_depth_m": 0.671,
+    "depth_gap_m": -0.0,
+    "surface_at_target": true,
+    "surface_check_note": "circular: target was built from the depth at this pixel",
+    "dist_to_contact_mm": 10.2,
+    "xy_dist_to_contact_mm": 10.2
+   }
+  }
+ },
+ {
+  "scene": "Spot 1 trench drain (cand 75)",
+  "image": "vla_wrist.jpg",
+  "ground_truth": "force contact",
+  "gt_tip_bl": [
+   1.016,
+   -0.194,
+   -0.063
+  ],
+  "methods": {
+   "map_only": {
+    "target_bl": [
+     0.942,
+     -0.162,
+     -0.078
+    ],
+    "pixel": [
+     325.3,
+     257.4
+    ],
+    "in_view": true,
+    "expected_depth_m": 0.413,
+    "live_depth_m": 0.391,
+    "depth_gap_m": -0.022,
+    "surface_at_target": true,
+    "dist_to_contact_mm": 81.8,
+    "xy_dist_to_contact_mm": 80.4
+   },
+   "uncorrected_input": {
+    "target_bl": [
+     0.942,
+     -0.162,
+     -0.078
+    ],
+    "pixel": [
+     325.3,
+     257.4
+    ],
+    "in_view": true,
+    "expected_depth_m": 0.413,
+    "live_depth_m": 0.391,
+    "depth_gap_m": -0.022,
+    "surface_at_target": true,
+    "dist_to_contact_mm": 81.8,
+    "xy_dist_to_contact_mm": 80.4
+   },
+   "ours_claude": {
+    "target_bl": [
+     1.016,
+     -0.194,
+     -0.058
+    ],
+    "pixel": [
+     320.0,
+     135.0
+    ],
+    "in_view": true,
+    "expected_depth_m": 0.386,
+    "live_depth_m": 0.386,
+    "depth_gap_m": 0.0,
+    "surface_at_target": true,
+    "surface_check_note": "circular: target was built from the depth at this pixel",
+    "dist_to_contact_mm": 4.9,
+    "xy_dist_to_contact_mm": 0.1
+   }
+  }
+ },
+ {
+  "scene": "Table top (cand 191)",
+  "image": "vla_wrist.jpg",
+  "ground_truth": "none (no contact)",
+  "gt_tip_bl": null,
+  "methods": {
+   "map_only": {
+    "target_bl": [
+     1.182,
+     -0.174,
+     0.841
+    ],
+    "pixel": [
+     348.9,
+     106.2
+    ],
+    "in_view": true,
+    "expected_depth_m": 0.532,
+    "live_depth_m": null,
+    "depth_gap_m": null,
+    "surface_at_target": null
+   },
+   "uncorrected_input": {
+    "target_bl": [
+     1.02,
+     -0.1,
+     0.858
+    ],
+    "pixel": [
+     325.1,
+     258.0
+    ],
+    "in_view": true,
+    "expected_depth_m": 0.412,
+    "live_depth_m": 1.596,
+    "depth_gap_m": 1.184,
+    "surface_at_target": false
+   },
+   "ours_claude": {
+    "target_bl": [
+     0.961,
+     -0.172,
+     0.885
+    ],
+    "pixel": [
+     462.0,
+     258.0
+    ],
+    "in_view": true,
+    "expected_depth_m": 0.356,
+    "live_depth_m": 0.356,
+    "depth_gap_m": 0.0,
+    "surface_at_target": true,
+    "surface_check_note": "circular: target was built from the depth at this pixel"
+   }
+  }
+ },
+ {
+  "scene": "Deboning cone (operator-added)",
+  "image": "vla_wrist.jpg",
+  "ground_truth": "light contact (visual)",
+  "gt_tip_bl": [
+   0.524,
+   -0.621,
+   1.098
+  ],
+  "methods": {
+   "uncorrected_input": {
+    "target_bl": [
+     0.628,
+     -0.57,
+     1.038
+    ],
+    "pixel": [
+     323.1,
+     260.0
+    ],
+    "in_view": true,
+    "expected_depth_m": 0.411,
+    "live_depth_m": 1.783,
+    "depth_gap_m": 1.372,
+    "surface_at_target": false,
+    "dist_to_contact_mm": 130.3,
+    "xy_dist_to_contact_mm": 115.9
+   },
+   "ours_claude": {
+    "target_bl": [
+     0.503,
+     -0.59,
+     1.108
+    ],
+    "pixel": [
+     200.0,
+     125.0
+    ],
+    "in_view": true,
+    "expected_depth_m": 0.301,
+    "live_depth_m": 0.301,
+    "depth_gap_m": 0.0,
+    "surface_at_target": true,
+    "surface_check_note": "circular: target was built from the depth at this pixel",
+    "dist_to_contact_mm": 38.5,
+    "xy_dist_to_contact_mm": 37.2
+   }
+  }
+ }
+]

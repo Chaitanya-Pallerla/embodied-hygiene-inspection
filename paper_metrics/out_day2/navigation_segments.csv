@@ -1,0 +1,5 @@
+run,route,goals_planned,passed,reached,skipped,failed_attempts,end,duration_s,path_m,mean_speed_moving,max_abs_w,in_place_rotation_s,min_turn_radius_m,cmd_in_place_rotation_msgs,guard_spin_blocked,min_front_lidar_m,arm_in_travel_pose_frac,loc_accepted_per_min,localize_s
+2026-12-01_095311,route_to_1002,2,1,1,0,0,finished,48.5,3.55,0.074,0.08,0.0,0.85,0,4,0.501,1.0,84.19,0.1
+2026-12-01_095311,route_to_1004_leg1,2,1,0,1,2,finished,114.3,7.53,0.069,0.083,0.0,0.69,0,9,0.4,1.0,23.61,1.1
+2026-12-01_095311,route_to_drum_leg1,2,1,1,0,0,finished,56.7,4.05,0.074,0.073,0.0,0.86,0,25,1.349,1.0,32.82,0.1
+2026-12-01_095311,route_to_drum_final,1,0,1,0,0,finished,20.3,1.39,0.071,0.083,0.0,0.72,0,5,0.926,1.0,85.83,0.1

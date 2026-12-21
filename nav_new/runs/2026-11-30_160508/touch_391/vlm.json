@@ -1,0 +1,6 @@
+{
+ "verdict": "correct_target",
+ "reason": "VLM (Claude): wrist-camera image taken 2 cm after force-detected contact (contact image itself lost to a camera USB dropout). The swab head is aligned on the stainless table leg - the intended target chosen by the VLA - centred on the leg just below the horizontal cross-rail. Force contact at d=+1.0 cm (1 cm before the expected surface), peak |F| about 20 N, relieved to 0.9 N after back-off. Target = live lidar+camera position, 177 mm from the stale map target.",
+ "model": "claude-opus-5-5 (Claude Code session) as VLM",
+ "image": "contact.jpg"
+}

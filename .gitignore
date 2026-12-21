@@ -1,0 +1,18 @@
+# private robot settings
+robot_env.bash
+.env
+*.key
+# Python
+__pycache__/
+*.pyc
+venv*/
+.venv/
+# large or generated files (see README, Data)
+*.bag
+*.db
+*.ply
+*.pid
+nav_new/runs/latest
+nav_new/runs/*/stack.log
+swab_new/output/
+swab_day2/*/frames/

@@ -1,0 +1,173 @@
+{
+ "note": "Each VLM/LLM query ran as a fresh Claude Code subagent (claude-opus-5-5). tokens = subagent total reported by the harness (includes the fixed subagent system prompt); ms = wall-clock incl. one Read tool call. Calibration calls measure that fixed overhead.",
+ "calls": [
+  {
+   "method": "pivot",
+   "scene": "spot1",
+   "round": 0,
+   "tokens": 31810,
+   "ms": 5507
+  },
+  {
+   "method": "pivot",
+   "scene": "tabletop",
+   "round": 0,
+   "tokens": 31854,
+   "ms": 6962
+  },
+  {
+   "method": "pivot",
+   "scene": "cone",
+   "round": 0,
+   "tokens": 31936,
+   "ms": 7878
+  },
+  {
+   "method": "pivot",
+   "scene": "spot3",
+   "round": 0,
+   "tokens": 31933,
+   "ms": 8094
+  },
+  {
+   "method": "pivot",
+   "scene": "spot3",
+   "round": 1,
+   "tokens": 31822,
+   "ms": 6518
+  },
+  {
+   "method": "pivot",
+   "scene": "cone",
+   "round": 1,
+   "tokens": 31857,
+   "ms": 7231
+  },
+  {
+   "method": "pivot",
+   "scene": "spot1",
+   "round": 1,
+   "tokens": 31944,
+   "ms": 7714
+  },
+  {
+   "method": "pivot",
+   "scene": "tabletop",
+   "round": 1,
+   "tokens": 31981,
+   "ms": 8517
+  },
+  {
+   "method": "pivot",
+   "scene": "spot1",
+   "round": 2,
+   "tokens": 31770,
+   "ms": 5182
+  },
+  {
+   "method": "pivot",
+   "scene": "tabletop",
+   "round": 2,
+   "tokens": 31835,
+   "ms": 6707
+  },
+  {
+   "method": "pivot",
+   "scene": "cone",
+   "round": 2,
+   "tokens": 31879,
+   "ms": 7326
+  },
+  {
+   "method": "pivot",
+   "scene": "spot3",
+   "round": 2,
+   "tokens": 31950,
+   "ms": 8023
+  },
+  {
+   "method": "moka",
+   "scene": "tabletop",
+   "tokens": 31732,
+   "ms": 5694
+  },
+  {
+   "method": "moka",
+   "scene": "cone",
+   "tokens": 31734,
+   "ms": 5775
+  },
+  {
+   "method": "moka",
+   "scene": "spot1",
+   "tokens": 31800,
+   "ms": 5813
+  },
+  {
+   "method": "moka",
+   "scene": "spot3",
+   "tokens": 32008,
+   "ms": 8700
+  },
+  {
+   "method": "voxposer",
+   "scene": "tabletop",
+   "tokens": 31969,
+   "ms": 5078
+  },
+  {
+   "method": "voxposer",
+   "scene": "spot1",
+   "tokens": 31978,
+   "ms": 5232
+  },
+  {
+   "method": "voxposer",
+   "scene": "spot3",
+   "tokens": 32019,
+   "ms": 5483
+  },
+  {
+   "method": "voxposer",
+   "scene": "cone",
+   "tokens": 32201,
+   "ms": 7506
+  },
+  {
+   "method": "rekep",
+   "scene": "spot1",
+   "tokens": 32399,
+   "ms": 7273
+  },
+  {
+   "method": "rekep",
+   "scene": "cone",
+   "tokens": 32396,
+   "ms": 8007
+  },
+  {
+   "method": "rekep",
+   "scene": "spot3",
+   "tokens": 32524,
+   "ms": 8496
+  },
+  {
+   "method": "rekep",
+   "scene": "tabletop",
+   "tokens": 32528,
+   "ms": 8627
+  }
+ ],
+ "calibration": [
+  {
+   "kind": "no tool, no image, reply OK",
+   "tokens": 27921,
+   "ms": 1997
+  },
+  {
+   "kind": "one Read of a 640x480 query image, reply OK",
+   "tokens": 31424,
+   "ms": 2967
+  }
+ ]
+}

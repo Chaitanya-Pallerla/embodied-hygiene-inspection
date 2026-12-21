@@ -1,0 +1,21 @@
+{
+ "live": true,
+ "base_pose": [
+  19.400401862855464,
+  1.6753461361824993,
+  0.0995335803258914
+ ],
+ "planned_target_bl": [
+  1.0421406770112862,
+  0.18501275545733412,
+  0.495
+ ],
+ "normal_bl": [
+  0.0,
+  0.0,
+  1.0
+ ],
+ "tilt_deg": null,
+ "source": "swab_day2 spot 1010",
+ "label": "defeathering drum INSIDE: tip of an upright rubber picker finger (bottom plate)"
+}

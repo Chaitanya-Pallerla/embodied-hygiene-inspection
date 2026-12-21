@@ -1,0 +1,48 @@
+{"target_bl": [0.628, -0.57, 1.038], "normal_bl": [-0.641, 0.582, 0.5], "tilt": 60.0, "reason": "deboning cone (operator-identified), wrist camera at look-right pose: cone 1 centre x 0.65 y -0.59, body 1.17-1.24 m high (wrist depth 0.74-0.76 m); target = side surface facing the robot (3 cm from the axis), swab 60 deg from vertical", "event": "set_target", "t": 1796083765.3560276, "ros_t": 1796083765.3560338}
+{"n": 16392, "event": "live_obstacles", "t": 1796083785.9034367, "ros_t": 1796083785.9034445}
+{"target": "planned", "target_bl": [0.628, -0.57, 1.038], "q_pre_deg": [-65.1, -81.9, 14.0, -55.3, -36.6, -115.4], "max_joint_change_deg": 146.4, "approach_steps": 29, "event": "plan", "t": 1796083791.5760922, "ros_t": 1796083791.5760949}
+{"label": "travel->pre", "n": 1, "duration": 10.222702630167978, "event": "move_start", "t": 1796083856.4115267, "ros_t": 1796083856.411529}
+{"label": "travel->pre", "state": 1, "error_code": null, "event": "move_end", "t": 1796083886.634785, "ros_t": 1796083886.6347935}
+{"planned_pixel": [323.1, 260.0], "expected_depth": 0.411, "live_depth": 1.7830000000000001, "event": "look_wrist", "t": 1796083907.1292703, "ros_t": 1796083907.1292732}
+{"pixel": [200.0, 125.0], "corrected_target_bl": [0.503, -0.59, 1.108], "correction_mm": [-125.1, -20.3, 69.6], "reason": "VLA (Claude), wrist camera at pre-touch (0.30 m from the cone): the planned point (from the 0.75 m look-right view) lands on the background cart (live depth 1.78 m vs 0.41 m expected). The deboning cone body is across the top of the image; corrected to the middle of the cone body, solid stainless surface at 0.30 m, about 1.24 m above the floor - 12-17 cm closer to the robot than the far-view estimate.", "event": "vla_correct", "t": 1796083960.870443, "ros_t": 1796083960.870445}
+{"n": 4753, "event": "live_obstacles", "t": 1796083981.1019924, "ros_t": 1796083981.1019998}
+{"event": "approach_choice", "target_bl": [0.517, -0.583, 1.108], "normal_bl": [-0.175, 0.95, 0.259], "azimuth": -30, "tilt": 75, "t": 1796084041.902286}
+{"n": 4811, "event": "live_obstacles", "t": 1796084062.2974324, "ros_t": 1796084062.2974389}
+{"target": "planned", "target_bl": [0.517, -0.583, 1.108], "q_pre_deg": [-52.5, -106.2, 55.8, -113.8, -72.7, -65.6], "max_joint_change_deg": 58.5, "approach_steps": 29, "event": "plan", "t": 1796084065.2947369, "ros_t": 1796084065.294741}
+{"label": "travel->pre", "n": 1, "duration": 4.086876557128312, "event": "move_start", "t": 1796084111.311916, "ros_t": 1796084111.3119185}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796084124.9637132, "ros_t": 1796084124.9637146}
+{"tag": "pre_touch", "event": "shot", "t": 1796084154.5557606, "ros_t": 1796084154.5557635}
+{"event": "ft_zeroed", "t": 1796084197.5913768, "ros_t": 1796084197.59138}
+{"label": "approach to 2 cm", "n": 16, "duration": 3.0, "event": "move_start", "t": 1796084198.3491638, "ros_t": 1796084198.3491693}
+{"label": "approach to 2 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796084208.401218, "ros_t": 1796084208.4012198}
+{"label": "creep d=1.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796084208.4039872, "ros_t": 1796084208.4039896}
+{"label": "creep d=1.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796084210.4566529, "ros_t": 1796084210.4566555}
+{"label": "creep d=1.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796084210.622072, "ros_t": 1796084210.622074}
+{"label": "creep d=1.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796084212.673601, "ros_t": 1796084212.6736026}
+{"label": "creep d=0.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796084212.8412714, "ros_t": 1796084212.8412743}
+{"label": "creep d=0.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796084214.8937857, "ros_t": 1796084214.8937886}
+{"label": "creep d=-0.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796084215.0599048, "ros_t": 1796084215.0599065}
+{"label": "creep d=-0.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796084217.1123312, "ros_t": 1796084217.112333}
+{"label": "creep d=-0.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796084217.2784157, "ros_t": 1796084217.278417}
+{"label": "creep d=-0.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796084219.3300972, "ros_t": 1796084219.330102}
+{"label": "creep d=-1.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796084219.5067337, "ros_t": 1796084219.5067353}
+{"label": "creep d=-1.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796084221.5581858, "ros_t": 1796084221.558189}
+{"label": "creep d=-1.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796084221.7225404, "ros_t": 1796084221.7225416}
+{"label": "creep d=-1.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796084223.7740571, "ros_t": 1796084223.7740595}
+{"label": "creep d=-2.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796084223.938464, "ros_t": 1796084223.9384658}
+{"label": "creep d=-2.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796084225.9907277, "ros_t": 1796084225.990732}
+{"label": "creep d=-2.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796084226.1782641, "ros_t": 1796084226.178266}
+{"label": "creep d=-2.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796084228.2298284, "ros_t": 1796084228.22983}
+{"label": "creep d=-3.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796084228.3992553, "ros_t": 1796084228.399259}
+{"label": "creep d=-3.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796084230.4518924, "ros_t": 1796084230.451896}
+{"label": "creep d=-3.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796084230.6281729, "ros_t": 1796084230.628174}
+{"label": "creep d=-3.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796084232.6797936, "ros_t": 1796084232.6797948}
+{"label": "creep d=-4.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796084232.8461823, "ros_t": 1796084232.8461847}
+{"label": "creep d=-4.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796084234.8978558, "ros_t": 1796084234.897858}
+{"contact": null, "stopped_at_d": -0.04, "event": "touch_result", "t": 1796084235.0626194, "ros_t": 1796084235.0626256}
+{"tag": "contact", "event": "shot", "t": 1796084255.3640301, "ros_t": 1796084255.3640347}
+{"verdict": "light_contact_on_target", "reason": "VLM (Claude), wrist-camera image at the end of the approach: the foam swab head lies against the body of the deboning cone near its wide end (next to the threaded rod) - the operator-identified target. Force stayed below the 5 N stop threshold (soft foam; 1.9 N residual after the approach vs ~0 N in the free-air runs), so this is a light, visually confirmed contact rather than a force-confirmed one. VLA had corrected the target 145 mm (far-view estimate -> 0.30 m close-up).", "event": "vlm_verify", "t": 1796084294.6029959, "ros_t": 1796084294.602999}
+{"label": "retract to pre", "n": 29, "duration": 15.5, "event": "move_start", "t": 1796084315.029168, "ros_t": 1796084315.0291703}
+{"label": "retract to pre", "state": 1, "error_code": null, "event": "move_end", "t": 1796084350.5295835, "ros_t": 1796084350.5295851}
+{"label": "pre->travel", "n": 1, "duration": 4.426060454029624, "event": "move_start", "t": 1796084350.55884, "ros_t": 1796084350.558842}
+{"label": "pre->travel", "state": 3, "error_code": 0, "event": "move_end", "t": 1796084365.360704, "ros_t": 1796084365.360707}

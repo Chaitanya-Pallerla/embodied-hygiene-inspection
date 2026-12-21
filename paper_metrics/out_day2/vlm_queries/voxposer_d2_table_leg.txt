@@ -1,0 +1,32 @@
+You are writing Python code for a robot (VoxPoser-style language model program). The robot is a UR5e arm on a mobile base,
+holding a swab. You have these APIs (all coordinates are integer voxel indices in a 100x100x100 grid; x points forward from the
+robot, y to the robot's left, z up; one voxel is about 3.4 cm):
+  parse_query_obj(name: str) -> Object   # open-vocabulary 3D detection of an object or part by name
+      Object.position   -> np.array([x, y, z])  voxel centre of the object
+      Object.aabb       -> (np.array([min_x, min_y, min_z]), np.array([max_x, max_y, max_z]))
+      Object.occupancy_map -> bool array (100,100,100), True on the object's voxels
+  get_empty_affordance_map() -> float array (100,100,100) of zeros
+  set_voxel_by_radius(voxel_map, voxel_xyz, radius_cm, value) -> voxel_map
+numpy is available as np. Write the code for this query and assign the final map to `ret_val`.
+
+Example
+# Query: a point on the top of the table.
+affordance_map = get_empty_affordance_map()
+table = parse_query_obj('table')
+(min_x, min_y, min_z), (max_x, max_y, max_z) = table.aabb
+center_x, center_y, center_z = table.position
+x = center_x
+y = center_y
+z = max_z
+affordance_map[x, y, z] = 1
+ret_val = affordance_map
+
+Example
+# Query: a point at the center of the drawer handle.
+affordance_map = get_empty_affordance_map()
+handle = parse_query_obj('drawer handle')
+affordance_map = set_voxel_by_radius(affordance_map, handle.position, radius_cm=1, value=1)
+ret_val = affordance_map
+
+# Query: the point on the stainless steel table leg where the swab should touch.
+

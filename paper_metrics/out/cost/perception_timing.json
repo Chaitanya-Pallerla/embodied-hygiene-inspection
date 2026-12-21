@@ -1,0 +1,30 @@
+{
+ "device": "cpu",
+ "torch_threads": 6,
+ "note": "GPU (Quadro T1000, 4 GB) ran out of memory with SAM-B + Grounding-DINO, so all baselines ran on CPU",
+ "grounding_dino_tiny": {
+  "mean_s": 8.021,
+  "std_s": 1.195,
+  "n": 8
+ },
+ "sam_vit_b_box": {
+  "mean_s": 6.783,
+  "std_s": 0.107,
+  "n": 8
+ },
+ "owlvit_b32": {
+  "mean_s": 0.553,
+  "std_s": 0.011,
+  "n": 8
+ },
+ "dinov2_small": {
+  "mean_s": 0.2,
+  "std_s": 0.001,
+  "n": 8
+ },
+ "sam_vit_b_automask": {
+  "mean_s": 66.169,
+  "std_s": 0.737,
+  "n": 4
+ }
+}

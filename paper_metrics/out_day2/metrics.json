@@ -1,0 +1,488 @@
+{
+ "manual_driving": {
+  "per_run": [
+   {
+    "path_m": 39.11,
+    "moving_s": 45.0,
+    "mean_speed_moving": 0.067,
+    "max_speed": 0.162,
+    "max_abs_w": 0.107,
+    "in_place_rotation_samples": 82,
+    "in_place_rotation_s": 10.65,
+    "min_turn_radius_m": 0.3,
+    "p5_turn_radius_m": 0.39,
+    "reverse_s": 7.9,
+    "arm_in_travel_pose_while_moving_frac": 0.8851,
+    "run": "2026-12-01_095311",
+    "bag_duration_s": 7439.4
+   },
+   {
+    "path_m": 24.21,
+    "moving_s": 152.7,
+    "mean_speed_moving": 0.157,
+    "max_speed": 0.403,
+    "max_abs_w": 0.183,
+    "in_place_rotation_samples": 99,
+    "in_place_rotation_s": 12.7,
+    "min_turn_radius_m": 0.2,
+    "p5_turn_radius_m": 0.4,
+    "reverse_s": 9.9,
+    "arm_in_travel_pose_while_moving_frac": 0.9367,
+    "run": "2026-12-01_120302",
+    "bag_duration_s": 3763.2
+   }
+  ],
+  "path_m": 63.3,
+  "moving_s": 197.7,
+  "in_place_rotation_s": 23.4,
+  "mean_speed_moving": {
+   "n": 2,
+   "mean": 0.112,
+   "std": 0.0636,
+   "median": 0.112,
+   "min": 0.067,
+   "max": 0.157
+  },
+  "note": "operator joystick between swab areas (not autonomous); odometry outside the robot-driven windows"
+ },
+ "robot_driven": {
+  "autonomous_segments": 4,
+  "finished": 4,
+  "waypoints_reached": 6,
+  "waypoints_skipped": 1,
+  "waypoint_success_rate": 0.857,
+  "waypoint_success_ci95": [
+   0.487,
+   0.974
+  ],
+  "failed_attempts": 2,
+  "autonomous_path_m": 16.52,
+  "autonomous_time_s": 239.8,
+  "waypoint_leg_time_s": {
+   "n": 6,
+   "mean": 25.2667,
+   "std": 11.5576,
+   "median": 23.3,
+   "min": 11.5,
+   "max": 40.5
+  },
+  "final_goal_errors": [
+   {
+    "wp": "wp2",
+    "xy_err_m": 0.1,
+    "yaw_err_deg": -20.0,
+    "event_xy_err_m": 0.109
+   },
+   {
+    "wp": "wp2",
+    "xy_err_m": 0.148,
+    "yaw_err_deg": 11.6,
+    "event_xy_err_m": 0.11
+   },
+   {
+    "wp": "wp1",
+    "xy_err_m": 0.116,
+    "yaw_err_deg": -15.9,
+    "event_xy_err_m": 0.114
+   }
+  ],
+  "operator_maneuvers": 4,
+  "operator_maneuver_m": 2.22,
+  "maneuvers_stopped_by_sensor": 3
+ },
+ "safety_robot_driven": {
+  "measured_in_place_rotation_s": 0.0,
+  "commanded_in_place_rotation_msgs": 0,
+  "max_measured_abs_w": 0.083,
+  "max_commanded_abs_w": 0.08,
+  "max_measured_speed": 0.324,
+  "min_turn_radius_m": 0.69,
+  "cmd_min_turn_radius_m": 0.75,
+  "guard_spin_blocked": 43,
+  "guard_radius_limited": 0,
+  "arm_in_travel_pose_frac": 1.0,
+  "min_front_lidar_m": 0.4,
+  "p5_front_lidar_m": {
+   "n": 8,
+   "mean": 0.9611,
+   "std": 0.4654,
+   "median": 0.804,
+   "min": 0.525,
+   "max": 1.818
+  },
+  "collisions_reported": 0
+ },
+ "localization": {
+  "accepted_per_min": {
+   "n": 4,
+   "mean": 56.6125,
+   "std": 33.0123,
+   "median": 58.505,
+   "min": 23.61,
+   "max": 85.83
+  },
+  "max_gap_s": 79.2,
+  "jump_median_m": {
+   "n": 4,
+   "mean": 0.0067,
+   "std": 0.0075,
+   "median": 0.0035,
+   "min": 0.002,
+   "max": 0.018
+  },
+  "relocalizations_after_battery_swap": 1
+ },
+ "touches": [
+  {
+   "spot": "1002",
+   "target": "Table leg",
+   "selection_view": "far travel view (4.2 m)",
+   "label": "stainless table leg, right-side row",
+   "selection_depth_m": 4.171,
+   "vla_correction_mm": 193.8,
+   "vla_by_timed_call": true,
+   "tip_to_final_target_mm": 0.4,
+   "contact_force_confirmed": true,
+   "stopped_at_cm": -0.0,
+   "peak_force_N": 11.7,
+   "creep_steps": 4,
+   "vlm_verdict": "contact_on_target",
+   "on_intended_object": 1,
+   "arm_moves": 8,
+   "arm_moves_timed_out": 0,
+   "max_joint_change_deg": 132.1,
+   "live_obstacle_checks": 1,
+   "t_approach_contact_s": 11.1,
+   "t_arm_motion_s": 71.0,
+   "t_steps_s": 192.9,
+   "t_wall_s": 562.1,
+   "n_steps": 6
+  },
+  {
+   "spot": "1006",
+   "target": "Trough front panel",
+   "selection_view": "wrist view",
+   "label": "stainless trough front panel between the rails (evisceration line)",
+   "selection_depth_m": 0.432,
+   "vla_correction_mm": 38.7,
+   "vla_by_timed_call": false,
+   "tip_to_final_target_mm": 39.5,
+   "contact_force_confirmed": false,
+   "stopped_at_cm": -4.0,
+   "peak_force_N": 3.7,
+   "creep_steps": 12,
+   "vlm_verdict": "unclear",
+   "on_intended_object": 0,
+   "arm_moves": 18,
+   "arm_moves_timed_out": 1,
+   "max_joint_change_deg": 61.9,
+   "live_obstacle_checks": 10,
+   "t_approach_contact_s": 21.1,
+   "t_arm_motion_s": 94.4,
+   "t_steps_s": 264.5,
+   "t_wall_s": 874.2,
+   "n_steps": 10
+  },
+  {
+   "spot": "1007",
+   "target": "Shackle prong",
+   "selection_view": "wrist look-up 45",
+   "label": "overhead shackle prong, left (operator-directed target, current position)",
+   "selection_depth_m": 0.928,
+   "vla_correction_mm": 95.4,
+   "vla_by_timed_call": true,
+   "tip_to_final_target_mm": 39.6,
+   "contact_force_confirmed": false,
+   "stopped_at_cm": -4.0,
+   "peak_force_N": 3.7,
+   "creep_steps": 12,
+   "vlm_verdict": "contact_on_target",
+   "on_intended_object": 1,
+   "arm_moves": 17,
+   "arm_moves_timed_out": 0,
+   "max_joint_change_deg": 98.2,
+   "live_obstacle_checks": 7,
+   "t_approach_contact_s": 21.0,
+   "t_arm_motion_s": 77.9,
+   "t_steps_s": 188.5,
+   "t_wall_s": 444.4,
+   "n_steps": 7
+  },
+  {
+   "spot": "1008",
+   "target": "Drum outside (1st)",
+   "selection_view": "travel view",
+   "label": "defeathering drum (Yardbird), outside wall between finger mounts",
+   "selection_depth_m": 0.896,
+   "vla_correction_mm": 34.5,
+   "vla_by_timed_call": true,
+   "tip_to_final_target_mm": 10.3,
+   "contact_force_confirmed": true,
+   "stopped_at_cm": 1.0,
+   "peak_force_N": 5.1,
+   "creep_steps": 2,
+   "vlm_verdict": "contact_off_target",
+   "on_intended_object": 0,
+   "arm_moves": 7,
+   "arm_moves_timed_out": 0,
+   "max_joint_change_deg": 111.7,
+   "live_obstacle_checks": 2,
+   "t_approach_contact_s": 8.6,
+   "t_arm_motion_s": 57.3,
+   "t_steps_s": 178.6,
+   "t_wall_s": 628.3,
+   "n_steps": 7
+  },
+  {
+   "spot": "1009",
+   "target": "Drum outside (2nd)",
+   "selection_view": "travel view",
+   "label": "defeathering drum, outside, plain band below the label (retry)",
+   "selection_depth_m": 0.891,
+   "vla_correction_mm": 20.0,
+   "vla_by_timed_call": true,
+   "tip_to_final_target_mm": 4.6,
+   "contact_force_confirmed": true,
+   "stopped_at_cm": -0.5,
+   "peak_force_N": 20.0,
+   "creep_steps": 5,
+   "vlm_verdict": "contact_on_target",
+   "on_intended_object": 1,
+   "arm_moves": 10,
+   "arm_moves_timed_out": 0,
+   "max_joint_change_deg": 110.9,
+   "live_obstacle_checks": 2,
+   "t_approach_contact_s": 12.3,
+   "t_arm_motion_s": 63.9,
+   "t_steps_s": 169.3,
+   "t_wall_s": 445.0,
+   "n_steps": 6
+  },
+  {
+   "spot": "1013",
+   "target": "Drum inside: picker finger",
+   "selection_view": "look-in wrist view",
+   "label": "defeathering drum INSIDE: bottom-plate picker finger tip (closest with depth)",
+   "selection_depth_m": 0.679,
+   "vla_correction_mm": 36.8,
+   "vla_by_timed_call": true,
+   "tip_to_final_target_mm": 16.3,
+   "contact_force_confirmed": true,
+   "stopped_at_cm": 1.5,
+   "peak_force_N": 6.8,
+   "creep_steps": 1,
+   "vlm_verdict": "contact_off_target",
+   "on_intended_object": 0,
+   "arm_moves": 6,
+   "arm_moves_timed_out": 0,
+   "max_joint_change_deg": 61.5,
+   "live_obstacle_checks": 2,
+   "t_approach_contact_s": 3.7,
+   "t_arm_motion_s": 24.2,
+   "t_steps_s": 154.7,
+   "t_wall_s": 676.5,
+   "n_steps": 8
+  },
+  {
+   "spot": "1014",
+   "target": "Table top",
+   "selection_view": "look-down wrist view",
+   "label": "stainless TABLE TOP, wet panel (look-down view)",
+   "selection_depth_m": 0.685,
+   "vla_correction_mm": 44.6,
+   "vla_by_timed_call": true,
+   "tip_to_final_target_mm": 15.1,
+   "contact_force_confirmed": true,
+   "stopped_at_cm": 1.5,
+   "peak_force_N": 11.9,
+   "creep_steps": 1,
+   "vlm_verdict": "contact_on_target",
+   "on_intended_object": 1,
+   "arm_moves": 6,
+   "arm_moves_timed_out": 0,
+   "max_joint_change_deg": 27.2,
+   "live_obstacle_checks": 6,
+   "t_approach_contact_s": 3.7,
+   "t_arm_motion_s": 22.9,
+   "t_steps_s": 143.3,
+   "t_wall_s": 584.7,
+   "n_steps": 7
+  },
+  {
+   "spot": "1015",
+   "target": "Carousel basin floor",
+   "selection_view": "look-down wrist view",
+   "label": "carousel BASIN floor, residue (look-down view)",
+   "selection_depth_m": 0.464,
+   "vla_correction_mm": null,
+   "vla_by_timed_call": false,
+   "tip_to_final_target_mm": 10.2,
+   "contact_force_confirmed": true,
+   "stopped_at_cm": 1.0,
+   "peak_force_N": 9.4,
+   "creep_steps": 2,
+   "vlm_verdict": "contact_on_target",
+   "on_intended_object": 1,
+   "arm_moves": 7,
+   "arm_moves_timed_out": 0,
+   "max_joint_change_deg": 75.2,
+   "live_obstacle_checks": 2,
+   "t_approach_contact_s": 4.4,
+   "t_arm_motion_s": 26.3,
+   "t_steps_s": 141.2,
+   "t_wall_s": 316.7,
+   "n_steps": 7
+  }
+ ],
+ "touch_summary": {
+  "spots_selected": 15,
+  "spots_touched": 8,
+  "not_touched": {
+   "1001": "skipped by the operator (cart deck); table leg chosen instead",
+   "1003": "not reachable: hangs against the wall (depth at the pick = wall)",
+   "1004": "not touched (approach leg: waypoint 2 unplannable, robot ended nose-in to the trough)",
+   "1005": "not touched",
+   "1010": "not touched: unexplained surface on the planned path; live check failed",
+   "1011": "aborted at pre-touch by the live-depth check (point on the rim, 9.6 cm short)",
+   "1012": "not touched: look-down camera pose error (~10-15 cm); replaced by 1013"
+  },
+  "touch_attempt_rate": 0.533,
+  "contacts_on_intended_object": 5,
+  "contact_rate": 0.625,
+  "contact_ci95": [
+   0.306,
+   0.863
+  ],
+  "force_confirmed_contacts": 6,
+  "vla_correction_mm": {
+   "n": 7,
+   "mean": 66.2571,
+   "std": 61.0476,
+   "median": 38.7,
+   "min": 20.0,
+   "max": 193.8
+  },
+  "tip_to_final_target_mm": {
+   "n": 8,
+   "mean": 17.0,
+   "std": 14.8399,
+   "median": 12.7,
+   "min": 0.4,
+   "max": 39.6
+  },
+  "peak_force_N": {
+   "n": 6,
+   "mean": 10.8167,
+   "std": 5.2366,
+   "median": 10.55,
+   "min": 5.1,
+   "max": 20.0
+  },
+  "arm_motion_s": {
+   "n": 8,
+   "mean": 54.7375,
+   "std": 27.3064,
+   "median": 60.6,
+   "min": 22.9,
+   "max": 94.4
+  },
+  "spot_steps_s": {
+   "n": 8,
+   "mean": 179.125,
+   "std": 39.6082,
+   "median": 173.95,
+   "min": 141.2,
+   "max": 264.5
+  },
+  "arm_moves": 79,
+  "arm_moves_timed_out": 1,
+  "protective_stops": 1,
+  "protective_stop_note": "C153A3 during a wrist look-around (swab met a pipe the travel view could not see); cleared by the operator; checks then used all remembered views",
+  "self_collisions": 0
+ },
+ "our_vlm_cost": {
+  "calibration": {
+   "ms": 3140.0,
+   "tokens": 31372.0
+  },
+  "stages": {
+   "select": {
+    "n": 16,
+    "ms_mean": 9655.25,
+    "ms_median": 7169.0,
+    "extra_ms_median": 4029.0,
+    "tokens_mean": 32460.75,
+    "extra_tokens_median": 742.5
+   },
+   "correct": {
+    "n": 7,
+    "ms_mean": 10727.714285714286,
+    "ms_median": 9298.0,
+    "extra_ms_median": 6158.0,
+    "tokens_mean": 32685.0,
+    "extra_tokens_median": 991.0
+   },
+   "verify": {
+    "n": 8,
+    "ms_mean": 9420.875,
+    "ms_median": 9001.5,
+    "extra_ms_median": 5861.5,
+    "tokens_mean": 32833.625,
+    "extra_tokens_median": 1457.5
+   }
+  },
+  "steps": {
+   "drive": {
+    "n": 7,
+    "median": 20.54
+   },
+   "plan": {
+    "n": 12,
+    "median": 17.925
+   },
+   "pre": {
+    "n": 10,
+    "median": 26.93
+   },
+   "touch": {
+    "n": 8,
+    "median": 27.384999999999998
+   },
+   "retract": {
+    "n": 8,
+    "median": 45.415
+   },
+   "look": {
+    "n": 6,
+    "median": 33.64
+   },
+   "replan": {
+    "n": 7,
+    "median": 18.13
+   },
+   "pre2": {
+    "n": 7,
+    "median": 22.54
+   },
+   "to": {
+    "n": 9,
+    "median": 14.32
+   },
+   "raise": {
+    "n": 1,
+    "median": 6.27
+   },
+   "back": {
+    "n": 1,
+    "median": 6.27
+   }
+  },
+  "laptop": {
+   "cpu_median": 18.5,
+   "cpu_p95": 50.25,
+   "ram_median_gb": 8.47,
+   "ram_max_gb": 14.19,
+   "samples": 10171
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "target": "table top cand 191",
+ "vla_correction_mm": 96.9,
+ "result": "no contact",
+ "tip_end_bl": [
+  0.989,
+  -0.174,
+  0.857
+ ],
+ "target_bl": [
+  0.961,
+  -0.172,
+  0.885
+ ],
+ "cause": "VLA point on the rounded rim; swab passed beside the edge"
+}

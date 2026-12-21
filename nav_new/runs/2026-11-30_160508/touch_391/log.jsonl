@@ -1,0 +1,27 @@
+{"planned_target_bl": [1.254, -0.428, 0.384], "planned_pixel": [685.7, 417.1], "base_pose": [10.023, 6.484, 2.999], "event": "look", "t": 1796077104.3118207, "ros_t": 1796077104.311826}
+{"planned_target_bl": [1.203, -0.29, 0.384], "planned_pixel": [611.8, 429.0], "base_pose": [9.935, 6.504, 2.888], "event": "look", "t": 1796077208.463471, "ros_t": 1796077208.4634736}
+{"target_bl": [1.047, -0.088, 0.618], "pixel": [514.0, 283.6], "expected_depth": 0.703, "live_depth": 0.671, "event": "live_look", "t": 1796077900.0893815, "ros_t": 1796077900.089483}
+{"pixel": [514.0, 284.0], "corrected_target_bl": [1.015, -0.077, 0.622], "correction_mm": [-32.1, 10.7, 4.3], "reason": "VLA (Claude): the projected live target lies on the stainless table leg, just below the cross-rail junction, centred on the leg (u 495-535 at this row). Map target for this spot was 177 mm off (table moved/map offset); target re-derived from live lidar + image; camera depth 0.67 m agrees with lidar 0.70 m within 3 cm. Accept, keep pixel.", "event": "vla_correct", "t": 1796077932.6427524, "ros_t": 1796077932.6427588}
+{"n": 4120, "event": "live_obstacles", "t": 1796077952.8993542, "ros_t": 1796077952.8993618}
+{"n": 4228, "event": "live_obstacles", "t": 1796077992.927562, "ros_t": 1796077992.9275684}
+{"n": 4194, "event": "live_obstacles", "t": 1796078066.3143606, "ros_t": 1796078066.3143694}
+{"n": 3710, "event": "live_obstacles", "t": 1796078097.0095036, "ros_t": 1796078097.0095189}
+{"target": "corrected", "target_bl": [1.015, -0.077, 0.622], "q_pre_deg": [5.2, -91.2, 144.7, -233.5, -55.0, -185.1], "max_joint_change_deg": 64.5, "approach_steps": 29, "event": "plan", "t": 1796078100.4695013, "ros_t": 1796078100.4695032}
+{"label": "travel->pre", "n": 1, "duration": 4.504046143145173, "event": "move_start", "t": 1796078286.3923001, "ros_t": 1796078286.3923044}
+{"label": "travel->pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796078301.4449334, "ros_t": 1796078301.4449363}
+{"tag": "pre_touch", "event": "shot", "t": 1796078329.2429028, "ros_t": 1796078329.2429097}
+{"event": "ft_zeroed", "t": 1796078374.6990228, "ros_t": 1796078374.6990263}
+{"label": "approach to 2 cm", "n": 16, "duration": 3.0, "event": "move_start", "t": 1796078375.420992, "ros_t": 1796078375.4209938}
+{"label": "approach to 2 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796078385.4731493, "ros_t": 1796078385.4731503}
+{"label": "creep d=1.5 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796078385.4748986, "ros_t": 1796078385.4748998}
+{"label": "creep d=1.5 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796078387.476754, "ros_t": 1796078387.4767554}
+{"label": "creep d=1.0 cm", "n": 1, "duration": 0.6, "event": "move_start", "t": 1796078387.6411185, "ros_t": 1796078387.6411195}
+{"label": "creep d=1.0 cm", "state": 3, "error_code": 0, "event": "move_end", "t": 1796078403.0891347, "ros_t": 1796078403.0891373}
+{"contact": {"d": 0.01, "force": [-0.6971872593577345, -3.479456312648261, -19.856447178497056], "fn": -0.40450519822256176}, "stopped_at_d": 0.01, "event": "touch_result", "t": 1796078403.2635303, "ros_t": 1796078403.2635334}
+{"event": "relieve_backoff", "d": 0.03, "force_after": [0.02, 0.77, -0.4], "t": 1796078459.2897496}
+{"tag": "near_contact_2cm", "event": "shot", "t": 1796078620.7506058, "ros_t": 1796078620.7506099}
+{"verdict": "correct_target", "reason": "VLM (Claude): wrist-camera image taken 2 cm after force-detected contact (contact image itself lost to a camera USB dropout). The swab head is aligned on the stainless table leg - the intended target chosen by the VLA - centred on the leg just below the horizontal cross-rail. Force contact at d=+1.0 cm (1 cm before the expected surface), peak |F| about 20 N, relieved to 0.9 N after back-off. Target = live lidar+camera position, 177 mm from the stale map target.", "event": "vlm_verify", "t": 1796078651.6115775, "ros_t": 1796078651.61158}
+{"label": "retract to pre", "n": 15, "duration": 8.5, "event": "move_start", "t": 1796078672.425645, "ros_t": 1796078672.4256475}
+{"label": "retract to pre", "state": 3, "error_code": 0, "event": "move_end", "t": 1796078700.788052, "ros_t": 1796078700.7880557}
+{"label": "pre->travel", "n": 1, "duration": 4.504386901855469, "event": "move_start", "t": 1796078700.8137546, "ros_t": 1796078700.8137562}
+{"label": "pre->travel", "state": 3, "error_code": 0, "event": "move_end", "t": 1796078719.215987, "ros_t": 1796078719.2159894}

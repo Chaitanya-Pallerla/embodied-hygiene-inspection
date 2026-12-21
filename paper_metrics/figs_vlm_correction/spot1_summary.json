@@ -1,0 +1,14 @@
+{
+ "spot": "spot 1 (cand 75 trench drain, Zone 3)",
+ "vlm_correction_m": [
+  0.07384187832919131,
+  -0.03190130631443089,
+  0.01967724280331834
+ ],
+ "vlm_correction_norm_mm": 82.8,
+ "contact_offset_cm": -0.5,
+ "peak_force_N": 17.1,
+ "vlm": "on_target_drain_frame",
+ "vlm_correction_reason": "VLA (Claude), wrist camera looking down from 0.39 m: the map target lands on bare red floor ~3 cm short of the trench grate frame and ~8 cm from the grate bars (map offset). Corrected onto solid grate metal at the lower bars (live depth 0.386 m = grate surface; openings read 0.41-0.42 m), same line as the planned approach.",
+ "vlm_reason": "VLM (Claude), wrist-camera image at contact: the swab head is pressed on the steel frame of the trench drain, the light strip where the grate meets the floor, directly at the grate edge - part of the drain assembly (grate/frame junction, a harbourage site). It is 1-3 cm short of the grid bars the VLA aimed for. Force contact 5 mm past the expected surface (|F| ~17 N). Map target had landed on bare floor ~8 cm away; VLA correction +74/-32/+20 mm."
+}

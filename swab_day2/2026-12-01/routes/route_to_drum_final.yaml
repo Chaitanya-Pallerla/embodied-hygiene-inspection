@@ -1,0 +1,10 @@
+map: 2026-11-30 new map
+purpose: '2026-12-01 drum approach: closest costmap-clear pose 1.6 m from the drum
+  centre (20.50,1.94); last part by guarded straight drive'
+waypoints:
+- id: 1
+  x: 18.94
+  y: 1.55
+  yaw: 0.1204
+  qz: 0.06018
+  qw: 0.99819

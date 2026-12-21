@@ -1,0 +1,16 @@
+map: 2026-11-30 new map
+purpose: 2026-12-01 leg 1 toward the defeathering drum (stop ~3 m short); wp1 moved
+  to a costmap-clear spot
+waypoints:
+- id: 1
+  x: 15.313
+  y: 0.927
+  yaw: 0.279
+  qz: 0.13905
+  qw: 0.99029
+- id: 2
+  x: 17.437
+  y: 1.656
+  yaw: 0.329
+  qz: 0.16376
+  qw: 0.9865

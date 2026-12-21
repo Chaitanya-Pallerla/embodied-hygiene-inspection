@@ -1,0 +1,9 @@
+spot,target,selection_view,label,selection_depth_m,vla_correction_mm,vla_by_timed_call,tip_to_final_target_mm,contact_force_confirmed,stopped_at_cm,peak_force_N,creep_steps,vlm_verdict,on_intended_object,arm_moves,arm_moves_timed_out,max_joint_change_deg,live_obstacle_checks,t_approach_contact_s,t_arm_motion_s,t_steps_s,t_wall_s,n_steps
+1002,Table leg,far travel view (4.2 m),"stainless table leg, right-side row",4.171,193.8,True,0.4,True,-0.0,11.7,4,contact_on_target,1,8,0,132.1,1,11.1,71.0,192.9,562.1,6
+1006,Trough front panel,wrist view,stainless trough front panel between the rails (evisceration line),0.432,38.7,False,39.5,False,-4.0,3.7,12,unclear,0,18,1,61.9,10,21.1,94.4,264.5,874.2,10
+1007,Shackle prong,wrist look-up 45,"overhead shackle prong, left (operator-directed target, current position)",0.928,95.4,True,39.6,False,-4.0,3.7,12,contact_on_target,1,17,0,98.2,7,21.0,77.9,188.5,444.4,7
+1008,Drum outside (1st),travel view,"defeathering drum (Yardbird), outside wall between finger mounts",0.896,34.5,True,10.3,True,1.0,5.1,2,contact_off_target,0,7,0,111.7,2,8.6,57.3,178.6,628.3,7
+1009,Drum outside (2nd),travel view,"defeathering drum, outside, plain band below the label (retry)",0.891,20.0,True,4.6,True,-0.5,20.0,5,contact_on_target,1,10,0,110.9,2,12.3,63.9,169.3,445.0,6
+1013,Drum inside: picker finger,look-in wrist view,defeathering drum INSIDE: bottom-plate picker finger tip (closest with depth),0.679,36.8,True,16.3,True,1.5,6.8,1,contact_off_target,0,6,0,61.5,2,3.7,24.2,154.7,676.5,8
+1014,Table top,look-down wrist view,"stainless TABLE TOP, wet panel (look-down view)",0.685,44.6,True,15.1,True,1.5,11.9,1,contact_on_target,1,6,0,27.2,6,3.7,22.9,143.3,584.7,7
+1015,Carousel basin floor,look-down wrist view,"carousel BASIN floor, residue (look-down view)",0.464,,False,10.2,True,1.0,9.4,2,contact_on_target,1,7,0,75.2,2,4.4,26.3,141.2,316.7,7
